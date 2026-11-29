@@ -32,7 +32,7 @@ GitHub Pages builds the site with **Jekyll** on every push to `main`. There is n
 ├── _data/stores.yml      # store IDs: Steam, App Store, Google Play, TestFlight, Discord
 ├── _data/legal.yml       # legal entity, contact emails, response times, retention periods
 ├── _data/forms.yml       # where the contact and test sign-up forms send (tools/site-forms/)
-├── tools/                # sync_game_content.py (vessels, modes), site-forms/ (the forms' Google script), studio-auth/ (Studio sign-in)
+├── tools/                # sync_game_content.py (vessels, modes), sync_ark.py (the Voyages Ark, assets/hypersea/ark.glb.gz), site-forms/ (the forms' Google script), studio-auth/ (Studio sign-in)
 ├── _layouts/             # default page layout and blog post layout
 ├── _includes/            # topbar, footer, analytics, page hero, store cards, post card
 ├── css/design-3-hyperdrive.css   # the site's design (tokens, home page)
