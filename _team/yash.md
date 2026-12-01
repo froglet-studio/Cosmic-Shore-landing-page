@@ -15,7 +15,5 @@ links:
     url: https://www.linkedin.com/in/yskhan61/?isSelfProfile=true
 pins: []
 ---
-![Claude Code is all I know.]
-
-
-(/assets/team/yash/about-mx4jhc38.webp)
+Claude.Code.is all.I.know;
+![image](/assets/team/yash/about-mx4jjs56.webp)
