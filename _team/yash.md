@@ -7,7 +7,7 @@ title: Kidney of Froglet Games
 bio: I do everything using Claude and Unity.
 location: Kolkata, India
 accent: silver
-photo: /assets/team/yash/photo-mx4jkb4y.webp
+photo: /assets/team/yash/photo-mx4jlhkh.webp
 banner: /assets/team/yash/banner-mvn2dtg0.webp
 favourite_vessel: Stoat
 links:
