@@ -5245,6 +5245,17 @@ html.calm #app.screen-in > :not(.modal-bg) {
   }
 }
 
+/* a Cosmic Shore account's username and password (account.js, 2.147) */
+.acct-shore {
+  display: grid;
+  gap: 6px;
+  margin: 4px 0 10px;
+}
+.acct-shore .acct-row input {
+  min-width: 0;
+  flex: 1;
+}
+
 
 /* ───── ui/welcome.css ───── */
 /* Welcoming new players (src/ui/welcome.js): Play now, the guided first mission, keep your squad, invites. */
@@ -11139,6 +11150,35 @@ button.linkish {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   gap: 16px;
+}
+/* a made pilot in Cosmic Shore: its callsign there and its bio (src/ui/crew.js csPanel) */
+.pp-shore {
+  display: grid;
+  gap: 8px;
+  margin-top: 6px;
+}
+.pp-bios {
+  display: grid;
+  gap: 6px;
+}
+.page .pp-bios button {
+  text-align: left;
+  text-transform: none;
+  letter-spacing: normal;
+  font-family: inherit;
+  white-space: normal;
+  height: auto;
+  line-height: 1.35;
+  padding: 6px 10px;
+}
+.page .pp-bios button.on {
+  border-color: var(--accent, currentColor);
+}
+.pp-shore textarea {
+  width: 100%;
+}
+.pp-shore > button {
+  justify-self: start;
 }
 .pp-notes {
   display: flex;
