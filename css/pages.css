@@ -588,7 +588,13 @@
   bottom: 0.8rem;
   display: flex;
   gap: 0.5rem;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(.22, 1, .36, 1);
 }
+/* Faded while the mouse rests or is off the game; any move over the game brings it back. */
+.stage-toolbar.is-idle { opacity: 0; transform: translateY(6px); }
+.stage-toolbar.is-idle:hover { opacity: 1; transform: translateY(0); }
 .icon-btn {
   display: inline-flex;
   align-items: center;
@@ -609,6 +615,15 @@
 }
 .icon-btn:hover { border-color: var(--cyan); color: var(--cyan); }
 .icon-btn svg { width: 16px; height: 16px; }
+.icon-btn:active { transform: scale(0.96); }
+
+/* Exit: a small red power button; the first press widens it to "Exit?", the second stops the game. */
+.icon-btn-exit { padding: 0 0.6rem; gap: 0; color: var(--fire); border-color: color-mix(in srgb, var(--fire) 45%, transparent); transition: border-color 0.25s, color 0.25s, background 0.25s, box-shadow 0.25s, gap 0.25s; }
+.icon-btn-exit:hover { color: var(--fire); border-color: var(--fire); background: color-mix(in srgb, var(--fire) 14%, rgba(2, 4, 8, 0.65)); box-shadow: 0 0 14px color-mix(in srgb, var(--fire) 40%, transparent); }
+.icon-btn-exit .exit-label { max-width: 0; overflow: hidden; white-space: nowrap; transition: max-width 0.25s ease; }
+.icon-btn-exit.is-armed { gap: 0.45rem; color: var(--text-bright); background: color-mix(in srgb, var(--fire) 70%, transparent); border-color: var(--fire); }
+.icon-btn-exit.is-armed .exit-label { max-width: 4em; }
+@media (prefers-reduced-motion: reduce) { .stage-toolbar, .icon-btn-exit, .icon-btn-exit .exit-label { transition: none; } }
 
 .play-under {
   display: grid;
