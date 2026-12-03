@@ -44,9 +44,13 @@
       </div>
 
       <div class="stage-layer" id="stateRunning" hidden style="place-items: end; padding: 0; pointer-events: none">
-        <div class="stage-toolbar" style="pointer-events: auto">
+        <div class="stage-toolbar" id="stageToolbar" style="pointer-events: auto">
           <button class="icon-btn" type="button" id="fullscreen">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Fullscreen
+          </button>
+          <!-- Exit: first press arms it (it widens to "Exit?"), a second press within 3 s stops the game -->
+          <button class="icon-btn icon-btn-exit" type="button" id="exitGame" aria-label="Exit the Toybox" title="Exit the Toybox">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg><span class="exit-label">Exit?</span>
           </button>
         </div>
       </div>
@@ -262,6 +266,7 @@
         showBanner: (message, type) => { if (type === 'error') fail(message); }
       }, setProgress);
       show('running');
+      wakeToolbar();
       canvas.focus();
       track('toybox_ready', { toybox_version: manifest.version || '' });
     } catch (e) {
@@ -278,6 +283,57 @@
 
   document.getElementById('fullscreen').addEventListener('click', () => {
     if (instance) instance.SetFullscreen(1);
+  });
+
+  // The toolbar fades out while the mouse rests or is off the game, and fades back in when the
+  // mouse moves over it. It stays hidden while the game holds the pointer (mouse-steered ships),
+  // where every mouse move is steering, not a request for the buttons.
+  const toolbar = document.getElementById('stageToolbar');
+  let idleTimer = 0;
+  function hideToolbar() {
+    if (toolbar.matches(':hover') || exitArmed) return;
+    toolbar.classList.add('is-idle');
+  }
+  function wakeToolbar() {
+    if (document.pointerLockElement) { toolbar.classList.add('is-idle'); return; }
+    toolbar.classList.remove('is-idle');
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(hideToolbar, 2200);
+  }
+  stage.addEventListener('mousemove', wakeToolbar);
+  stage.addEventListener('mouseenter', wakeToolbar);
+  stage.addEventListener('mouseleave', () => { clearTimeout(idleTimer); hideToolbar(); });
+  document.addEventListener('pointerlockchange', () => {
+    if (document.pointerLockElement) toolbar.classList.add('is-idle');
+  });
+
+  // Exit: stop the game and go back to the launch screen. Two presses, so a stray click mid-flight
+  // never ends a session.
+  const exitBtn = document.getElementById('exitGame');
+  let exitArmed = false;
+  let exitTimer = 0;
+  function disarmExit() {
+    exitArmed = false;
+    exitBtn.classList.remove('is-armed');
+  }
+  exitBtn.addEventListener('click', async () => {
+    if (!instance) return;
+    if (!exitArmed) {
+      exitArmed = true;
+      exitBtn.classList.add('is-armed');
+      clearTimeout(exitTimer);
+      exitTimer = setTimeout(disarmExit, 3000);
+      return;
+    }
+    clearTimeout(exitTimer);
+    disarmExit();
+    const running = instance;
+    instance = null;
+    track('toybox_exit', { toybox_version: (manifest && manifest.version) || '' });
+    try { if (document.pointerLockElement) document.exitPointerLock(); } catch (e) {}
+    try { await running.Quit(); } catch (e) {}
+    show('gate');
+    toolbar.classList.remove('is-idle');
   });
 })();
 </script>
