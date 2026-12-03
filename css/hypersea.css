@@ -766,9 +766,11 @@ html.th-nacre .cx-cert li.on .tk { color: var(--ctaink); border-color: var(--cta
 .cx-cert .tk svg { width: 12px; height: 12px; }
 .cx-win .egs { display: flex; flex-direction: column; gap: 4px; padding: 28px 24px 24px; border-left: var(--bw) solid var(--ln); }
 .cx-win .egs > .hs-lab { margin-bottom: 8px; }
-.cx-win .eg { display: grid; grid-template-columns: 24px 64px minmax(0, 1fr); gap: 8px; align-items: center; padding: 9px 0; border-bottom: var(--bw) solid var(--ln); font-size: 13px; }
+.cx-win .eg { display: grid; grid-template-columns: 40px 88px minmax(0, 1fr); gap: 8px; align-items: center; padding: 9px 0; border-bottom: var(--bw) solid var(--ln); font-size: 13px; }
 .cx-win .eg .el { font: 600 11px var(--disp); letter-spacing: .14em; text-transform: uppercase; color: var(--tx2); }
 .cx-win .eg .gn { color: var(--tx); font-weight: 600; }
+.cx-win .eg .fls { display: flex; gap: 2px; }
+.cx-win .eg .gn small { display: block; font-weight: 400; font-size: 11px; color: var(--tx2); }
 .cx-win .eg.none .gn { color: var(--tx2); font-weight: 400; opacity: .7; }
 .cx-win .egs .hs-cta { margin-top: auto; align-self: flex-start; height: 42px; padding: 0 18px; font-size: 12px; }
 .cx-win .egs .hs-lab + .eg { margin-top: 0; }
