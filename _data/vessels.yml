@@ -73,7 +73,7 @@
 - name: Stoat
   slug: stoat
   seats: 1
-  blurb: Never flies straight for long. In Mass mode the triggers lay a wormhole dipole ahead - a sink and a source you fly through - and a thick trail behind; in Time mode they lay an attractor to orbit and sling off a quarter-turn round.
+  blurb: Never flies straight for long. Squeeze one trigger to lay a black hole on that side and fly past it to swing round; squeeze both to lay two holes ahead and slingshot straight through them, faster.
   image: /assets/vessels/stoat.webp
   thumb: /assets/vessels/thumbs/stoat.webp
   trailer: null
