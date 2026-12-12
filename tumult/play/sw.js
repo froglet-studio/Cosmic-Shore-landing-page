@@ -3,8 +3,8 @@
    the cache first. The page itself is fetched from the network first, so a new release is picked up on the
    next visit, and the cached page is the fallback when there is no network. A new release has a new cache
    name; the old caches are deleted once it takes over. */
-const CACHE = 'tumult-97c0bb3434';
-const CORE = ["./","./assets/tumult.35d4375937.js","./assets/tumult.c3ddb4970a.css","./assets/ChakraPetch-SemiBold.49fbe9af20.woff2","./assets/Cinzel-Bold.8efa224fe7.woff2"];
+const CACHE = 'tumult-2d10fece07';
+const CORE = ["./","./assets/tumult.c6a0a94a8b.js","./assets/tumult.ee5e174955.css","./assets/ChakraPetch-SemiBold.49fbe9af20.woff2","./assets/Cinzel-Bold.8efa224fe7.woff2"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(

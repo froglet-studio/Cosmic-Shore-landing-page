@@ -1,6 +1,6 @@
 window.T = window.T || {};
-window.T.BUILD = {"version":"2.149.1","playtest":false};
-window.T.ART = {"pilot/AANE":"assets/pilots/AANE.aa751eab20.jpg","pilot/ABEKO":"assets/pilots/ABEKO.4956f52518.jpg","pilot/ABERO":"assets/pilots/ABERO.6dcf9c64d2.jpg","pilot/ADIX":"assets/pilots/ADIX.62b6e53177.jpg","pilot/ALOIX":"assets/pilots/ALOIX.43e4999b34.jpg","pilot/ANOTH":"assets/pilots/ANOTH.8c8ba3872e.jpg","pilot/ANUDEK":"assets/pilots/ANUDEK.c78e66febd.jpg","pilot/ANVIL":"assets/pilots/ANVIL.d03812188c.jpg","pilot/ARARA":"assets/pilots/ARARA.a9a5f5e370.jpg","pilot/ARILIA":"assets/pilots/ARILIA.811131207d.jpg","pilot/ASTROFOIL":"assets/pilots/ASTROFOIL.5c9fa6f14d.jpg","pilot/ATHARA":"assets/pilots/ATHARA.566837ceea.jpg","pilot/BANDIT":"assets/pilots/BANDIT.09391a446f.jpg","pilot/BELBERIN":"assets/pilots/BELBERIN.fe552f843d.jpg","pilot/BELDIRI":"assets/pilots/BELDIRI.bb899d0989.jpg","pilot/BELKO":"assets/pilots/BELKO.bf1893ac6e.jpg","pilot/BELKOSA":"assets/pilots/BELKOSA.d1e9a15be1.jpg","pilot/BELMIDEK":"assets/pilots/BELMIDEK.9f9b46dd53.jpg","pilot/BELRENRO":"assets/pilots/BELRENRO.a8d1afd2ec.jpg","pilot/BELSIAR":"assets/pilots/BELSIAR.3421845c80.jpg","pilot/BELSOTH":"assets/pilots/BELSOTH.ddc38ecbd4.jpg","pilot/BELTHALY":"assets/pilots/BELTHALY.9ca6a590b5.jpg","pilot/BELTHAX":"assets/pilots/BELTHAX.9f4f52106b.jpg","pilot/BELWEN":"assets/pilots/BELWEN.bdae9555bc.jpg","pilot/BRILALO":"assets/pilots/BRILALO.14e17f0927.jpg","pilot/BRILOLIA":"assets/pilots/BRILOLIA.8c33011094.jpg","pilot/BRINOIX":"assets/pilots/BRINOIX.eba758068e.jpg","pilot/BRIOLA":"assets/pilots/BRIOLA.d016ba9df1.jpg","pilot/BRIRAIX":"assets/pilots/BRIRAIX.ad5523ef69.jpg","pilot/BRIRENDEK":"assets/pilots/BRIRENDEK.90737d54a7.jpg","pilot/BRIRENSH":"assets/pilots/BRIRENSH.f20abe0839.jpg","pilot/BRISH":"assets/pilots/BRISH.7ffedf9d77.jpg","pilot/BRISILIA":"assets/pilots/BRISILIA.55b830452a.jpg","pilot/BRISOO":"assets/pilots/BRISOO.29b1ec396c.jpg","pilot/BRITHARI":"assets/pilots/BRITHARI.e18216182e.jpg","pilot/BRIVELO":"assets/pilots/BRIVELO.d8f2a231e7.jpg","pilot/BUSHY":"assets/pilots/BUSHY.22cbdd91fa.jpg","pilot/CAANE":"assets/pilots/CAANE.469de34e5e.jpg","pilot/CABEANE":"assets/pilots/CABEANE.a3f9f37902.jpg","pilot/CABERIN":"assets/pilots/CABERIN.5919185f31.jpg","pilot/CAKOOLA":"assets/pilots/CAKOOLA.410a91f525.jpg","pilot/CALADEK":"assets/pilots/CALADEK.4b0d375c6b.jpg","pilot/CALAOLA":"assets/pilots/CALAOLA.7d0d031d3c.jpg","pilot/CALIO":"assets/pilots/CALIO.3ba35956ce.jpg","pilot/CALOSH":"assets/pilots/CALOSH.a4d55479d5.jpg","pilot/CANUAR":"assets/pilots/CANUAR.224b61c8a2.jpg","pilot/CARIEL":"assets/pilots/CARIEL.5798c71984.jpg","pilot/CARIO":"assets/pilots/CARIO.fcc67b00ee.jpg","pilot/CAVEUS":"assets/pilots/CAVEUS.02883f1250.jpg","pilot/CITADEL":"assets/pilots/CITADEL.ee7edc065c.jpg","pilot/COMET":"assets/pilots/COMET.0af72b6f6d.jpg","pilot/CORANE":"assets/pilots/CORANE.c7026949b3.jpg","pilot/CORBEEK":"assets/pilots/CORBEEK.78e1c6ddb3.jpg","pilot/CORBEMO":"assets/pilots/CORBEMO.46051982a0.jpg","pilot/CORLILIA":"assets/pilots/CORLILIA.658f4b32f5.jpg","pilot/CORN":"assets/pilots/CORN.65f73d8382.jpg","pilot/CORNDO":"assets/pilots/CORNDO.c16588c87e.jpg","pilot/CORNOLY":"assets/pilots/CORNOLY.dae541f7f1.jpg","pilot/CORRARIN":"assets/pilots/CORRARIN.879c9ccf14.jpg","pilot/DAMSEL":"assets/pilots/DAMSEL.adb17d42d3.jpg","pilot/DAREK":"assets/pilots/DAREK.1dfdf1341f.jpg","pilot/DARMAIX":"assets/pilots/DARMAIX.16a5707fa0.jpg","pilot/DARSIEL":"assets/pilots/DARSIEL.58263a8884.jpg","pilot/DARSOANE":"assets/pilots/DARSOANE.3f55e457c7.jpg","pilot/DARSOUS":"assets/pilots/DARSOUS.0e0fe3c67d.jpg","pilot/DARTHANDO":"assets/pilots/DARTHANDO.7c0c96f7cb.jpg","pilot/DARVEAI":"assets/pilots/DARVEAI.57ab31a5af.jpg","pilot/DARVEIA":"assets/pilots/DARVEIA.16f28298b8.jpg","pilot/DARX":"assets/pilots/DARX.4434a58e68.jpg","pilot/DELKO":"assets/pilots/DELKO.5d1e306ef5.jpg","pilot/DELLALIA":"assets/pilots/DELLALIA.1672cffe6e.jpg","pilot/DELLIAR":"assets/pilots/DELLIAR.e5a0375180.jpg","pilot/DELLOANE":"assets/pilots/DELLOANE.73d7910dea.jpg","pilot/DELLORIN":"assets/pilots/DELLORIN.408027cb25.jpg","pilot/DELMADEK":"assets/pilots/DELMADEK.3a826e35b1.jpg","pilot/DELNOUS":"assets/pilots/DELNOUS.4b47348dd5.jpg","pilot/DELNURI":"assets/pilots/DELNURI.3db0ec910b.jpg","pilot/DELRAVE":"assets/pilots/DELRAVE.7b830098b0.jpg","pilot/DELSOKO":"assets/pilots/DELSOKO.e4c15c3589.jpg","pilot/DOE":"assets/pilots/DOE.f54ac28b36.jpg","pilot/DOZER":"assets/pilots/DOZER.0c2e273a78.jpg","pilot/ECHO":"assets/pilots/ECHO.09a66c8cd4.jpg","pilot/EDIN":"assets/pilots/EDIN.db1f037a8e.jpg","pilot/EMAO":"assets/pilots/EMAO.d8fb6d5e8b.jpg","pilot/EMASA":"assets/pilots/EMASA.c01f92b3e1.jpg","pilot/ENSIGN":"assets/pilots/ENSIGN.dc51eec735.jpg","pilot/ERADEK":"assets/pilots/ERADEK.c1e1346d37.jpg","pilot/ESIUS":"assets/pilots/ESIUS.d5003946f3.jpg","pilot/ETHARIN":"assets/pilots/ETHARIN.37961b46f6.jpg","pilot/EVEWEN":"assets/pilots/EVEWEN.66470ad5d0.jpg","pilot/FENKORA":"assets/pilots/FENKORA.725f42bbe3.jpg","pilot/FENLALIA":"assets/pilots/FENLALIA.c2507593a2.jpg","pilot/FENRA":"assets/pilots/FENRA.11faa43159.jpg","pilot/FENSOLO":"assets/pilots/FENSOLO.064bc712e1.jpg","pilot/FENVEKO":"assets/pilots/FENVEKO.925ba3808e.jpg","pilot/FENX":"assets/pilots/FENX.7305adac5b.jpg","pilot/FIEST":"assets/pilots/FIEST.ca4f6072bf.jpg","pilot/FLUME":"assets/pilots/FLUME.99e34640fa.jpg","pilot/FLUX":"assets/pilots/FLUX.53b20c2d11.jpg","pilot/GALBEMO":"assets/pilots/GALBEMO.f3284426f7.jpg","pilot/GALLARA":"assets/pilots/GALLARA.e1443e73cb.jpg","pilot/GALLAUS":"assets/pilots/GALLAUS.7cdb3cfbe5.jpg","pilot/GALLEON":"assets/pilots/GALLEON.4007ec2ba5.jpg","pilot/GALLITH":"assets/pilots/GALLITH.5231762b0e.jpg","pilot/GALMAO":"assets/pilots/GALMAO.52299a1823.jpg","pilot/GALSITH":"assets/pilots/GALSITH.058e4aec4e.jpg","pilot/GALSODEK":"assets/pilots/GALSODEK.4e191dd748.jpg","pilot/GALSOLY":"assets/pilots/GALSOLY.fa08182309.jpg","pilot/GALSOOLA":"assets/pilots/GALSOOLA.4c636b23c0.jpg","pilot/GALSOSA":"assets/pilots/GALSOSA.a65556962b.jpg","pilot/HABEAR":"assets/pilots/HABEAR.c1432e4446.jpg","pilot/HABENE":"assets/pilots/HABENE.b8475db072.jpg","pilot/HAN":"assets/pilots/HAN.1836d0f7c3.jpg","pilot/HANOMO":"assets/pilots/HANOMO.7cda05f9df.jpg","pilot/HANUX":"assets/pilots/HANUX.8eb8d7f010.jpg","pilot/HARENDEK":"assets/pilots/HARENDEK.e332091fbf.jpg","pilot/HASA":"assets/pilots/HASA.264abd8272.jpg","pilot/HORNET":"assets/pilots/HORNET.c42014a776.jpg","pilot/IDIO":"assets/pilots/IDIO.cdde754cbb.jpg","pilot/IKOKO":"assets/pilots/IKOKO.867748a573.jpg","pilot/ILIWEN":"assets/pilots/ILIWEN.bf694ece2f.jpg","pilot/ILORIN":"assets/pilots/ILORIN.b99e2531b1.jpg","pilot/INULY":"assets/pilots/INULY.0d3d7996de.jpg","pilot/IRENMO":"assets/pilots/IRENMO.784036f372.jpg","pilot/IRI":"assets/pilots/IRI.37eadaad4b.jpg","pilot/IRIN":"assets/pilots/IRIN.03619eb27c.jpg","pilot/ISOLO":"assets/pilots/ISOLO.2fb9735223.jpg","pilot/ISORO":"assets/pilots/ISORO.6882648449.jpg","pilot/ITHAX":"assets/pilots/ITHAX.0ead69e72c.jpg","pilot/IVY":"assets/pilots/IVY.473c6f1896.jpg","pilot/JODIOLA":"assets/pilots/JODIOLA.1f05357781.jpg","pilot/JOKO":"assets/pilots/JOKO.b432da81b9.jpg","pilot/JOMASA":"assets/pilots/JOMASA.5e311999c3.jpg","pilot/JORENNE":"assets/pilots/JORENNE.7ac3b3354c.jpg","pilot/JORIRO":"assets/pilots/JORIRO.58e95a465f.jpg","pilot/JORISH":"assets/pilots/JORISH.ecaadefab3.jpg","pilot/JORO":"assets/pilots/JORO.c85885531a.jpg","pilot/JOSORA":"assets/pilots/JOSORA.1cebcfd064.jpg","pilot/JOTHAAR":"assets/pilots/JOTHAAR.b0ce1e8cfd.jpg","pilot/JOUS":"assets/pilots/JOUS.1441533e13.jpg","pilot/JUGGER":"assets/pilots/JUGGER.586ce53079.jpg","pilot/KABEN":"assets/pilots/KABEN.11aeb58071.jpg","pilot/KADIWEN":"assets/pilots/KADIWEN.b7c104428c.jpg","pilot/KAKOAI":"assets/pilots/KAKOAI.6c555dd459.jpg","pilot/KALARA":"assets/pilots/KALARA.dcf1fb3cb3.jpg","pilot/KAMAEL":"assets/pilots/KAMAEL.4b9a715ab4.jpg","pilot/KAMANE":"assets/pilots/KAMANE.9895ab5444.jpg","pilot/KAMASH":"assets/pilots/KAMASH.3f121ebad5.jpg","pilot/KARENAI":"assets/pilots/KARENAI.667042af27.jpg","pilot/KARIIX":"assets/pilots/KARIIX.26a2fc2eb5.jpg","pilot/KASH":"assets/pilots/KASH.e0ac12c2b3.jpg","pilot/KASIRIN":"assets/pilots/KASIRIN.5138c179a9.jpg","pilot/KRUSH":"assets/pilots/KRUSH.334b99716e.jpg","pilot/LONGSHIFT":"assets/pilots/LONGSHIFT.ddbb54691b.jpg","pilot/LUAR":"assets/pilots/LUAR.8e89c5a454.jpg","pilot/LUDIRA":"assets/pilots/LUDIRA.650f72fc2c.jpg","pilot/LULAANE":"assets/pilots/LULAANE.b4607cb3ba.jpg","pilot/LULIIA":"assets/pilots/LULIIA.faec6f17f0.jpg","pilot/LUNULO":"assets/pilots/LUNULO.c34b9c91ea.jpg","pilot/LUNUSH":"assets/pilots/LUNUSH.5d211f36a3.jpg","pilot/LUSIEL":"assets/pilots/LUSIEL.d11d50e211.jpg","pilot/LUTHARIN":"assets/pilots/LUTHARIN.3b963f02fd.jpg","pilot/MAESTRO":"assets/pilots/MAESTRO.a123e74967.jpg","pilot/MAIX":"assets/pilots/MAIX.4b2949e043.jpg","pilot/MAKOOLA":"assets/pilots/MAKOOLA.d012951ffc.jpg","pilot/MALIMO":"assets/pilots/MALIMO.46cca662aa.jpg","pilot/MALOANE":"assets/pilots/MALOANE.fb0febbb8f.jpg","pilot/MALOMO":"assets/pilots/MALOMO.5ac14f3af5.jpg","pilot/MAMAOLA":"assets/pilots/MAMAOLA.fd43dae51a.jpg","pilot/MAMIAI":"assets/pilots/MAMIAI.ce98e7b8cc.jpg","pilot/MAMO":"assets/pilots/MAMO.e7c7558b96.jpg","pilot/MANGER":"assets/pilots/MANGER.a0cc5e1ece.jpg","pilot/MASOIX":"assets/pilots/MASOIX.9c1f69c6ea.jpg","pilot/MASON":"assets/pilots/MASON.bb77e506ba.jpg","pilot/MATA":"assets/pilots/MATA.df79b0b771.jpg","pilot/MIBEN":"assets/pilots/MIBEN.ee2acc08ee.jpg","pilot/MILAWEN":"assets/pilots/MILAWEN.3fc4c98f63.jpg","pilot/MILOLY":"assets/pilots/MILOLY.7672bea8a5.jpg","pilot/MIRAVE":"assets/pilots/MIRAVE.860273dbe5.jpg","pilot/MIRIN":"assets/pilots/MIRIN.02fa308242.jpg","pilot/MIRIOLA":"assets/pilots/MIRIOLA.9f4cc46468.jpg","pilot/MIRISA":"assets/pilots/MIRISA.b07a8d02e5.jpg","pilot/MISISH":"assets/pilots/MISISH.14775cdde4.jpg","pilot/MITHAMO":"assets/pilots/MITHAMO.9982e8a201.jpg","pilot/NEBETH":"assets/pilots/NEBETH.0bbd9f6696.jpg","pilot/NEEDLE":"assets/pilots/NEEDLE.5c9752c43d.jpg","pilot/NEKOANE":"assets/pilots/NEKOANE.12595b28fc.jpg","pilot/NEKOIA":"assets/pilots/NEKOIA.6af26fb241.jpg","pilot/NELASA":"assets/pilots/NELASA.9067cbecd6.jpg","pilot/NELOEL":"assets/pilots/NELOEL.bfd6c80df6.jpg","pilot/NEMAIX":"assets/pilots/NEMAIX.ba3482a3d6.jpg","pilot/NEMAMO":"assets/pilots/NEMAMO.99e0c5eb4e.jpg","pilot/NEMATH":"assets/pilots/NEMATH.35c2ca859f.jpg","pilot/NEMIWEN":"assets/pilots/NEMIWEN.3156876f96.jpg","pilot/NEMIX":"assets/pilots/NEMIX.40a2b20d1a.jpg","pilot/NENONE":"assets/pilots/NENONE.b2a5154539.jpg","pilot/NENUSH":"assets/pilots/NENUSH.db3fafa693.jpg","pilot/NENUVE":"assets/pilots/NENUVE.94f14ed8e5.jpg","pilot/NENUX":"assets/pilots/NENUX.f1d1bb0fe0.jpg","pilot/NERENLO":"assets/pilots/NERENLO.fc8e5ae1fc.jpg","pilot/NETHAEL":"assets/pilots/NETHAEL.be820038e5.jpg","pilot/OLIA":"assets/pilots/OLIA.da6136c8fe.jpg","pilot/OLO":"assets/pilots/OLO.9b6a4ab50b.jpg","pilot/OLOEL":"assets/pilots/OLOEL.69aed7c06d.jpg","pilot/OLONE":"assets/pilots/OLONE.4af0e1679c.jpg","pilot/OMAKO":"assets/pilots/OMAKO.ff8f9475a0.jpg","pilot/OMIX":"assets/pilots/OMIX.7e4cce2f55.jpg","pilot/OPAL":"assets/pilots/OPAL.f4ce50ebbd.jpg","pilot/ORA":"assets/pilots/ORA.4c9ef87a50.jpg","pilot/OTH":"assets/pilots/OTH.c00d404eac.jpg","pilot/OVEX":"assets/pilots/OVEX.0e23891b01.jpg","pilot/PEAI":"assets/pilots/PEAI.81428a4df4.jpg","pilot/PEDIRI":"assets/pilots/PEDIRI.ff60b065ac.jpg","pilot/PEKOAR":"assets/pilots/PEKOAR.90011b2608.jpg","pilot/PELOWEN":"assets/pilots/PELOWEN.3961de0010.jpg","pilot/PEMIIX":"assets/pilots/PEMIIX.6e5f68277a.jpg","pilot/PEMIUS":"assets/pilots/PEMIUS.4f961a9e43.jpg","pilot/PENDO":"assets/pilots/PENDO.3a9665e717.jpg","pilot/PENOOLA":"assets/pilots/PENOOLA.2240a3f002.jpg","pilot/PENUEK":"assets/pilots/PENUEK.9e34222510.jpg","pilot/PERAO":"assets/pilots/PERAO.6b386ebdd4.jpg","pilot/PERENSA":"assets/pilots/PERENSA.c2f79395b5.jpg","pilot/PEVETH":"assets/pilots/PEVETH.a7262bbee0.jpg","pilot/PEWEN":"assets/pilots/PEWEN.724de93a6c.jpg","pilot/QUIBEMO":"assets/pilots/QUIBEMO.cf223775f3.jpg","pilot/QUIKOTH":"assets/pilots/QUIKOTH.5b32c6fee0.jpg","pilot/QUILOAI":"assets/pilots/QUILOAI.e681faa75f.jpg","pilot/QUILOX":"assets/pilots/QUILOX.74ddb1971a.jpg","pilot/QUIRI":"assets/pilots/QUIRI.82cec70669.jpg","pilot/RAMPART":"assets/pilots/RAMPART.d688721f54.jpg","pilot/REAPER":"assets/pilots/REAPER.fcf80ec2b0.jpg","pilot/RIPTIDE":"assets/pilots/RIPTIDE.4a3167f030.jpg","pilot/RODIIX":"assets/pilots/RODIIX.86e905da55.jpg","pilot/ROLAMO":"assets/pilots/ROLAMO.2eb683e84d.jpg","pilot/ROLAN":"assets/pilots/ROLAN.490ef29963.jpg","pilot/ROLODEK":"assets/pilots/ROLODEK.722a593429.jpg","pilot/ROLON":"assets/pilots/ROLON.0ea268e065.jpg","pilot/ROSIRIN":"assets/pilots/ROSIRIN.d29bee21d7.jpg","pilot/ROSONDO":"assets/pilots/ROSONDO.66d75c34bc.jpg","pilot/ROTHAIA":"assets/pilots/ROTHAIA.50da709d16.jpg","pilot/SABERO":"assets/pilots/SABERO.1c5a6df9ce.jpg","pilot/SAMAIA":"assets/pilots/SAMAIA.2c22477f3f.jpg","pilot/SANUIA":"assets/pilots/SANUIA.57d607dc33.jpg","pilot/SARAX":"assets/pilots/SARAX.0b9ca8d036.jpg","pilot/SASOKO":"assets/pilots/SASOKO.78f94f903d.jpg","pilot/SATHAANE":"assets/pilots/SATHAANE.8061cd8012.jpg","pilot/SCALES":"assets/pilots/SCALES.87715f6be5.jpg","pilot/SHRAPNEL":"assets/pilots/SHRAPNEL.60bf432658.jpg","pilot/SIPHON":"assets/pilots/SIPHON.64319ecec6.jpg","pilot/SLINGSHOT":"assets/pilots/SLINGSHOT.782ce6f557.jpg","pilot/SPARE01":"assets/pilots/SPARE01.e7bb1001da.jpg","pilot/SPARE02":"assets/pilots/SPARE02.4661694d58.jpg","pilot/SPARE03":"assets/pilots/SPARE03.157488b8ca.jpg","pilot/SPARE04":"assets/pilots/SPARE04.8cee2a69f6.jpg","pilot/SPARE05":"assets/pilots/SPARE05.7b664e7e50.jpg","pilot/SPARE06":"assets/pilots/SPARE06.6784507633.jpg","pilot/SPARE07":"assets/pilots/SPARE07.b83ac8694b.jpg","pilot/SPARE08":"assets/pilots/SPARE08.0f29c38886.jpg","pilot/STRIDER":"assets/pilots/STRIDER.1f777221cb.jpg","pilot/SUNDIAL":"assets/pilots/SUNDIAL.e301dbb8a1.jpg","pilot/TADIWEN":"assets/pilots/TADIWEN.15811ad003.jpg","pilot/TAKOANE":"assets/pilots/TAKOANE.f587bc8275.jpg","pilot/TAKOUS":"assets/pilots/TAKOUS.7e9c0c4788.jpg","pilot/TALOLO":"assets/pilots/TALOLO.f410317b58.jpg","pilot/TALON":"assets/pilots/TALON.98273b2e9a.jpg","pilot/TAMALO":"assets/pilots/TAMALO.64ac4672f5.jpg","pilot/TAMO":"assets/pilots/TAMO.b86f11dac8.jpg","pilot/TANUWEN":"assets/pilots/TANUWEN.fcc7bda948.jpg","pilot/TARIOLA":"assets/pilots/TARIOLA.0ca7697cb8.jpg","pilot/TATHADEK":"assets/pilots/TATHADEK.48680ac564.jpg","pilot/TENACIOUS":"assets/pilots/TENACIOUS.c0e1c59b06.jpg","pilot/TENDER":"assets/pilots/TENDER.83a2dbd7da.jpg","pilot/TOMAHAWK":"assets/pilots/TOMAHAWK.9de0540c54.jpg","pilot/TRACE":"assets/pilots/TRACE.6c835c4aad.jpg","pilot/UDIRA":"assets/pilots/UDIRA.d8360110bd.jpg","pilot/UIX":"assets/pilots/UIX.0fe225230f.jpg","pilot/ULIA":"assets/pilots/ULIA.4a68fe9c11.jpg","pilot/ULINE":"assets/pilots/ULINE.ae7d05e530.jpg","pilot/ULOTH":"assets/pilots/ULOTH.71d6f7c78c.jpg","pilot/URO":"assets/pilots/URO.d153fb9c2a.jpg","pilot/USH":"assets/pilots/USH.931329844e.jpg","pilot/UTHAEL":"assets/pilots/UTHAEL.0a0b4d057c.jpg","pilot/UVELO":"assets/pilots/UVELO.5a0455d006.jpg","pilot/VENURA":"assets/pilots/VENURA.e3180ecfd0.jpg","pilot/VERAO":"assets/pilots/VERAO.f428fc465b.jpg","pilot/VERO":"assets/pilots/VERO.14b60fc958.jpg","pilot/VESIDEK":"assets/pilots/VESIDEK.82ffd6ce1a.jpg","pilot/VEVEAI":"assets/pilots/VEVEAI.c7936c1ee9.jpg","pilot/VEVEOLA":"assets/pilots/VEVEOLA.2cb64352bc.jpg","pilot/VOLT":"assets/pilots/VOLT.80a1160ef3.jpg","pilot/WINGMAN":"assets/pilots/WINGMAN.8d484a3eaa.jpg","pilot/WYLANE":"assets/pilots/WYLANE.2648e8a91d.jpg","pilot/WYMIMO":"assets/pilots/WYMIMO.32b839f8cd.jpg","pilot/WYNE":"assets/pilots/WYNE.efc33aaea6.jpg","pilot/WYRIIX":"assets/pilots/WYRIIX.1cfd32ebf8.jpg","pilot/WYSOOLA":"assets/pilots/WYSOOLA.8c6ed6c54f.jpg","pilot/WYVE":"assets/pilots/WYVE.2bb9ad32fe.jpg","pilot/XABEDEK":"assets/pilots/XABEDEK.eabb0f810c.jpg","pilot/XALAAI":"assets/pilots/XALAAI.36e79f1ad5.jpg","pilot/XAMILO":"assets/pilots/XAMILO.d1585d48b1.jpg","pilot/XANUANE":"assets/pilots/XANUANE.91345c5abe.jpg","pilot/XANUN":"assets/pilots/XANUN.55174b9e74.jpg","pilot/XATHALO":"assets/pilots/XATHALO.d23dd174f6.jpg","pilot/XATHARA":"assets/pilots/XATHARA.de61fbe80f.jpg","pilot/XATHATA":"assets/pilots/XATHATA.f204d7c75c.jpg","pilot/YOMILIA":"assets/pilots/YOMILIA.b03bd1a399.jpg","pilot/YON":"assets/pilots/YON.10cd6d706c.jpg","pilot/YONE":"assets/pilots/YONE.a4357d30ec.jpg","pilot/YONOEK":"assets/pilots/YONOEK.a5e16f1f7d.jpg","pilot/YORARI":"assets/pilots/YORARI.80f6feea10.jpg","pilot/YOVE":"assets/pilots/YOVE.45a3fec698.jpg","pilot/YOVELIA":"assets/pilots/YOVELIA.901c2b6951.jpg","pilot/YOX":"assets/pilots/YOX.8a9d3ef821.jpg","pilot/ZEBEEL":"assets/pilots/ZEBEEL.228eb5f947.jpg","pilot/ZELAANE":"assets/pilots/ZELAANE.c755100e8d.jpg","pilot/ZELIAI":"assets/pilots/ZELIAI.7e8f23f0e2.jpg","pilot/ZERILO":"assets/pilots/ZERILO.648abbdf01.jpg","pilot/ZERIOLA":"assets/pilots/ZERIOLA.a42ba833dd.jpg","pilot/ZESA":"assets/pilots/ZESA.b74ce5ab36.jpg","pilot/ZESONDO":"assets/pilots/ZESONDO.56538e063c.jpg","pilot/ZETH":"assets/pilots/ZETH.7549b5d26e.jpg","pilot/ZETHAVE":"assets/pilots/ZETHAVE.e30f43658b.jpg","pilot/ZEVEOLA":"assets/pilots/ZEVEOLA.5f4f3ddb9b.jpg","pilot/ZODIAC":"assets/pilots/ZODIAC.935c77c2bc.jpg","scene/AANE":"assets/scenes/AANE.19ab7f1c48.webp","scene/ABEKO":"assets/scenes/ABEKO.9618bc50eb.webp","scene/ABERO":"assets/scenes/ABERO.f32bf29b91.webp","scene/ADIX":"assets/scenes/ADIX.35f79e7e67.webp","scene/ALOIX":"assets/scenes/ALOIX.aaede637bf.webp","scene/ANOTH":"assets/scenes/ANOTH.849e56e96b.webp","scene/ANUDEK":"assets/scenes/ANUDEK.c7fc3c6d91.webp","scene/ANVIL":"assets/scenes/ANVIL.2e925512a0.webp","scene/ARARA":"assets/scenes/ARARA.c712c541d4.webp","scene/ARILIA":"assets/scenes/ARILIA.38d174512a.webp","scene/ASTROFOIL":"assets/scenes/ASTROFOIL.442347f8d5.webp","scene/ATHARA":"assets/scenes/ATHARA.5a0dc94b6b.webp","scene/BANDIT":"assets/scenes/BANDIT.9d2d80e3a6.webp","scene/BELBERIN":"assets/scenes/BELBERIN.9dc892d85d.webp","scene/BELDIRI":"assets/scenes/BELDIRI.7d790fdb67.webp","scene/BELKO":"assets/scenes/BELKO.56e1f880d8.webp","scene/BELKOSA":"assets/scenes/BELKOSA.3def476ba0.webp","scene/BELMIDEK":"assets/scenes/BELMIDEK.7b1da9d6b0.webp","scene/BELRENRO":"assets/scenes/BELRENRO.dc9ff56a3a.webp","scene/BELSIAR":"assets/scenes/BELSIAR.a8eaf9d88b.webp","scene/BELSOTH":"assets/scenes/BELSOTH.54a3be9405.webp","scene/BELTHALY":"assets/scenes/BELTHALY.fa15ba2be1.webp","scene/BELTHAX":"assets/scenes/BELTHAX.960367d457.webp","scene/BELWEN":"assets/scenes/BELWEN.767a6c0025.webp","scene/BRILALO":"assets/scenes/BRILALO.a77a04c33f.webp","scene/BRILOLIA":"assets/scenes/BRILOLIA.c6e8d0fca0.webp","scene/BRINOIX":"assets/scenes/BRINOIX.0fa88d1806.webp","scene/BRIOLA":"assets/scenes/BRIOLA.60d0f0ecf5.webp","scene/BRIRAIX":"assets/scenes/BRIRAIX.a6e34af4ca.webp","scene/BRIRENDEK":"assets/scenes/BRIRENDEK.2a8c541585.webp","scene/BRIRENSH":"assets/scenes/BRIRENSH.401b9b289b.webp","scene/BRISH":"assets/scenes/BRISH.b7278bc17a.webp","scene/BRISILIA":"assets/scenes/BRISILIA.ed69a87a70.webp","scene/BRISOO":"assets/scenes/BRISOO.bbf7a9b153.webp","scene/BRITHARI":"assets/scenes/BRITHARI.69bed61ed3.webp","scene/BRIVELO":"assets/scenes/BRIVELO.453abf79fe.webp","scene/BUSHY":"assets/scenes/BUSHY.37f0cffc7e.webp","scene/CAANE":"assets/scenes/CAANE.b5d585ac71.webp","scene/CABEANE":"assets/scenes/CABEANE.ae36719e11.webp","scene/CABERIN":"assets/scenes/CABERIN.a5c4c74ae3.webp","scene/CAKOOLA":"assets/scenes/CAKOOLA.1e9758eb23.webp","scene/CALADEK":"assets/scenes/CALADEK.ede525d8fd.webp","scene/CALAOLA":"assets/scenes/CALAOLA.6ba5fcbd98.webp","scene/CALIO":"assets/scenes/CALIO.dba66ccee1.webp","scene/CALOSH":"assets/scenes/CALOSH.c23b3c6773.webp","scene/CANUAR":"assets/scenes/CANUAR.40963d2f4a.webp","scene/CARIEL":"assets/scenes/CARIEL.09df404ab3.webp","scene/CARIO":"assets/scenes/CARIO.37cd14ba51.webp","scene/CAVEUS":"assets/scenes/CAVEUS.32abffc7b5.webp","scene/CITADEL":"assets/scenes/CITADEL.0c830e6ac4.webp","scene/COMET":"assets/scenes/COMET.738dc2177c.webp","scene/CORANE":"assets/scenes/CORANE.581f169af1.webp","scene/CORBEEK":"assets/scenes/CORBEEK.0873c8c795.webp","scene/CORBEMO":"assets/scenes/CORBEMO.9845817e52.webp","scene/CORLILIA":"assets/scenes/CORLILIA.e40de856b8.webp","scene/CORN":"assets/scenes/CORN.fb1b40e6f8.webp","scene/CORNDO":"assets/scenes/CORNDO.6755bf5e75.webp","scene/CORNOLY":"assets/scenes/CORNOLY.a247f2c406.webp","scene/CORRARIN":"assets/scenes/CORRARIN.bf468113ff.webp","scene/DAMSEL":"assets/scenes/DAMSEL.59812cfeda.webp","scene/DAREK":"assets/scenes/DAREK.7ed92a3ef9.webp","scene/DARMAIX":"assets/scenes/DARMAIX.7a87b1c87a.webp","scene/DARSIEL":"assets/scenes/DARSIEL.baf03ab05a.webp","scene/DARSOANE":"assets/scenes/DARSOANE.4b79c3c341.webp","scene/DARSOUS":"assets/scenes/DARSOUS.3a1ca50d53.webp","scene/DARTHANDO":"assets/scenes/DARTHANDO.709a3ec8f4.webp","scene/DARVEAI":"assets/scenes/DARVEAI.eb63aa53ef.webp","scene/DARVEIA":"assets/scenes/DARVEIA.c37284f6a5.webp","scene/DARX":"assets/scenes/DARX.ff23e4f983.webp","scene/DELKO":"assets/scenes/DELKO.e44a3ebb31.webp","scene/DELLALIA":"assets/scenes/DELLALIA.56350ea109.webp","scene/DELLIAR":"assets/scenes/DELLIAR.4bc6f8803d.webp","scene/DELLOANE":"assets/scenes/DELLOANE.25922c8374.webp","scene/DELLORIN":"assets/scenes/DELLORIN.2d3d679877.webp","scene/DELMADEK":"assets/scenes/DELMADEK.cf8021a033.webp","scene/DELNOUS":"assets/scenes/DELNOUS.c40302e248.webp","scene/DELNURI":"assets/scenes/DELNURI.b339d62834.webp","scene/DELRAVE":"assets/scenes/DELRAVE.ab00b1b3e0.webp","scene/DELSOKO":"assets/scenes/DELSOKO.9dbe840e12.webp","scene/DOE":"assets/scenes/DOE.743094a514.webp","scene/DOZER":"assets/scenes/DOZER.bac0ce0f02.webp","scene/ECHO":"assets/scenes/ECHO.51b039badf.webp","scene/EDIN":"assets/scenes/EDIN.ff5b67b315.webp","scene/EMAO":"assets/scenes/EMAO.ef58a4cac6.webp","scene/EMASA":"assets/scenes/EMASA.5fbe2d99c7.webp","scene/ENSIGN":"assets/scenes/ENSIGN.41d1bdb5e2.webp","scene/ERADEK":"assets/scenes/ERADEK.35a2e666ff.webp","scene/ESIUS":"assets/scenes/ESIUS.5ee12f3398.webp","scene/ETHARIN":"assets/scenes/ETHARIN.f37f637ae5.webp","scene/EVEWEN":"assets/scenes/EVEWEN.e9e75b3920.webp","scene/FENKORA":"assets/scenes/FENKORA.ca6f5e4882.webp","scene/FENLALIA":"assets/scenes/FENLALIA.baec7fbcfd.webp","scene/FENRA":"assets/scenes/FENRA.a47ec27e47.webp","scene/FENSOLO":"assets/scenes/FENSOLO.215f4e42fc.webp","scene/FENVEKO":"assets/scenes/FENVEKO.676de24787.webp","scene/FENX":"assets/scenes/FENX.328d8fd42c.webp","scene/FIEST":"assets/scenes/FIEST.29ffa75d52.webp","scene/FLUME":"assets/scenes/FLUME.831e812850.webp","scene/FLUX":"assets/scenes/FLUX.784c434eca.webp","scene/GALBEMO":"assets/scenes/GALBEMO.2e81ec9091.webp","scene/GALLARA":"assets/scenes/GALLARA.4c68846cbf.webp","scene/GALLAUS":"assets/scenes/GALLAUS.83a12093af.webp","scene/GALLEON":"assets/scenes/GALLEON.b9dcec2de6.webp","scene/GALLITH":"assets/scenes/GALLITH.14fe31bedf.webp","scene/GALMAO":"assets/scenes/GALMAO.b04936aa04.webp","scene/GALSITH":"assets/scenes/GALSITH.49b8a93bba.webp","scene/GALSODEK":"assets/scenes/GALSODEK.a39e47e212.webp","scene/GALSOLY":"assets/scenes/GALSOLY.4d8fb255fd.webp","scene/GALSOOLA":"assets/scenes/GALSOOLA.d6b6071caf.webp","scene/GALSOSA":"assets/scenes/GALSOSA.32a8209bbf.webp","scene/HABEAR":"assets/scenes/HABEAR.c3754c0a42.webp","scene/HABENE":"assets/scenes/HABENE.0e464e5949.webp","scene/HAN":"assets/scenes/HAN.1bd1f99f64.webp","scene/HANOMO":"assets/scenes/HANOMO.93d6b4eca1.webp","scene/HANUX":"assets/scenes/HANUX.71616b98af.webp","scene/HARENDEK":"assets/scenes/HARENDEK.f20919a6f8.webp","scene/HASA":"assets/scenes/HASA.2d56fc617d.webp","scene/HORNET":"assets/scenes/HORNET.f9f87eec8c.webp","scene/IDIO":"assets/scenes/IDIO.bc2d1284c2.webp","scene/IKOKO":"assets/scenes/IKOKO.84f9b70298.webp","scene/ILIWEN":"assets/scenes/ILIWEN.5e02422a12.webp","scene/ILORIN":"assets/scenes/ILORIN.34002ec122.webp","scene/INULY":"assets/scenes/INULY.6f06b4b49f.webp","scene/IRENMO":"assets/scenes/IRENMO.3e96ceeafa.webp","scene/IRI":"assets/scenes/IRI.a76c37a550.webp","scene/IRIN":"assets/scenes/IRIN.cdb27b57e0.webp","scene/ISOLO":"assets/scenes/ISOLO.b910f79333.webp","scene/ISORO":"assets/scenes/ISORO.b05f835a7c.webp","scene/ITHAX":"assets/scenes/ITHAX.28a03e245a.webp","scene/IVY":"assets/scenes/IVY.2253d01f62.webp","scene/JODIOLA":"assets/scenes/JODIOLA.0a429f4a78.webp","scene/JOKO":"assets/scenes/JOKO.7655bf78da.webp","scene/JOMASA":"assets/scenes/JOMASA.d99cd7b43b.webp","scene/JORENNE":"assets/scenes/JORENNE.c6149cf25f.webp","scene/JORIRO":"assets/scenes/JORIRO.d10f1e899a.webp","scene/JORISH":"assets/scenes/JORISH.e3d8d5fbdd.webp","scene/JORO":"assets/scenes/JORO.dc03642cf9.webp","scene/JOSORA":"assets/scenes/JOSORA.32e3d61908.webp","scene/JOTHAAR":"assets/scenes/JOTHAAR.9ea6f9b85b.webp","scene/JOUS":"assets/scenes/JOUS.1d6c9420f6.webp","scene/JUGGER":"assets/scenes/JUGGER.d3181c4ef2.webp","scene/KABEN":"assets/scenes/KABEN.8de422d186.webp","scene/KADIWEN":"assets/scenes/KADIWEN.6c415c4ef9.webp","scene/KAKOAI":"assets/scenes/KAKOAI.d12e6ba560.webp","scene/KALARA":"assets/scenes/KALARA.e99f7c696f.webp","scene/KAMAEL":"assets/scenes/KAMAEL.e197c5ac1d.webp","scene/KAMANE":"assets/scenes/KAMANE.940ea1e93d.webp","scene/KAMASH":"assets/scenes/KAMASH.116ea9f1e1.webp","scene/KARENAI":"assets/scenes/KARENAI.4512e1d9ff.webp","scene/KARIIX":"assets/scenes/KARIIX.23268b67f5.webp","scene/KASH":"assets/scenes/KASH.76634040ff.webp","scene/KASIRIN":"assets/scenes/KASIRIN.645d9f0705.webp","scene/KRUSH":"assets/scenes/KRUSH.fc3cd954e8.webp","scene/LONGSHIFT":"assets/scenes/LONGSHIFT.f9e1adaeff.webp","scene/LUAR":"assets/scenes/LUAR.71d54cf37f.webp","scene/LUDIRA":"assets/scenes/LUDIRA.ec7816d32b.webp","scene/LULAANE":"assets/scenes/LULAANE.51ebe15152.webp","scene/LULIIA":"assets/scenes/LULIIA.9077a35410.webp","scene/LUNULO":"assets/scenes/LUNULO.d1e62aa922.webp","scene/LUNUSH":"assets/scenes/LUNUSH.e452fafce2.webp","scene/LUSIEL":"assets/scenes/LUSIEL.a77d878b97.webp","scene/LUTHARIN":"assets/scenes/LUTHARIN.759ef67ced.webp","scene/MAESTRO":"assets/scenes/MAESTRO.eca4b31129.webp","scene/MAIX":"assets/scenes/MAIX.78642e32c3.webp","scene/MAKOOLA":"assets/scenes/MAKOOLA.7c7e42d0be.webp","scene/MALIMO":"assets/scenes/MALIMO.c9a29152c0.webp","scene/MALOANE":"assets/scenes/MALOANE.de5471baf6.webp","scene/MALOMO":"assets/scenes/MALOMO.ca2b41158c.webp","scene/MAMAOLA":"assets/scenes/MAMAOLA.4dc26ed1a2.webp","scene/MAMIAI":"assets/scenes/MAMIAI.61b2baf567.webp","scene/MAMO":"assets/scenes/MAMO.b283bab210.webp","scene/MANGER":"assets/scenes/MANGER.0468cebff3.webp","scene/MASOIX":"assets/scenes/MASOIX.acaa92bb16.webp","scene/MASON":"assets/scenes/MASON.75cea94d65.webp","scene/MATA":"assets/scenes/MATA.49f9953920.webp","scene/MIBEN":"assets/scenes/MIBEN.15388d4ad6.webp","scene/MILAWEN":"assets/scenes/MILAWEN.4c32be2cad.webp","scene/MILOLY":"assets/scenes/MILOLY.87efbbe09b.webp","scene/MIRAVE":"assets/scenes/MIRAVE.79e2dbd2bd.webp","scene/MIRIN":"assets/scenes/MIRIN.f5b4dfb3f6.webp","scene/MIRIOLA":"assets/scenes/MIRIOLA.2059a5711b.webp","scene/MIRISA":"assets/scenes/MIRISA.ddcf6f697d.webp","scene/MISISH":"assets/scenes/MISISH.911a8a377c.webp","scene/MITHAMO":"assets/scenes/MITHAMO.c71c5ef50e.webp","scene/NEBETH":"assets/scenes/NEBETH.ec1328f005.webp","scene/NEEDLE":"assets/scenes/NEEDLE.3dbf5b9812.webp","scene/NEKOANE":"assets/scenes/NEKOANE.d18e5cb9fc.webp","scene/NEKOIA":"assets/scenes/NEKOIA.dc105b29cc.webp","scene/NELASA":"assets/scenes/NELASA.3e445596c5.webp","scene/NELOEL":"assets/scenes/NELOEL.1ade9e4fc8.webp","scene/NEMAIX":"assets/scenes/NEMAIX.18184f34ef.webp","scene/NEMAMO":"assets/scenes/NEMAMO.5a05761c3b.webp","scene/NEMATH":"assets/scenes/NEMATH.b5b90d5a72.webp","scene/NEMIWEN":"assets/scenes/NEMIWEN.43c49a8286.webp","scene/NEMIX":"assets/scenes/NEMIX.e38446d139.webp","scene/NENONE":"assets/scenes/NENONE.5ebdf3d72e.webp","scene/NENUSH":"assets/scenes/NENUSH.c993178cad.webp","scene/NENUVE":"assets/scenes/NENUVE.ae2897a48c.webp","scene/NENUX":"assets/scenes/NENUX.9e6f103485.webp","scene/NERENLO":"assets/scenes/NERENLO.24fe5d7855.webp","scene/NETHAEL":"assets/scenes/NETHAEL.114b9e3744.webp","scene/OLIA":"assets/scenes/OLIA.ee5b2e13e0.webp","scene/OLO":"assets/scenes/OLO.35b9f3df87.webp","scene/OLOEL":"assets/scenes/OLOEL.da6296c23d.webp","scene/OLONE":"assets/scenes/OLONE.2ac1694841.webp","scene/OMAKO":"assets/scenes/OMAKO.67ed22a958.webp","scene/OMIX":"assets/scenes/OMIX.50f67bdc07.webp","scene/OPAL":"assets/scenes/OPAL.3daa48ed44.webp","scene/ORA":"assets/scenes/ORA.3070108394.webp","scene/OTH":"assets/scenes/OTH.f5503d3437.webp","scene/OVEX":"assets/scenes/OVEX.a68728232f.webp","scene/PEAI":"assets/scenes/PEAI.42c0ff2d2e.webp","scene/PEDIRI":"assets/scenes/PEDIRI.826555c6d7.webp","scene/PEKOAR":"assets/scenes/PEKOAR.3ebc194bfd.webp","scene/PELOWEN":"assets/scenes/PELOWEN.b93e1feb77.webp","scene/PEMIIX":"assets/scenes/PEMIIX.4db83bf174.webp","scene/PEMIUS":"assets/scenes/PEMIUS.e13fbdc352.webp","scene/PENDO":"assets/scenes/PENDO.b016a66667.webp","scene/PENOOLA":"assets/scenes/PENOOLA.b65f3b48ac.webp","scene/PENUEK":"assets/scenes/PENUEK.ff4e63a460.webp","scene/PERAO":"assets/scenes/PERAO.7e573e2b77.webp","scene/PERENSA":"assets/scenes/PERENSA.b312ab0ac6.webp","scene/PEVETH":"assets/scenes/PEVETH.8d93ba651e.webp","scene/PEWEN":"assets/scenes/PEWEN.44fafcbc17.webp","scene/QUIBEMO":"assets/scenes/QUIBEMO.950538197c.webp","scene/QUIKOTH":"assets/scenes/QUIKOTH.a034cc225b.webp","scene/QUILOAI":"assets/scenes/QUILOAI.9543560f08.webp","scene/QUILOX":"assets/scenes/QUILOX.31b123f95c.webp","scene/QUIRI":"assets/scenes/QUIRI.e53cdbed3b.webp","scene/RAMPART":"assets/scenes/RAMPART.c39804e525.webp","scene/REAPER":"assets/scenes/REAPER.d14c0aa60b.webp","scene/RIPTIDE":"assets/scenes/RIPTIDE.c9036541af.webp","scene/RODIIX":"assets/scenes/RODIIX.3d188ea9a0.webp","scene/ROLAMO":"assets/scenes/ROLAMO.107fd45e3c.webp","scene/ROLAN":"assets/scenes/ROLAN.d9e938c145.webp","scene/ROLODEK":"assets/scenes/ROLODEK.968ef4eb57.webp","scene/ROLON":"assets/scenes/ROLON.57ddb77143.webp","scene/ROSIRIN":"assets/scenes/ROSIRIN.6ecfbed451.webp","scene/ROSONDO":"assets/scenes/ROSONDO.3a73615b2d.webp","scene/ROTHAIA":"assets/scenes/ROTHAIA.ecd7513300.webp","scene/SABERO":"assets/scenes/SABERO.8d0ce150ea.webp","scene/SAMAIA":"assets/scenes/SAMAIA.0643b1c910.webp","scene/SANUIA":"assets/scenes/SANUIA.42e5aa4e28.webp","scene/SARAX":"assets/scenes/SARAX.2e7e752e4b.webp","scene/SASOKO":"assets/scenes/SASOKO.864a2df87d.webp","scene/SATHAANE":"assets/scenes/SATHAANE.60583be976.webp","scene/SCALES":"assets/scenes/SCALES.0548e15be5.webp","scene/SHRAPNEL":"assets/scenes/SHRAPNEL.53eb5e756e.webp","scene/SIPHON":"assets/scenes/SIPHON.f8a26b6185.webp","scene/SLINGSHOT":"assets/scenes/SLINGSHOT.93d04d1ef7.webp","scene/SPARE01":"assets/scenes/SPARE01.b8c82ffc82.webp","scene/SPARE02":"assets/scenes/SPARE02.7cebea6d1d.webp","scene/SPARE03":"assets/scenes/SPARE03.d420985727.webp","scene/SPARE04":"assets/scenes/SPARE04.23fb0f067d.webp","scene/SPARE05":"assets/scenes/SPARE05.ac53bf8c68.webp","scene/SPARE06":"assets/scenes/SPARE06.a8814e5a25.webp","scene/SPARE07":"assets/scenes/SPARE07.3f7285ebad.webp","scene/SPARE08":"assets/scenes/SPARE08.2f72e653db.webp","scene/STRIDER":"assets/scenes/STRIDER.a0fccff34e.webp","scene/SUNDIAL":"assets/scenes/SUNDIAL.74ce284aa1.webp","scene/TADIWEN":"assets/scenes/TADIWEN.e57a38e936.webp","scene/TAKOANE":"assets/scenes/TAKOANE.50b7909e7a.webp","scene/TAKOUS":"assets/scenes/TAKOUS.4423f66569.webp","scene/TALOLO":"assets/scenes/TALOLO.a0dc4ff99f.webp","scene/TALON":"assets/scenes/TALON.9ddf0dab5d.webp","scene/TAMALO":"assets/scenes/TAMALO.41f29ec620.webp","scene/TAMO":"assets/scenes/TAMO.dc1c243760.webp","scene/TANUWEN":"assets/scenes/TANUWEN.ff811edd1c.webp","scene/TARIOLA":"assets/scenes/TARIOLA.27f0f779c9.webp","scene/TATHADEK":"assets/scenes/TATHADEK.d69fd8103a.webp","scene/TENACIOUS":"assets/scenes/TENACIOUS.3d447a26ac.webp","scene/TENDER":"assets/scenes/TENDER.e5b9cad127.webp","scene/TOMAHAWK":"assets/scenes/TOMAHAWK.66f74d0f4c.webp","scene/TRACE":"assets/scenes/TRACE.acccb15093.webp","scene/UDIRA":"assets/scenes/UDIRA.68523acad6.webp","scene/UIX":"assets/scenes/UIX.c67a2f0b9c.webp","scene/ULIA":"assets/scenes/ULIA.32294a4cda.webp","scene/ULINE":"assets/scenes/ULINE.ae6d70adb2.webp","scene/ULOTH":"assets/scenes/ULOTH.0c5c64445e.webp","scene/URO":"assets/scenes/URO.153e388940.webp","scene/USH":"assets/scenes/USH.c604379b3c.webp","scene/UTHAEL":"assets/scenes/UTHAEL.a7c79f3ad8.webp","scene/UVELO":"assets/scenes/UVELO.202792959e.webp","scene/VENURA":"assets/scenes/VENURA.c70cba92c1.webp","scene/VERAO":"assets/scenes/VERAO.c941b75d70.webp","scene/VERO":"assets/scenes/VERO.330b7b1984.webp","scene/VESIDEK":"assets/scenes/VESIDEK.c661caa013.webp","scene/VEVEAI":"assets/scenes/VEVEAI.6763404fdd.webp","scene/VEVEOLA":"assets/scenes/VEVEOLA.b6fc585b22.webp","scene/VOLT":"assets/scenes/VOLT.6bc64f10d3.webp","scene/WINGMAN":"assets/scenes/WINGMAN.113acd08b6.webp","scene/WYLANE":"assets/scenes/WYLANE.c0b7a9caa0.webp","scene/WYMIMO":"assets/scenes/WYMIMO.02ae42e2da.webp","scene/WYNE":"assets/scenes/WYNE.0ba11f9e6d.webp","scene/WYRIIX":"assets/scenes/WYRIIX.e58f8d1fe8.webp","scene/WYSOOLA":"assets/scenes/WYSOOLA.2bbeb36c29.webp","scene/WYVE":"assets/scenes/WYVE.e46330e1cc.webp","scene/XABEDEK":"assets/scenes/XABEDEK.b958807c03.webp","scene/XALAAI":"assets/scenes/XALAAI.c0c25fa102.webp","scene/XAMILO":"assets/scenes/XAMILO.762ff37de6.webp","scene/XANUANE":"assets/scenes/XANUANE.910251a46c.webp","scene/XANUN":"assets/scenes/XANUN.adb3e06952.webp","scene/XATHALO":"assets/scenes/XATHALO.b060046450.webp","scene/XATHARA":"assets/scenes/XATHARA.755e04f211.webp","scene/XATHATA":"assets/scenes/XATHATA.8e3b0348a0.webp","scene/YOMILIA":"assets/scenes/YOMILIA.172a4b32ca.webp","scene/YON":"assets/scenes/YON.96a08a3e46.webp","scene/YONE":"assets/scenes/YONE.dafec6cd55.webp","scene/YONOEK":"assets/scenes/YONOEK.913e824f05.webp","scene/YORARI":"assets/scenes/YORARI.593a045f66.webp","scene/YOVE":"assets/scenes/YOVE.1099c24040.webp","scene/YOVELIA":"assets/scenes/YOVELIA.53f7797d55.webp","scene/YOX":"assets/scenes/YOX.a22bebea1c.webp","scene/ZEBEEL":"assets/scenes/ZEBEEL.81939caf01.webp","scene/ZELAANE":"assets/scenes/ZELAANE.de30adb53d.webp","scene/ZELIAI":"assets/scenes/ZELIAI.1103f8e748.webp","scene/ZERILO":"assets/scenes/ZERILO.b4565df95b.webp","scene/ZERIOLA":"assets/scenes/ZERIOLA.01e889f7d1.webp","scene/ZESA":"assets/scenes/ZESA.25026f238e.webp","scene/ZESONDO":"assets/scenes/ZESONDO.3899ccfed5.webp","scene/ZETH":"assets/scenes/ZETH.446cb00c81.webp","scene/ZETHAVE":"assets/scenes/ZETHAVE.9ae652bfce.webp","scene/ZEVEOLA":"assets/scenes/ZEVEOLA.a661c6ef0f.webp","scene/ZODIAC":"assets/scenes/ZODIAC.cf92a6f4c3.webp","portrait/sheet-1":"assets/portraits/sheet-1.044e47199d.webp","portrait/sheet-2":"assets/portraits/sheet-2.a0a86a6b7e.webp","portrait/sheet-3":"assets/portraits/sheet-3.c17b5b3caa.webp","portrait/sheet-4":"assets/portraits/sheet-4.3cc95a8dc5.webp","portrait/sheet-5":"assets/portraits/sheet-5.a07207cfc3.webp","portrait/sheet-6":"assets/portraits/sheet-6.7534142ada.webp","ability-art/sheet-001":"assets/ability-art/sheet-001.2ec4703618.webp","ability-art/sheet-002":"assets/ability-art/sheet-002.ab85ca0c29.webp","ability-art/sheet-003":"assets/ability-art/sheet-003.cc5fe9ae14.webp","ability-art/sheet-004":"assets/ability-art/sheet-004.33c57e94d9.webp","ability-art/sheet-005":"assets/ability-art/sheet-005.08ccfb8c12.webp","ability-art/sheet-006":"assets/ability-art/sheet-006.09736c24b3.webp","ability-art/sheet-007":"assets/ability-art/sheet-007.1a34aaaa74.webp","ability-art/sheet-008":"assets/ability-art/sheet-008.817e3fc1cb.webp","ability-art/sheet-009":"assets/ability-art/sheet-009.2762c46df3.webp","ability-art/sheet-010":"assets/ability-art/sheet-010.9ead9e0640.webp","ability-art/sheet-011":"assets/ability-art/sheet-011.48943648d1.webp","ability-art/sheet-012":"assets/ability-art/sheet-012.a8af122197.webp","ability-art/sheet-013":"assets/ability-art/sheet-013.c654e54954.webp","ability-art/sheet-014":"assets/ability-art/sheet-014.752198be26.webp","ability-art/sheet-015":"assets/ability-art/sheet-015.76ffffb133.webp","ability-art/sheet-016":"assets/ability-art/sheet-016.ee9e279158.webp","ability-art/sheet-017":"assets/ability-art/sheet-017.d33e22612c.webp","ability-art/sheet-018":"assets/ability-art/sheet-018.200b29650d.webp","ability-art/sheet-019":"assets/ability-art/sheet-019.6c7c4b5457.webp","ability-art/sheet-020":"assets/ability-art/sheet-020.3976e49bbc.webp","ability-art/sheet-021":"assets/ability-art/sheet-021.00d89ab101.webp","ability-art/sheet-022":"assets/ability-art/sheet-022.cc54e973b7.webp","ability-art/sheet-023":"assets/ability-art/sheet-023.1eb73a36c9.webp","ability-art/sheet-024":"assets/ability-art/sheet-024.64c7560bd5.webp","ability-art/sheet-025":"assets/ability-art/sheet-025.33f41b05ff.webp","ability-art/sheet-026":"assets/ability-art/sheet-026.e8f968001a.webp","ability-art/sheet-027":"assets/ability-art/sheet-027.e04c3e4498.webp","ability-art/sheet-028":"assets/ability-art/sheet-028.2474e58284.webp","ability-art/sheet-029":"assets/ability-art/sheet-029.a82c94b965.webp","ability-art/sheet-030":"assets/ability-art/sheet-030.0d37643fab.webp","ability-art/sheet-031":"assets/ability-art/sheet-031.3dcc47848f.webp","ability-art/sheet-032":"assets/ability-art/sheet-032.2a99a7754c.webp","ability-art/sheet-033":"assets/ability-art/sheet-033.8ad0a26d7b.webp","ability-art/sheet-034":"assets/ability-art/sheet-034.0b30c196fb.webp","ability-art/sheet-035":"assets/ability-art/sheet-035.2bfef61172.webp","ability-art/sheet-036":"assets/ability-art/sheet-036.6ed390a961.webp","ability-art/sheet-037":"assets/ability-art/sheet-037.3b833b29f6.webp","ability-art/sheet-038":"assets/ability-art/sheet-038.503980778d.webp","ability-art/sheet-039":"assets/ability-art/sheet-039.eb7e6d234d.webp","ability-art/sheet-040":"assets/ability-art/sheet-040.c55d9339d5.webp","ability-art/sheet-041":"assets/ability-art/sheet-041.2e724301d1.webp","ability-art/sheet-042":"assets/ability-art/sheet-042.ed47514015.webp","ability-art/sheet-043":"assets/ability-art/sheet-043.68b9e2ddb6.webp","ability-art/sheet-044":"assets/ability-art/sheet-044.d82e8bb731.webp","ability-art/sheet-045":"assets/ability-art/sheet-045.2bf03bfe56.webp","ability-art/sheet-046":"assets/ability-art/sheet-046.02081221da.webp","ability-art/sheet-047":"assets/ability-art/sheet-047.a92bfd17bd.webp","ability-art/sheet-048":"assets/ability-art/sheet-048.0871ec3b13.webp","ability-art/sheet-049":"assets/ability-art/sheet-049.3ec4537326.webp","ability-art/sheet-050":"assets/ability-art/sheet-050.b872ba2524.webp","ability-art/sheet-051":"assets/ability-art/sheet-051.83b5c11397.webp","ability-art/sheet-052":"assets/ability-art/sheet-052.af5e18d1c1.webp","ability-art/sheet-053":"assets/ability-art/sheet-053.c384179c46.webp","ability-art/sheet-054":"assets/ability-art/sheet-054.29b90622f2.webp","ability-art/sheet-055":"assets/ability-art/sheet-055.1253c94c87.webp","ability-art/sheet-056":"assets/ability-art/sheet-056.78647f29cd.webp","ability-art/sheet-057":"assets/ability-art/sheet-057.d9936bdd1d.webp","ability-art/sheet-058":"assets/ability-art/sheet-058.b4e6b94572.webp","ability-art/sheet-059":"assets/ability-art/sheet-059.47e7c209fe.webp","ability-art/sheet-060":"assets/ability-art/sheet-060.a0723852cb.webp","ability-art/sheet-061":"assets/ability-art/sheet-061.b7b0ed4035.webp","ability-art/sheet-062":"assets/ability-art/sheet-062.171f56935b.webp","ability-art/sheet-063":"assets/ability-art/sheet-063.65c31a32e2.webp","ability-art/sheet-064":"assets/ability-art/sheet-064.89f1045cd9.webp","ability-art/sheet-065":"assets/ability-art/sheet-065.8e0ee5b800.webp","ability-art/sheet-066":"assets/ability-art/sheet-066.3db3c55db7.webp","ability-art/sheet-067":"assets/ability-art/sheet-067.8263e83e8b.webp","ability-art/sheet-068":"assets/ability-art/sheet-068.f1bfb3900a.webp","ability-art/sheet-069":"assets/ability-art/sheet-069.30a2fe8110.webp","ability-art/sheet-070":"assets/ability-art/sheet-070.a9d9f53fb4.webp","ability-art/sheet-071":"assets/ability-art/sheet-071.deae7ee66b.webp","ability-art/sheet-072":"assets/ability-art/sheet-072.272031fd4c.webp","ability-art/sheet-073":"assets/ability-art/sheet-073.fbd59ab16d.webp","ability-art/sheet-074":"assets/ability-art/sheet-074.ae4a702b98.webp","ability-art/sheet-075":"assets/ability-art/sheet-075.8d44aa4759.webp","ability-art/sheet-076":"assets/ability-art/sheet-076.feeb5989d4.webp","ability-art/sheet-077":"assets/ability-art/sheet-077.948fb42d08.webp","ability-art/sheet-078":"assets/ability-art/sheet-078.c3d8b84f32.webp","ability-art/sheet-079":"assets/ability-art/sheet-079.c8afb3fe2f.webp","ability-art/sheet-080":"assets/ability-art/sheet-080.c1f316a007.webp","ability-art/sheet-081":"assets/ability-art/sheet-081.fdb920d335.webp","ability-art/sheet-082":"assets/ability-art/sheet-082.78052204fb.webp","ability-art/sheet-083":"assets/ability-art/sheet-083.3ebcd1dae4.webp","ability-art/sheet-084":"assets/ability-art/sheet-084.4c68f3d5e9.webp","ability-art/sheet-085":"assets/ability-art/sheet-085.ac6812cae0.webp","ability-art/sheet-086":"assets/ability-art/sheet-086.10240bda99.webp","ability-art/sheet-087":"assets/ability-art/sheet-087.e7cfb8a8b3.webp","ability-art/sheet-088":"assets/ability-art/sheet-088.913cbbc734.webp","ability-art/sheet-089":"assets/ability-art/sheet-089.093dcaec4e.webp","ability-art/sheet-090":"assets/ability-art/sheet-090.e9f171399b.webp","ability-art/sheet-091":"assets/ability-art/sheet-091.1b9427f4b8.webp","ability-art/sheet-092":"assets/ability-art/sheet-092.aac381f02d.webp","ability-art/sheet-093":"assets/ability-art/sheet-093.c02ee3301e.webp","ability-art/sheet-094":"assets/ability-art/sheet-094.4a296b0365.webp","ability-art/sheet-095":"assets/ability-art/sheet-095.2c2d7a1f59.webp","ability-art/sheet-096":"assets/ability-art/sheet-096.bc43773fc4.webp","ability-art/sheet-097":"assets/ability-art/sheet-097.41db3e1afb.webp","ability-art/sheet-098":"assets/ability-art/sheet-098.679f73681e.webp","ability-art/sheet-099":"assets/ability-art/sheet-099.6ffae29052.webp","ability-art/sheet-100":"assets/ability-art/sheet-100.9f30db4c1d.webp","ability-art/sheet-101":"assets/ability-art/sheet-101.b8121b6fe7.webp","ability-art/sheet-102":"assets/ability-art/sheet-102.50d8248f9a.webp","ability-art/sheet-103":"assets/ability-art/sheet-103.0899e3b53a.webp","ability-art/sheet-104":"assets/ability-art/sheet-104.e77a09a221.webp","ability-art/sheet-105":"assets/ability-art/sheet-105.7501ed9127.webp","ability-art/sheet-106":"assets/ability-art/sheet-106.6d63f6993b.webp","ability-art/sheet-107":"assets/ability-art/sheet-107.2448e11dc3.webp","ability-art/sheet-108":"assets/ability-art/sheet-108.a290c2249a.webp","ability-art/sheet-109":"assets/ability-art/sheet-109.ad147ce312.webp","ability-art/sheet-110":"assets/ability-art/sheet-110.1ebfadf7a6.webp","ability-art/sheet-111":"assets/ability-art/sheet-111.60c40f432c.webp","ability-art/sheet-112":"assets/ability-art/sheet-112.f3ccbd6f30.webp","ability-art/sheet-113":"assets/ability-art/sheet-113.080bdf0055.webp","ability-art/sheet-114":"assets/ability-art/sheet-114.08aa5da754.webp","ability-art/sheet-115":"assets/ability-art/sheet-115.63c2e2b979.webp","ability-art/sheet-116":"assets/ability-art/sheet-116.130006f485.webp","ability-art/sheet-117":"assets/ability-art/sheet-117.de1ceb9d0a.webp","ability-art/sheet-118":"assets/ability-art/sheet-118.5f67a2c695.webp","ability-art/sheet-119":"assets/ability-art/sheet-119.bfa62ca10c.webp","ability-art/sheet-120":"assets/ability-art/sheet-120.bd2260fbbf.webp","ability-art/sheet-121":"assets/ability-art/sheet-121.3be8980fcf.webp","foe-art/binder":"assets/foe-art/binder.ede8fa8436.webp","foe-art/biter":"assets/foe-art/biter.14648d0d95.webp","foe-art/brute":"assets/foe-art/brute.5df5f7a51b.webp","foe-art/bulwark":"assets/foe-art/bulwark.fff3481bdb.webp","foe-art/harrier":"assets/foe-art/harrier.3a6d1ead93.webp","foe-art/kiter":"assets/foe-art/kiter.8b1a6b792b.webp","foe-art/lurker":"assets/foe-art/lurker.8a31b45204.webp","foe-art/stinger":"assets/foe-art/stinger.2b20acffaf.webp","foe-art/tidecaller":"assets/foe-art/tidecaller.a370e0ab25.webp","foe-art/warden":"assets/foe-art/warden.1abcc51b46.webp"};
+window.T.BUILD = {"version":"2.152.0","playtest":false};
+window.T.ART = {"pilot/AANE":"assets/pilots/AANE.aa751eab20.jpg","pilot/ABEKO":"assets/pilots/ABEKO.4956f52518.jpg","pilot/ABERO":"assets/pilots/ABERO.6dcf9c64d2.jpg","pilot/ADIX":"assets/pilots/ADIX.62b6e53177.jpg","pilot/ALOIX":"assets/pilots/ALOIX.43e4999b34.jpg","pilot/ANOTH":"assets/pilots/ANOTH.8c8ba3872e.jpg","pilot/ANUDEK":"assets/pilots/ANUDEK.c78e66febd.jpg","pilot/ANVIL":"assets/pilots/ANVIL.d03812188c.jpg","pilot/ARARA":"assets/pilots/ARARA.a9a5f5e370.jpg","pilot/ARILIA":"assets/pilots/ARILIA.811131207d.jpg","pilot/ASTROFOIL":"assets/pilots/ASTROFOIL.5c9fa6f14d.jpg","pilot/ATHARA":"assets/pilots/ATHARA.566837ceea.jpg","pilot/BANDIT":"assets/pilots/BANDIT.09391a446f.jpg","pilot/BELBERIN":"assets/pilots/BELBERIN.fe552f843d.jpg","pilot/BELDIRI":"assets/pilots/BELDIRI.bb899d0989.jpg","pilot/BELKO":"assets/pilots/BELKO.bf1893ac6e.jpg","pilot/BELKOSA":"assets/pilots/BELKOSA.d1e9a15be1.jpg","pilot/BELMIDEK":"assets/pilots/BELMIDEK.9f9b46dd53.jpg","pilot/BELRENRO":"assets/pilots/BELRENRO.a8d1afd2ec.jpg","pilot/BELSIAR":"assets/pilots/BELSIAR.3421845c80.jpg","pilot/BELSOTH":"assets/pilots/BELSOTH.ddc38ecbd4.jpg","pilot/BELTHALY":"assets/pilots/BELTHALY.9ca6a590b5.jpg","pilot/BELTHAX":"assets/pilots/BELTHAX.9f4f52106b.jpg","pilot/BELWEN":"assets/pilots/BELWEN.bdae9555bc.jpg","pilot/BRILALO":"assets/pilots/BRILALO.14e17f0927.jpg","pilot/BRILOLIA":"assets/pilots/BRILOLIA.8c33011094.jpg","pilot/BRINOIX":"assets/pilots/BRINOIX.eba758068e.jpg","pilot/BRIOLA":"assets/pilots/BRIOLA.d016ba9df1.jpg","pilot/BRIRAIX":"assets/pilots/BRIRAIX.ad5523ef69.jpg","pilot/BRIRENDEK":"assets/pilots/BRIRENDEK.90737d54a7.jpg","pilot/BRIRENSH":"assets/pilots/BRIRENSH.f20abe0839.jpg","pilot/BRISH":"assets/pilots/BRISH.7ffedf9d77.jpg","pilot/BRISILIA":"assets/pilots/BRISILIA.55b830452a.jpg","pilot/BRISOO":"assets/pilots/BRISOO.29b1ec396c.jpg","pilot/BRITHARI":"assets/pilots/BRITHARI.e18216182e.jpg","pilot/BRIVELO":"assets/pilots/BRIVELO.d8f2a231e7.jpg","pilot/BUSHY":"assets/pilots/BUSHY.22cbdd91fa.jpg","pilot/CAANE":"assets/pilots/CAANE.469de34e5e.jpg","pilot/CABEANE":"assets/pilots/CABEANE.a3f9f37902.jpg","pilot/CABERIN":"assets/pilots/CABERIN.5919185f31.jpg","pilot/CAKOOLA":"assets/pilots/CAKOOLA.410a91f525.jpg","pilot/CALADEK":"assets/pilots/CALADEK.4b0d375c6b.jpg","pilot/CALAOLA":"assets/pilots/CALAOLA.7d0d031d3c.jpg","pilot/CALIO":"assets/pilots/CALIO.3ba35956ce.jpg","pilot/CALOSH":"assets/pilots/CALOSH.a4d55479d5.jpg","pilot/CANUAR":"assets/pilots/CANUAR.224b61c8a2.jpg","pilot/CARIEL":"assets/pilots/CARIEL.5798c71984.jpg","pilot/CARIO":"assets/pilots/CARIO.fcc67b00ee.jpg","pilot/CAVEUS":"assets/pilots/CAVEUS.02883f1250.jpg","pilot/CITADEL":"assets/pilots/CITADEL.ee7edc065c.jpg","pilot/COMET":"assets/pilots/COMET.0af72b6f6d.jpg","pilot/CORANE":"assets/pilots/CORANE.c7026949b3.jpg","pilot/CORBEEK":"assets/pilots/CORBEEK.78e1c6ddb3.jpg","pilot/CORBEMO":"assets/pilots/CORBEMO.46051982a0.jpg","pilot/CORLILIA":"assets/pilots/CORLILIA.658f4b32f5.jpg","pilot/CORN":"assets/pilots/CORN.65f73d8382.jpg","pilot/CORNDO":"assets/pilots/CORNDO.c16588c87e.jpg","pilot/CORNOLY":"assets/pilots/CORNOLY.dae541f7f1.jpg","pilot/CORRARIN":"assets/pilots/CORRARIN.879c9ccf14.jpg","pilot/DAMSEL":"assets/pilots/DAMSEL.adb17d42d3.jpg","pilot/DAREK":"assets/pilots/DAREK.1dfdf1341f.jpg","pilot/DARMAIX":"assets/pilots/DARMAIX.16a5707fa0.jpg","pilot/DARSIEL":"assets/pilots/DARSIEL.58263a8884.jpg","pilot/DARSOANE":"assets/pilots/DARSOANE.3f55e457c7.jpg","pilot/DARSOUS":"assets/pilots/DARSOUS.0e0fe3c67d.jpg","pilot/DARTHANDO":"assets/pilots/DARTHANDO.7c0c96f7cb.jpg","pilot/DARVEAI":"assets/pilots/DARVEAI.57ab31a5af.jpg","pilot/DARVEIA":"assets/pilots/DARVEIA.16f28298b8.jpg","pilot/DARX":"assets/pilots/DARX.4434a58e68.jpg","pilot/DELKO":"assets/pilots/DELKO.5d1e306ef5.jpg","pilot/DELLALIA":"assets/pilots/DELLALIA.1672cffe6e.jpg","pilot/DELLIAR":"assets/pilots/DELLIAR.e5a0375180.jpg","pilot/DELLOANE":"assets/pilots/DELLOANE.73d7910dea.jpg","pilot/DELLORIN":"assets/pilots/DELLORIN.408027cb25.jpg","pilot/DELMADEK":"assets/pilots/DELMADEK.3a826e35b1.jpg","pilot/DELNOUS":"assets/pilots/DELNOUS.4b47348dd5.jpg","pilot/DELNURI":"assets/pilots/DELNURI.3db0ec910b.jpg","pilot/DELRAVE":"assets/pilots/DELRAVE.7b830098b0.jpg","pilot/DELSOKO":"assets/pilots/DELSOKO.e4c15c3589.jpg","pilot/DOE":"assets/pilots/DOE.f54ac28b36.jpg","pilot/DOZER":"assets/pilots/DOZER.0c2e273a78.jpg","pilot/ECHO":"assets/pilots/ECHO.09a66c8cd4.jpg","pilot/EDIN":"assets/pilots/EDIN.db1f037a8e.jpg","pilot/EMAO":"assets/pilots/EMAO.d8fb6d5e8b.jpg","pilot/EMASA":"assets/pilots/EMASA.c01f92b3e1.jpg","pilot/ENSIGN":"assets/pilots/ENSIGN.dc51eec735.jpg","pilot/ERADEK":"assets/pilots/ERADEK.c1e1346d37.jpg","pilot/ESIUS":"assets/pilots/ESIUS.d5003946f3.jpg","pilot/ETHARIN":"assets/pilots/ETHARIN.37961b46f6.jpg","pilot/EVEWEN":"assets/pilots/EVEWEN.66470ad5d0.jpg","pilot/FENKORA":"assets/pilots/FENKORA.725f42bbe3.jpg","pilot/FENLALIA":"assets/pilots/FENLALIA.c2507593a2.jpg","pilot/FENRA":"assets/pilots/FENRA.11faa43159.jpg","pilot/FENSOLO":"assets/pilots/FENSOLO.064bc712e1.jpg","pilot/FENVEKO":"assets/pilots/FENVEKO.925ba3808e.jpg","pilot/FENX":"assets/pilots/FENX.7305adac5b.jpg","pilot/FIEST":"assets/pilots/FIEST.ca4f6072bf.jpg","pilot/FLUME":"assets/pilots/FLUME.99e34640fa.jpg","pilot/FLUX":"assets/pilots/FLUX.53b20c2d11.jpg","pilot/GALBEMO":"assets/pilots/GALBEMO.f3284426f7.jpg","pilot/GALLARA":"assets/pilots/GALLARA.e1443e73cb.jpg","pilot/GALLAUS":"assets/pilots/GALLAUS.7cdb3cfbe5.jpg","pilot/GALLEON":"assets/pilots/GALLEON.4007ec2ba5.jpg","pilot/GALLITH":"assets/pilots/GALLITH.5231762b0e.jpg","pilot/GALMAO":"assets/pilots/GALMAO.52299a1823.jpg","pilot/GALSITH":"assets/pilots/GALSITH.058e4aec4e.jpg","pilot/GALSODEK":"assets/pilots/GALSODEK.4e191dd748.jpg","pilot/GALSOLY":"assets/pilots/GALSOLY.fa08182309.jpg","pilot/GALSOOLA":"assets/pilots/GALSOOLA.4c636b23c0.jpg","pilot/GALSOSA":"assets/pilots/GALSOSA.a65556962b.jpg","pilot/HABEAR":"assets/pilots/HABEAR.c1432e4446.jpg","pilot/HABENE":"assets/pilots/HABENE.b8475db072.jpg","pilot/HAN":"assets/pilots/HAN.1836d0f7c3.jpg","pilot/HANOMO":"assets/pilots/HANOMO.7cda05f9df.jpg","pilot/HANUX":"assets/pilots/HANUX.8eb8d7f010.jpg","pilot/HARENDEK":"assets/pilots/HARENDEK.e332091fbf.jpg","pilot/HASA":"assets/pilots/HASA.264abd8272.jpg","pilot/HORNET":"assets/pilots/HORNET.c42014a776.jpg","pilot/IDIO":"assets/pilots/IDIO.cdde754cbb.jpg","pilot/IKOKO":"assets/pilots/IKOKO.867748a573.jpg","pilot/ILIWEN":"assets/pilots/ILIWEN.bf694ece2f.jpg","pilot/ILORIN":"assets/pilots/ILORIN.b99e2531b1.jpg","pilot/INULY":"assets/pilots/INULY.0d3d7996de.jpg","pilot/IRENMO":"assets/pilots/IRENMO.784036f372.jpg","pilot/IRI":"assets/pilots/IRI.37eadaad4b.jpg","pilot/IRIN":"assets/pilots/IRIN.03619eb27c.jpg","pilot/ISOLO":"assets/pilots/ISOLO.2fb9735223.jpg","pilot/ISORO":"assets/pilots/ISORO.6882648449.jpg","pilot/ITHAX":"assets/pilots/ITHAX.0ead69e72c.jpg","pilot/IVY":"assets/pilots/IVY.473c6f1896.jpg","pilot/JODIOLA":"assets/pilots/JODIOLA.1f05357781.jpg","pilot/JOKO":"assets/pilots/JOKO.b432da81b9.jpg","pilot/JOMASA":"assets/pilots/JOMASA.5e311999c3.jpg","pilot/JORENNE":"assets/pilots/JORENNE.7ac3b3354c.jpg","pilot/JORIRO":"assets/pilots/JORIRO.58e95a465f.jpg","pilot/JORISH":"assets/pilots/JORISH.ecaadefab3.jpg","pilot/JORO":"assets/pilots/JORO.c85885531a.jpg","pilot/JOSORA":"assets/pilots/JOSORA.1cebcfd064.jpg","pilot/JOTHAAR":"assets/pilots/JOTHAAR.b0ce1e8cfd.jpg","pilot/JOUS":"assets/pilots/JOUS.1441533e13.jpg","pilot/JUGGER":"assets/pilots/JUGGER.586ce53079.jpg","pilot/KABEN":"assets/pilots/KABEN.11aeb58071.jpg","pilot/KADIWEN":"assets/pilots/KADIWEN.b7c104428c.jpg","pilot/KAKOAI":"assets/pilots/KAKOAI.6c555dd459.jpg","pilot/KALARA":"assets/pilots/KALARA.dcf1fb3cb3.jpg","pilot/KAMAEL":"assets/pilots/KAMAEL.4b9a715ab4.jpg","pilot/KAMANE":"assets/pilots/KAMANE.9895ab5444.jpg","pilot/KAMASH":"assets/pilots/KAMASH.3f121ebad5.jpg","pilot/KARENAI":"assets/pilots/KARENAI.667042af27.jpg","pilot/KARIIX":"assets/pilots/KARIIX.26a2fc2eb5.jpg","pilot/KASH":"assets/pilots/KASH.e0ac12c2b3.jpg","pilot/KASIRIN":"assets/pilots/KASIRIN.5138c179a9.jpg","pilot/KRUSH":"assets/pilots/KRUSH.334b99716e.jpg","pilot/LONGSHIFT":"assets/pilots/LONGSHIFT.ddbb54691b.jpg","pilot/LUAR":"assets/pilots/LUAR.8e89c5a454.jpg","pilot/LUDIRA":"assets/pilots/LUDIRA.650f72fc2c.jpg","pilot/LULAANE":"assets/pilots/LULAANE.b4607cb3ba.jpg","pilot/LULIIA":"assets/pilots/LULIIA.faec6f17f0.jpg","pilot/LUNULO":"assets/pilots/LUNULO.c34b9c91ea.jpg","pilot/LUNUSH":"assets/pilots/LUNUSH.5d211f36a3.jpg","pilot/LUSIEL":"assets/pilots/LUSIEL.d11d50e211.jpg","pilot/LUTHARIN":"assets/pilots/LUTHARIN.3b963f02fd.jpg","pilot/MAESTRO":"assets/pilots/MAESTRO.a123e74967.jpg","pilot/MAIX":"assets/pilots/MAIX.4b2949e043.jpg","pilot/MAKOOLA":"assets/pilots/MAKOOLA.d012951ffc.jpg","pilot/MALIMO":"assets/pilots/MALIMO.46cca662aa.jpg","pilot/MALOANE":"assets/pilots/MALOANE.fb0febbb8f.jpg","pilot/MALOMO":"assets/pilots/MALOMO.5ac14f3af5.jpg","pilot/MAMAOLA":"assets/pilots/MAMAOLA.fd43dae51a.jpg","pilot/MAMIAI":"assets/pilots/MAMIAI.ce98e7b8cc.jpg","pilot/MAMO":"assets/pilots/MAMO.e7c7558b96.jpg","pilot/MANGER":"assets/pilots/MANGER.a0cc5e1ece.jpg","pilot/MASOIX":"assets/pilots/MASOIX.9c1f69c6ea.jpg","pilot/MASON":"assets/pilots/MASON.bb77e506ba.jpg","pilot/MATA":"assets/pilots/MATA.df79b0b771.jpg","pilot/MIBEN":"assets/pilots/MIBEN.ee2acc08ee.jpg","pilot/MILAWEN":"assets/pilots/MILAWEN.3fc4c98f63.jpg","pilot/MILOLY":"assets/pilots/MILOLY.7672bea8a5.jpg","pilot/MIRAVE":"assets/pilots/MIRAVE.860273dbe5.jpg","pilot/MIRIN":"assets/pilots/MIRIN.02fa308242.jpg","pilot/MIRIOLA":"assets/pilots/MIRIOLA.9f4cc46468.jpg","pilot/MIRISA":"assets/pilots/MIRISA.b07a8d02e5.jpg","pilot/MISISH":"assets/pilots/MISISH.14775cdde4.jpg","pilot/MITHAMO":"assets/pilots/MITHAMO.9982e8a201.jpg","pilot/NEBETH":"assets/pilots/NEBETH.0bbd9f6696.jpg","pilot/NEEDLE":"assets/pilots/NEEDLE.5c9752c43d.jpg","pilot/NEKOANE":"assets/pilots/NEKOANE.12595b28fc.jpg","pilot/NEKOIA":"assets/pilots/NEKOIA.6af26fb241.jpg","pilot/NELASA":"assets/pilots/NELASA.9067cbecd6.jpg","pilot/NELOEL":"assets/pilots/NELOEL.bfd6c80df6.jpg","pilot/NEMAIX":"assets/pilots/NEMAIX.ba3482a3d6.jpg","pilot/NEMAMO":"assets/pilots/NEMAMO.99e0c5eb4e.jpg","pilot/NEMATH":"assets/pilots/NEMATH.35c2ca859f.jpg","pilot/NEMIWEN":"assets/pilots/NEMIWEN.3156876f96.jpg","pilot/NEMIX":"assets/pilots/NEMIX.40a2b20d1a.jpg","pilot/NENONE":"assets/pilots/NENONE.b2a5154539.jpg","pilot/NENUSH":"assets/pilots/NENUSH.db3fafa693.jpg","pilot/NENUVE":"assets/pilots/NENUVE.94f14ed8e5.jpg","pilot/NENUX":"assets/pilots/NENUX.f1d1bb0fe0.jpg","pilot/NERENLO":"assets/pilots/NERENLO.fc8e5ae1fc.jpg","pilot/NETHAEL":"assets/pilots/NETHAEL.be820038e5.jpg","pilot/OLIA":"assets/pilots/OLIA.da6136c8fe.jpg","pilot/OLO":"assets/pilots/OLO.9b6a4ab50b.jpg","pilot/OLOEL":"assets/pilots/OLOEL.69aed7c06d.jpg","pilot/OLONE":"assets/pilots/OLONE.4af0e1679c.jpg","pilot/OMAKO":"assets/pilots/OMAKO.ff8f9475a0.jpg","pilot/OMIX":"assets/pilots/OMIX.7e4cce2f55.jpg","pilot/OPAL":"assets/pilots/OPAL.f4ce50ebbd.jpg","pilot/ORA":"assets/pilots/ORA.4c9ef87a50.jpg","pilot/OTH":"assets/pilots/OTH.c00d404eac.jpg","pilot/OVEX":"assets/pilots/OVEX.0e23891b01.jpg","pilot/PEAI":"assets/pilots/PEAI.81428a4df4.jpg","pilot/PEDIRI":"assets/pilots/PEDIRI.ff60b065ac.jpg","pilot/PEKOAR":"assets/pilots/PEKOAR.90011b2608.jpg","pilot/PELOWEN":"assets/pilots/PELOWEN.3961de0010.jpg","pilot/PEMIIX":"assets/pilots/PEMIIX.6e5f68277a.jpg","pilot/PEMIUS":"assets/pilots/PEMIUS.4f961a9e43.jpg","pilot/PENDO":"assets/pilots/PENDO.3a9665e717.jpg","pilot/PENOOLA":"assets/pilots/PENOOLA.2240a3f002.jpg","pilot/PENUEK":"assets/pilots/PENUEK.9e34222510.jpg","pilot/PERAO":"assets/pilots/PERAO.6b386ebdd4.jpg","pilot/PERENSA":"assets/pilots/PERENSA.c2f79395b5.jpg","pilot/PEVETH":"assets/pilots/PEVETH.a7262bbee0.jpg","pilot/PEWEN":"assets/pilots/PEWEN.724de93a6c.jpg","pilot/QUIBEMO":"assets/pilots/QUIBEMO.cf223775f3.jpg","pilot/QUIKOTH":"assets/pilots/QUIKOTH.5b32c6fee0.jpg","pilot/QUILOAI":"assets/pilots/QUILOAI.e681faa75f.jpg","pilot/QUILOX":"assets/pilots/QUILOX.74ddb1971a.jpg","pilot/QUIRI":"assets/pilots/QUIRI.82cec70669.jpg","pilot/RAMPART":"assets/pilots/RAMPART.d688721f54.jpg","pilot/REAPER":"assets/pilots/REAPER.fcf80ec2b0.jpg","pilot/RIPTIDE":"assets/pilots/RIPTIDE.4a3167f030.jpg","pilot/RODIIX":"assets/pilots/RODIIX.86e905da55.jpg","pilot/ROLAMO":"assets/pilots/ROLAMO.2eb683e84d.jpg","pilot/ROLAN":"assets/pilots/ROLAN.490ef29963.jpg","pilot/ROLODEK":"assets/pilots/ROLODEK.722a593429.jpg","pilot/ROLON":"assets/pilots/ROLON.0ea268e065.jpg","pilot/ROSIRIN":"assets/pilots/ROSIRIN.d29bee21d7.jpg","pilot/ROSONDO":"assets/pilots/ROSONDO.66d75c34bc.jpg","pilot/ROTHAIA":"assets/pilots/ROTHAIA.50da709d16.jpg","pilot/SABERO":"assets/pilots/SABERO.1c5a6df9ce.jpg","pilot/SAMAIA":"assets/pilots/SAMAIA.2c22477f3f.jpg","pilot/SANUIA":"assets/pilots/SANUIA.57d607dc33.jpg","pilot/SARAX":"assets/pilots/SARAX.0b9ca8d036.jpg","pilot/SASOKO":"assets/pilots/SASOKO.78f94f903d.jpg","pilot/SATHAANE":"assets/pilots/SATHAANE.8061cd8012.jpg","pilot/SCALES":"assets/pilots/SCALES.87715f6be5.jpg","pilot/SHRAPNEL":"assets/pilots/SHRAPNEL.60bf432658.jpg","pilot/SIPHON":"assets/pilots/SIPHON.64319ecec6.jpg","pilot/SLINGSHOT":"assets/pilots/SLINGSHOT.782ce6f557.jpg","pilot/SPARE01":"assets/pilots/SPARE01.e7bb1001da.jpg","pilot/SPARE02":"assets/pilots/SPARE02.4661694d58.jpg","pilot/SPARE03":"assets/pilots/SPARE03.157488b8ca.jpg","pilot/SPARE04":"assets/pilots/SPARE04.8cee2a69f6.jpg","pilot/SPARE05":"assets/pilots/SPARE05.7b664e7e50.jpg","pilot/SPARE06":"assets/pilots/SPARE06.6784507633.jpg","pilot/SPARE07":"assets/pilots/SPARE07.b83ac8694b.jpg","pilot/SPARE08":"assets/pilots/SPARE08.0f29c38886.jpg","pilot/STRIDER":"assets/pilots/STRIDER.1f777221cb.jpg","pilot/SUNDIAL":"assets/pilots/SUNDIAL.e301dbb8a1.jpg","pilot/TADIWEN":"assets/pilots/TADIWEN.15811ad003.jpg","pilot/TAKOANE":"assets/pilots/TAKOANE.f587bc8275.jpg","pilot/TAKOUS":"assets/pilots/TAKOUS.7e9c0c4788.jpg","pilot/TALOLO":"assets/pilots/TALOLO.f410317b58.jpg","pilot/TALON":"assets/pilots/TALON.98273b2e9a.jpg","pilot/TAMALO":"assets/pilots/TAMALO.64ac4672f5.jpg","pilot/TAMO":"assets/pilots/TAMO.b86f11dac8.jpg","pilot/TANUWEN":"assets/pilots/TANUWEN.fcc7bda948.jpg","pilot/TARIOLA":"assets/pilots/TARIOLA.0ca7697cb8.jpg","pilot/TATHADEK":"assets/pilots/TATHADEK.48680ac564.jpg","pilot/TENACIOUS":"assets/pilots/TENACIOUS.c0e1c59b06.jpg","pilot/TENDER":"assets/pilots/TENDER.83a2dbd7da.jpg","pilot/TOMAHAWK":"assets/pilots/TOMAHAWK.9de0540c54.jpg","pilot/TRACE":"assets/pilots/TRACE.6c835c4aad.jpg","pilot/UDIRA":"assets/pilots/UDIRA.d8360110bd.jpg","pilot/UIX":"assets/pilots/UIX.0fe225230f.jpg","pilot/ULIA":"assets/pilots/ULIA.4a68fe9c11.jpg","pilot/ULINE":"assets/pilots/ULINE.ae7d05e530.jpg","pilot/ULOTH":"assets/pilots/ULOTH.71d6f7c78c.jpg","pilot/URO":"assets/pilots/URO.d153fb9c2a.jpg","pilot/USH":"assets/pilots/USH.931329844e.jpg","pilot/UTHAEL":"assets/pilots/UTHAEL.0a0b4d057c.jpg","pilot/UVELO":"assets/pilots/UVELO.5a0455d006.jpg","pilot/VENURA":"assets/pilots/VENURA.e3180ecfd0.jpg","pilot/VERAO":"assets/pilots/VERAO.f428fc465b.jpg","pilot/VERO":"assets/pilots/VERO.14b60fc958.jpg","pilot/VESIDEK":"assets/pilots/VESIDEK.82ffd6ce1a.jpg","pilot/VEVEAI":"assets/pilots/VEVEAI.c7936c1ee9.jpg","pilot/VEVEOLA":"assets/pilots/VEVEOLA.2cb64352bc.jpg","pilot/VOLT":"assets/pilots/VOLT.80a1160ef3.jpg","pilot/WINGMAN":"assets/pilots/WINGMAN.8d484a3eaa.jpg","pilot/WYLANE":"assets/pilots/WYLANE.2648e8a91d.jpg","pilot/WYMIMO":"assets/pilots/WYMIMO.32b839f8cd.jpg","pilot/WYNE":"assets/pilots/WYNE.efc33aaea6.jpg","pilot/WYRIIX":"assets/pilots/WYRIIX.1cfd32ebf8.jpg","pilot/WYSOOLA":"assets/pilots/WYSOOLA.8c6ed6c54f.jpg","pilot/WYVE":"assets/pilots/WYVE.2bb9ad32fe.jpg","pilot/XABEDEK":"assets/pilots/XABEDEK.eabb0f810c.jpg","pilot/XALAAI":"assets/pilots/XALAAI.36e79f1ad5.jpg","pilot/XAMILO":"assets/pilots/XAMILO.d1585d48b1.jpg","pilot/XANUANE":"assets/pilots/XANUANE.91345c5abe.jpg","pilot/XANUN":"assets/pilots/XANUN.55174b9e74.jpg","pilot/XATHALO":"assets/pilots/XATHALO.d23dd174f6.jpg","pilot/XATHARA":"assets/pilots/XATHARA.de61fbe80f.jpg","pilot/XATHATA":"assets/pilots/XATHATA.f204d7c75c.jpg","pilot/YOMILIA":"assets/pilots/YOMILIA.b03bd1a399.jpg","pilot/YON":"assets/pilots/YON.10cd6d706c.jpg","pilot/YONE":"assets/pilots/YONE.a4357d30ec.jpg","pilot/YONOEK":"assets/pilots/YONOEK.a5e16f1f7d.jpg","pilot/YORARI":"assets/pilots/YORARI.80f6feea10.jpg","pilot/YOVE":"assets/pilots/YOVE.45a3fec698.jpg","pilot/YOVELIA":"assets/pilots/YOVELIA.901c2b6951.jpg","pilot/YOX":"assets/pilots/YOX.8a9d3ef821.jpg","pilot/ZEBEEL":"assets/pilots/ZEBEEL.228eb5f947.jpg","pilot/ZELAANE":"assets/pilots/ZELAANE.c755100e8d.jpg","pilot/ZELIAI":"assets/pilots/ZELIAI.7e8f23f0e2.jpg","pilot/ZERILO":"assets/pilots/ZERILO.648abbdf01.jpg","pilot/ZERIOLA":"assets/pilots/ZERIOLA.a42ba833dd.jpg","pilot/ZESA":"assets/pilots/ZESA.b74ce5ab36.jpg","pilot/ZESONDO":"assets/pilots/ZESONDO.56538e063c.jpg","pilot/ZETH":"assets/pilots/ZETH.7549b5d26e.jpg","pilot/ZETHAVE":"assets/pilots/ZETHAVE.e30f43658b.jpg","pilot/ZEVEOLA":"assets/pilots/ZEVEOLA.5f4f3ddb9b.jpg","pilot/ZODIAC":"assets/pilots/ZODIAC.935c77c2bc.jpg","scene/AANE":"assets/scenes/AANE.19ab7f1c48.webp","scene/ABEKO":"assets/scenes/ABEKO.9618bc50eb.webp","scene/ABERO":"assets/scenes/ABERO.f32bf29b91.webp","scene/ADIX":"assets/scenes/ADIX.35f79e7e67.webp","scene/ALOIX":"assets/scenes/ALOIX.aaede637bf.webp","scene/ANOTH":"assets/scenes/ANOTH.849e56e96b.webp","scene/ANUDEK":"assets/scenes/ANUDEK.c7fc3c6d91.webp","scene/ANVIL":"assets/scenes/ANVIL.2e925512a0.webp","scene/ARARA":"assets/scenes/ARARA.c712c541d4.webp","scene/ARILIA":"assets/scenes/ARILIA.38d174512a.webp","scene/ASTROFOIL":"assets/scenes/ASTROFOIL.442347f8d5.webp","scene/ATHARA":"assets/scenes/ATHARA.5a0dc94b6b.webp","scene/BANDIT":"assets/scenes/BANDIT.9d2d80e3a6.webp","scene/BELBERIN":"assets/scenes/BELBERIN.9dc892d85d.webp","scene/BELDIRI":"assets/scenes/BELDIRI.7d790fdb67.webp","scene/BELKO":"assets/scenes/BELKO.56e1f880d8.webp","scene/BELKOSA":"assets/scenes/BELKOSA.3def476ba0.webp","scene/BELMIDEK":"assets/scenes/BELMIDEK.7b1da9d6b0.webp","scene/BELRENRO":"assets/scenes/BELRENRO.dc9ff56a3a.webp","scene/BELSIAR":"assets/scenes/BELSIAR.a8eaf9d88b.webp","scene/BELSOTH":"assets/scenes/BELSOTH.54a3be9405.webp","scene/BELTHALY":"assets/scenes/BELTHALY.fa15ba2be1.webp","scene/BELTHAX":"assets/scenes/BELTHAX.960367d457.webp","scene/BELWEN":"assets/scenes/BELWEN.767a6c0025.webp","scene/BRILALO":"assets/scenes/BRILALO.a77a04c33f.webp","scene/BRILOLIA":"assets/scenes/BRILOLIA.c6e8d0fca0.webp","scene/BRINOIX":"assets/scenes/BRINOIX.0fa88d1806.webp","scene/BRIOLA":"assets/scenes/BRIOLA.60d0f0ecf5.webp","scene/BRIRAIX":"assets/scenes/BRIRAIX.a6e34af4ca.webp","scene/BRIRENDEK":"assets/scenes/BRIRENDEK.2a8c541585.webp","scene/BRIRENSH":"assets/scenes/BRIRENSH.401b9b289b.webp","scene/BRISH":"assets/scenes/BRISH.b7278bc17a.webp","scene/BRISILIA":"assets/scenes/BRISILIA.ed69a87a70.webp","scene/BRISOO":"assets/scenes/BRISOO.bbf7a9b153.webp","scene/BRITHARI":"assets/scenes/BRITHARI.69bed61ed3.webp","scene/BRIVELO":"assets/scenes/BRIVELO.453abf79fe.webp","scene/BUSHY":"assets/scenes/BUSHY.37f0cffc7e.webp","scene/CAANE":"assets/scenes/CAANE.b5d585ac71.webp","scene/CABEANE":"assets/scenes/CABEANE.ae36719e11.webp","scene/CABERIN":"assets/scenes/CABERIN.a5c4c74ae3.webp","scene/CAKOOLA":"assets/scenes/CAKOOLA.1e9758eb23.webp","scene/CALADEK":"assets/scenes/CALADEK.ede525d8fd.webp","scene/CALAOLA":"assets/scenes/CALAOLA.6ba5fcbd98.webp","scene/CALIO":"assets/scenes/CALIO.dba66ccee1.webp","scene/CALOSH":"assets/scenes/CALOSH.c23b3c6773.webp","scene/CANUAR":"assets/scenes/CANUAR.40963d2f4a.webp","scene/CARIEL":"assets/scenes/CARIEL.09df404ab3.webp","scene/CARIO":"assets/scenes/CARIO.37cd14ba51.webp","scene/CAVEUS":"assets/scenes/CAVEUS.32abffc7b5.webp","scene/CITADEL":"assets/scenes/CITADEL.0c830e6ac4.webp","scene/COMET":"assets/scenes/COMET.738dc2177c.webp","scene/CORANE":"assets/scenes/CORANE.581f169af1.webp","scene/CORBEEK":"assets/scenes/CORBEEK.0873c8c795.webp","scene/CORBEMO":"assets/scenes/CORBEMO.9845817e52.webp","scene/CORLILIA":"assets/scenes/CORLILIA.e40de856b8.webp","scene/CORN":"assets/scenes/CORN.fb1b40e6f8.webp","scene/CORNDO":"assets/scenes/CORNDO.6755bf5e75.webp","scene/CORNOLY":"assets/scenes/CORNOLY.a247f2c406.webp","scene/CORRARIN":"assets/scenes/CORRARIN.bf468113ff.webp","scene/DAMSEL":"assets/scenes/DAMSEL.59812cfeda.webp","scene/DAREK":"assets/scenes/DAREK.7ed92a3ef9.webp","scene/DARMAIX":"assets/scenes/DARMAIX.7a87b1c87a.webp","scene/DARSIEL":"assets/scenes/DARSIEL.baf03ab05a.webp","scene/DARSOANE":"assets/scenes/DARSOANE.4b79c3c341.webp","scene/DARSOUS":"assets/scenes/DARSOUS.3a1ca50d53.webp","scene/DARTHANDO":"assets/scenes/DARTHANDO.709a3ec8f4.webp","scene/DARVEAI":"assets/scenes/DARVEAI.eb63aa53ef.webp","scene/DARVEIA":"assets/scenes/DARVEIA.c37284f6a5.webp","scene/DARX":"assets/scenes/DARX.ff23e4f983.webp","scene/DELKO":"assets/scenes/DELKO.e44a3ebb31.webp","scene/DELLALIA":"assets/scenes/DELLALIA.56350ea109.webp","scene/DELLIAR":"assets/scenes/DELLIAR.4bc6f8803d.webp","scene/DELLOANE":"assets/scenes/DELLOANE.25922c8374.webp","scene/DELLORIN":"assets/scenes/DELLORIN.2d3d679877.webp","scene/DELMADEK":"assets/scenes/DELMADEK.cf8021a033.webp","scene/DELNOUS":"assets/scenes/DELNOUS.c40302e248.webp","scene/DELNURI":"assets/scenes/DELNURI.b339d62834.webp","scene/DELRAVE":"assets/scenes/DELRAVE.ab00b1b3e0.webp","scene/DELSOKO":"assets/scenes/DELSOKO.9dbe840e12.webp","scene/DOE":"assets/scenes/DOE.743094a514.webp","scene/DOZER":"assets/scenes/DOZER.bac0ce0f02.webp","scene/ECHO":"assets/scenes/ECHO.51b039badf.webp","scene/EDIN":"assets/scenes/EDIN.ff5b67b315.webp","scene/EMAO":"assets/scenes/EMAO.ef58a4cac6.webp","scene/EMASA":"assets/scenes/EMASA.5fbe2d99c7.webp","scene/ENSIGN":"assets/scenes/ENSIGN.41d1bdb5e2.webp","scene/ERADEK":"assets/scenes/ERADEK.35a2e666ff.webp","scene/ESIUS":"assets/scenes/ESIUS.5ee12f3398.webp","scene/ETHARIN":"assets/scenes/ETHARIN.f37f637ae5.webp","scene/EVEWEN":"assets/scenes/EVEWEN.e9e75b3920.webp","scene/FENKORA":"assets/scenes/FENKORA.ca6f5e4882.webp","scene/FENLALIA":"assets/scenes/FENLALIA.baec7fbcfd.webp","scene/FENRA":"assets/scenes/FENRA.a47ec27e47.webp","scene/FENSOLO":"assets/scenes/FENSOLO.215f4e42fc.webp","scene/FENVEKO":"assets/scenes/FENVEKO.676de24787.webp","scene/FENX":"assets/scenes/FENX.328d8fd42c.webp","scene/FIEST":"assets/scenes/FIEST.29ffa75d52.webp","scene/FLUME":"assets/scenes/FLUME.831e812850.webp","scene/FLUX":"assets/scenes/FLUX.784c434eca.webp","scene/GALBEMO":"assets/scenes/GALBEMO.2e81ec9091.webp","scene/GALLARA":"assets/scenes/GALLARA.4c68846cbf.webp","scene/GALLAUS":"assets/scenes/GALLAUS.83a12093af.webp","scene/GALLEON":"assets/scenes/GALLEON.b9dcec2de6.webp","scene/GALLITH":"assets/scenes/GALLITH.14fe31bedf.webp","scene/GALMAO":"assets/scenes/GALMAO.b04936aa04.webp","scene/GALSITH":"assets/scenes/GALSITH.49b8a93bba.webp","scene/GALSODEK":"assets/scenes/GALSODEK.a39e47e212.webp","scene/GALSOLY":"assets/scenes/GALSOLY.4d8fb255fd.webp","scene/GALSOOLA":"assets/scenes/GALSOOLA.d6b6071caf.webp","scene/GALSOSA":"assets/scenes/GALSOSA.32a8209bbf.webp","scene/HABEAR":"assets/scenes/HABEAR.c3754c0a42.webp","scene/HABENE":"assets/scenes/HABENE.0e464e5949.webp","scene/HAN":"assets/scenes/HAN.1bd1f99f64.webp","scene/HANOMO":"assets/scenes/HANOMO.93d6b4eca1.webp","scene/HANUX":"assets/scenes/HANUX.71616b98af.webp","scene/HARENDEK":"assets/scenes/HARENDEK.f20919a6f8.webp","scene/HASA":"assets/scenes/HASA.2d56fc617d.webp","scene/HORNET":"assets/scenes/HORNET.f9f87eec8c.webp","scene/IDIO":"assets/scenes/IDIO.bc2d1284c2.webp","scene/IKOKO":"assets/scenes/IKOKO.84f9b70298.webp","scene/ILIWEN":"assets/scenes/ILIWEN.5e02422a12.webp","scene/ILORIN":"assets/scenes/ILORIN.34002ec122.webp","scene/INULY":"assets/scenes/INULY.6f06b4b49f.webp","scene/IRENMO":"assets/scenes/IRENMO.3e96ceeafa.webp","scene/IRI":"assets/scenes/IRI.a76c37a550.webp","scene/IRIN":"assets/scenes/IRIN.cdb27b57e0.webp","scene/ISOLO":"assets/scenes/ISOLO.b910f79333.webp","scene/ISORO":"assets/scenes/ISORO.b05f835a7c.webp","scene/ITHAX":"assets/scenes/ITHAX.28a03e245a.webp","scene/IVY":"assets/scenes/IVY.2253d01f62.webp","scene/JODIOLA":"assets/scenes/JODIOLA.0a429f4a78.webp","scene/JOKO":"assets/scenes/JOKO.7655bf78da.webp","scene/JOMASA":"assets/scenes/JOMASA.d99cd7b43b.webp","scene/JORENNE":"assets/scenes/JORENNE.c6149cf25f.webp","scene/JORIRO":"assets/scenes/JORIRO.d10f1e899a.webp","scene/JORISH":"assets/scenes/JORISH.e3d8d5fbdd.webp","scene/JORO":"assets/scenes/JORO.dc03642cf9.webp","scene/JOSORA":"assets/scenes/JOSORA.32e3d61908.webp","scene/JOTHAAR":"assets/scenes/JOTHAAR.9ea6f9b85b.webp","scene/JOUS":"assets/scenes/JOUS.1d6c9420f6.webp","scene/JUGGER":"assets/scenes/JUGGER.d3181c4ef2.webp","scene/KABEN":"assets/scenes/KABEN.8de422d186.webp","scene/KADIWEN":"assets/scenes/KADIWEN.6c415c4ef9.webp","scene/KAKOAI":"assets/scenes/KAKOAI.d12e6ba560.webp","scene/KALARA":"assets/scenes/KALARA.e99f7c696f.webp","scene/KAMAEL":"assets/scenes/KAMAEL.e197c5ac1d.webp","scene/KAMANE":"assets/scenes/KAMANE.940ea1e93d.webp","scene/KAMASH":"assets/scenes/KAMASH.116ea9f1e1.webp","scene/KARENAI":"assets/scenes/KARENAI.4512e1d9ff.webp","scene/KARIIX":"assets/scenes/KARIIX.23268b67f5.webp","scene/KASH":"assets/scenes/KASH.76634040ff.webp","scene/KASIRIN":"assets/scenes/KASIRIN.645d9f0705.webp","scene/KRUSH":"assets/scenes/KRUSH.fc3cd954e8.webp","scene/LONGSHIFT":"assets/scenes/LONGSHIFT.f9e1adaeff.webp","scene/LUAR":"assets/scenes/LUAR.71d54cf37f.webp","scene/LUDIRA":"assets/scenes/LUDIRA.ec7816d32b.webp","scene/LULAANE":"assets/scenes/LULAANE.51ebe15152.webp","scene/LULIIA":"assets/scenes/LULIIA.9077a35410.webp","scene/LUNULO":"assets/scenes/LUNULO.d1e62aa922.webp","scene/LUNUSH":"assets/scenes/LUNUSH.e452fafce2.webp","scene/LUSIEL":"assets/scenes/LUSIEL.a77d878b97.webp","scene/LUTHARIN":"assets/scenes/LUTHARIN.759ef67ced.webp","scene/MAESTRO":"assets/scenes/MAESTRO.eca4b31129.webp","scene/MAIX":"assets/scenes/MAIX.78642e32c3.webp","scene/MAKOOLA":"assets/scenes/MAKOOLA.7c7e42d0be.webp","scene/MALIMO":"assets/scenes/MALIMO.c9a29152c0.webp","scene/MALOANE":"assets/scenes/MALOANE.de5471baf6.webp","scene/MALOMO":"assets/scenes/MALOMO.ca2b41158c.webp","scene/MAMAOLA":"assets/scenes/MAMAOLA.4dc26ed1a2.webp","scene/MAMIAI":"assets/scenes/MAMIAI.61b2baf567.webp","scene/MAMO":"assets/scenes/MAMO.b283bab210.webp","scene/MANGER":"assets/scenes/MANGER.0468cebff3.webp","scene/MASOIX":"assets/scenes/MASOIX.acaa92bb16.webp","scene/MASON":"assets/scenes/MASON.75cea94d65.webp","scene/MATA":"assets/scenes/MATA.49f9953920.webp","scene/MIBEN":"assets/scenes/MIBEN.15388d4ad6.webp","scene/MILAWEN":"assets/scenes/MILAWEN.4c32be2cad.webp","scene/MILOLY":"assets/scenes/MILOLY.87efbbe09b.webp","scene/MIRAVE":"assets/scenes/MIRAVE.79e2dbd2bd.webp","scene/MIRIN":"assets/scenes/MIRIN.f5b4dfb3f6.webp","scene/MIRIOLA":"assets/scenes/MIRIOLA.2059a5711b.webp","scene/MIRISA":"assets/scenes/MIRISA.ddcf6f697d.webp","scene/MISISH":"assets/scenes/MISISH.911a8a377c.webp","scene/MITHAMO":"assets/scenes/MITHAMO.c71c5ef50e.webp","scene/NEBETH":"assets/scenes/NEBETH.ec1328f005.webp","scene/NEEDLE":"assets/scenes/NEEDLE.3dbf5b9812.webp","scene/NEKOANE":"assets/scenes/NEKOANE.d18e5cb9fc.webp","scene/NEKOIA":"assets/scenes/NEKOIA.dc105b29cc.webp","scene/NELASA":"assets/scenes/NELASA.3e445596c5.webp","scene/NELOEL":"assets/scenes/NELOEL.1ade9e4fc8.webp","scene/NEMAIX":"assets/scenes/NEMAIX.18184f34ef.webp","scene/NEMAMO":"assets/scenes/NEMAMO.5a05761c3b.webp","scene/NEMATH":"assets/scenes/NEMATH.b5b90d5a72.webp","scene/NEMIWEN":"assets/scenes/NEMIWEN.43c49a8286.webp","scene/NEMIX":"assets/scenes/NEMIX.e38446d139.webp","scene/NENONE":"assets/scenes/NENONE.5ebdf3d72e.webp","scene/NENUSH":"assets/scenes/NENUSH.c993178cad.webp","scene/NENUVE":"assets/scenes/NENUVE.ae2897a48c.webp","scene/NENUX":"assets/scenes/NENUX.9e6f103485.webp","scene/NERENLO":"assets/scenes/NERENLO.24fe5d7855.webp","scene/NETHAEL":"assets/scenes/NETHAEL.114b9e3744.webp","scene/OLIA":"assets/scenes/OLIA.ee5b2e13e0.webp","scene/OLO":"assets/scenes/OLO.35b9f3df87.webp","scene/OLOEL":"assets/scenes/OLOEL.da6296c23d.webp","scene/OLONE":"assets/scenes/OLONE.2ac1694841.webp","scene/OMAKO":"assets/scenes/OMAKO.67ed22a958.webp","scene/OMIX":"assets/scenes/OMIX.50f67bdc07.webp","scene/OPAL":"assets/scenes/OPAL.3daa48ed44.webp","scene/ORA":"assets/scenes/ORA.3070108394.webp","scene/OTH":"assets/scenes/OTH.f5503d3437.webp","scene/OVEX":"assets/scenes/OVEX.a68728232f.webp","scene/PEAI":"assets/scenes/PEAI.42c0ff2d2e.webp","scene/PEDIRI":"assets/scenes/PEDIRI.826555c6d7.webp","scene/PEKOAR":"assets/scenes/PEKOAR.3ebc194bfd.webp","scene/PELOWEN":"assets/scenes/PELOWEN.b93e1feb77.webp","scene/PEMIIX":"assets/scenes/PEMIIX.4db83bf174.webp","scene/PEMIUS":"assets/scenes/PEMIUS.e13fbdc352.webp","scene/PENDO":"assets/scenes/PENDO.b016a66667.webp","scene/PENOOLA":"assets/scenes/PENOOLA.b65f3b48ac.webp","scene/PENUEK":"assets/scenes/PENUEK.ff4e63a460.webp","scene/PERAO":"assets/scenes/PERAO.7e573e2b77.webp","scene/PERENSA":"assets/scenes/PERENSA.b312ab0ac6.webp","scene/PEVETH":"assets/scenes/PEVETH.8d93ba651e.webp","scene/PEWEN":"assets/scenes/PEWEN.44fafcbc17.webp","scene/QUIBEMO":"assets/scenes/QUIBEMO.950538197c.webp","scene/QUIKOTH":"assets/scenes/QUIKOTH.a034cc225b.webp","scene/QUILOAI":"assets/scenes/QUILOAI.9543560f08.webp","scene/QUILOX":"assets/scenes/QUILOX.31b123f95c.webp","scene/QUIRI":"assets/scenes/QUIRI.e53cdbed3b.webp","scene/RAMPART":"assets/scenes/RAMPART.c39804e525.webp","scene/REAPER":"assets/scenes/REAPER.d14c0aa60b.webp","scene/RIPTIDE":"assets/scenes/RIPTIDE.c9036541af.webp","scene/RODIIX":"assets/scenes/RODIIX.3d188ea9a0.webp","scene/ROLAMO":"assets/scenes/ROLAMO.107fd45e3c.webp","scene/ROLAN":"assets/scenes/ROLAN.d9e938c145.webp","scene/ROLODEK":"assets/scenes/ROLODEK.968ef4eb57.webp","scene/ROLON":"assets/scenes/ROLON.57ddb77143.webp","scene/ROSIRIN":"assets/scenes/ROSIRIN.6ecfbed451.webp","scene/ROSONDO":"assets/scenes/ROSONDO.3a73615b2d.webp","scene/ROTHAIA":"assets/scenes/ROTHAIA.ecd7513300.webp","scene/SABERO":"assets/scenes/SABERO.8d0ce150ea.webp","scene/SAMAIA":"assets/scenes/SAMAIA.0643b1c910.webp","scene/SANUIA":"assets/scenes/SANUIA.42e5aa4e28.webp","scene/SARAX":"assets/scenes/SARAX.2e7e752e4b.webp","scene/SASOKO":"assets/scenes/SASOKO.864a2df87d.webp","scene/SATHAANE":"assets/scenes/SATHAANE.60583be976.webp","scene/SCALES":"assets/scenes/SCALES.0548e15be5.webp","scene/SHRAPNEL":"assets/scenes/SHRAPNEL.53eb5e756e.webp","scene/SIPHON":"assets/scenes/SIPHON.f8a26b6185.webp","scene/SLINGSHOT":"assets/scenes/SLINGSHOT.93d04d1ef7.webp","scene/SPARE01":"assets/scenes/SPARE01.b8c82ffc82.webp","scene/SPARE02":"assets/scenes/SPARE02.7cebea6d1d.webp","scene/SPARE03":"assets/scenes/SPARE03.d420985727.webp","scene/SPARE04":"assets/scenes/SPARE04.23fb0f067d.webp","scene/SPARE05":"assets/scenes/SPARE05.ac53bf8c68.webp","scene/SPARE06":"assets/scenes/SPARE06.a8814e5a25.webp","scene/SPARE07":"assets/scenes/SPARE07.3f7285ebad.webp","scene/SPARE08":"assets/scenes/SPARE08.2f72e653db.webp","scene/STRIDER":"assets/scenes/STRIDER.a0fccff34e.webp","scene/SUNDIAL":"assets/scenes/SUNDIAL.74ce284aa1.webp","scene/TADIWEN":"assets/scenes/TADIWEN.e57a38e936.webp","scene/TAKOANE":"assets/scenes/TAKOANE.50b7909e7a.webp","scene/TAKOUS":"assets/scenes/TAKOUS.4423f66569.webp","scene/TALOLO":"assets/scenes/TALOLO.a0dc4ff99f.webp","scene/TALON":"assets/scenes/TALON.9ddf0dab5d.webp","scene/TAMALO":"assets/scenes/TAMALO.41f29ec620.webp","scene/TAMO":"assets/scenes/TAMO.dc1c243760.webp","scene/TANUWEN":"assets/scenes/TANUWEN.ff811edd1c.webp","scene/TARIOLA":"assets/scenes/TARIOLA.27f0f779c9.webp","scene/TATHADEK":"assets/scenes/TATHADEK.d69fd8103a.webp","scene/TENACIOUS":"assets/scenes/TENACIOUS.3d447a26ac.webp","scene/TENDER":"assets/scenes/TENDER.e5b9cad127.webp","scene/TOMAHAWK":"assets/scenes/TOMAHAWK.66f74d0f4c.webp","scene/TRACE":"assets/scenes/TRACE.acccb15093.webp","scene/UDIRA":"assets/scenes/UDIRA.68523acad6.webp","scene/UIX":"assets/scenes/UIX.c67a2f0b9c.webp","scene/ULIA":"assets/scenes/ULIA.32294a4cda.webp","scene/ULINE":"assets/scenes/ULINE.ae6d70adb2.webp","scene/ULOTH":"assets/scenes/ULOTH.0c5c64445e.webp","scene/URO":"assets/scenes/URO.153e388940.webp","scene/USH":"assets/scenes/USH.c604379b3c.webp","scene/UTHAEL":"assets/scenes/UTHAEL.a7c79f3ad8.webp","scene/UVELO":"assets/scenes/UVELO.202792959e.webp","scene/VENURA":"assets/scenes/VENURA.c70cba92c1.webp","scene/VERAO":"assets/scenes/VERAO.c941b75d70.webp","scene/VERO":"assets/scenes/VERO.330b7b1984.webp","scene/VESIDEK":"assets/scenes/VESIDEK.c661caa013.webp","scene/VEVEAI":"assets/scenes/VEVEAI.6763404fdd.webp","scene/VEVEOLA":"assets/scenes/VEVEOLA.b6fc585b22.webp","scene/VOLT":"assets/scenes/VOLT.6bc64f10d3.webp","scene/WINGMAN":"assets/scenes/WINGMAN.113acd08b6.webp","scene/WYLANE":"assets/scenes/WYLANE.c0b7a9caa0.webp","scene/WYMIMO":"assets/scenes/WYMIMO.02ae42e2da.webp","scene/WYNE":"assets/scenes/WYNE.0ba11f9e6d.webp","scene/WYRIIX":"assets/scenes/WYRIIX.e58f8d1fe8.webp","scene/WYSOOLA":"assets/scenes/WYSOOLA.2bbeb36c29.webp","scene/WYVE":"assets/scenes/WYVE.e46330e1cc.webp","scene/XABEDEK":"assets/scenes/XABEDEK.b958807c03.webp","scene/XALAAI":"assets/scenes/XALAAI.c0c25fa102.webp","scene/XAMILO":"assets/scenes/XAMILO.762ff37de6.webp","scene/XANUANE":"assets/scenes/XANUANE.910251a46c.webp","scene/XANUN":"assets/scenes/XANUN.adb3e06952.webp","scene/XATHALO":"assets/scenes/XATHALO.b060046450.webp","scene/XATHARA":"assets/scenes/XATHARA.755e04f211.webp","scene/XATHATA":"assets/scenes/XATHATA.8e3b0348a0.webp","scene/YOMILIA":"assets/scenes/YOMILIA.172a4b32ca.webp","scene/YON":"assets/scenes/YON.96a08a3e46.webp","scene/YONE":"assets/scenes/YONE.dafec6cd55.webp","scene/YONOEK":"assets/scenes/YONOEK.913e824f05.webp","scene/YORARI":"assets/scenes/YORARI.593a045f66.webp","scene/YOVE":"assets/scenes/YOVE.1099c24040.webp","scene/YOVELIA":"assets/scenes/YOVELIA.53f7797d55.webp","scene/YOX":"assets/scenes/YOX.a22bebea1c.webp","scene/ZEBEEL":"assets/scenes/ZEBEEL.81939caf01.webp","scene/ZELAANE":"assets/scenes/ZELAANE.de30adb53d.webp","scene/ZELIAI":"assets/scenes/ZELIAI.1103f8e748.webp","scene/ZERILO":"assets/scenes/ZERILO.b4565df95b.webp","scene/ZERIOLA":"assets/scenes/ZERIOLA.01e889f7d1.webp","scene/ZESA":"assets/scenes/ZESA.25026f238e.webp","scene/ZESONDO":"assets/scenes/ZESONDO.3899ccfed5.webp","scene/ZETH":"assets/scenes/ZETH.446cb00c81.webp","scene/ZETHAVE":"assets/scenes/ZETHAVE.9ae652bfce.webp","scene/ZEVEOLA":"assets/scenes/ZEVEOLA.a661c6ef0f.webp","scene/ZODIAC":"assets/scenes/ZODIAC.cf92a6f4c3.webp","portrait/sheet-1":"assets/portraits/sheet-1.044e47199d.webp","portrait/sheet-2":"assets/portraits/sheet-2.a0a86a6b7e.webp","portrait/sheet-3":"assets/portraits/sheet-3.c17b5b3caa.webp","portrait/sheet-4":"assets/portraits/sheet-4.3cc95a8dc5.webp","portrait/sheet-5":"assets/portraits/sheet-5.a07207cfc3.webp","portrait/sheet-6":"assets/portraits/sheet-6.103e7cc813.webp","ability-art/sheet-001":"assets/ability-art/sheet-001.2ec4703618.webp","ability-art/sheet-002":"assets/ability-art/sheet-002.ab85ca0c29.webp","ability-art/sheet-003":"assets/ability-art/sheet-003.cc5fe9ae14.webp","ability-art/sheet-004":"assets/ability-art/sheet-004.33c57e94d9.webp","ability-art/sheet-005":"assets/ability-art/sheet-005.08ccfb8c12.webp","ability-art/sheet-006":"assets/ability-art/sheet-006.09736c24b3.webp","ability-art/sheet-007":"assets/ability-art/sheet-007.1a34aaaa74.webp","ability-art/sheet-008":"assets/ability-art/sheet-008.817e3fc1cb.webp","ability-art/sheet-009":"assets/ability-art/sheet-009.2762c46df3.webp","ability-art/sheet-010":"assets/ability-art/sheet-010.9ead9e0640.webp","ability-art/sheet-011":"assets/ability-art/sheet-011.48943648d1.webp","ability-art/sheet-012":"assets/ability-art/sheet-012.a8af122197.webp","ability-art/sheet-013":"assets/ability-art/sheet-013.c654e54954.webp","ability-art/sheet-014":"assets/ability-art/sheet-014.752198be26.webp","ability-art/sheet-015":"assets/ability-art/sheet-015.76ffffb133.webp","ability-art/sheet-016":"assets/ability-art/sheet-016.ee9e279158.webp","ability-art/sheet-017":"assets/ability-art/sheet-017.d33e22612c.webp","ability-art/sheet-018":"assets/ability-art/sheet-018.200b29650d.webp","ability-art/sheet-019":"assets/ability-art/sheet-019.6c7c4b5457.webp","ability-art/sheet-020":"assets/ability-art/sheet-020.3976e49bbc.webp","ability-art/sheet-021":"assets/ability-art/sheet-021.00d89ab101.webp","ability-art/sheet-022":"assets/ability-art/sheet-022.cc54e973b7.webp","ability-art/sheet-023":"assets/ability-art/sheet-023.1eb73a36c9.webp","ability-art/sheet-024":"assets/ability-art/sheet-024.64c7560bd5.webp","ability-art/sheet-025":"assets/ability-art/sheet-025.33f41b05ff.webp","ability-art/sheet-026":"assets/ability-art/sheet-026.e8f968001a.webp","ability-art/sheet-027":"assets/ability-art/sheet-027.e04c3e4498.webp","ability-art/sheet-028":"assets/ability-art/sheet-028.2474e58284.webp","ability-art/sheet-029":"assets/ability-art/sheet-029.a82c94b965.webp","ability-art/sheet-030":"assets/ability-art/sheet-030.0d37643fab.webp","ability-art/sheet-031":"assets/ability-art/sheet-031.3dcc47848f.webp","ability-art/sheet-032":"assets/ability-art/sheet-032.2a99a7754c.webp","ability-art/sheet-033":"assets/ability-art/sheet-033.8ad0a26d7b.webp","ability-art/sheet-034":"assets/ability-art/sheet-034.0b30c196fb.webp","ability-art/sheet-035":"assets/ability-art/sheet-035.2bfef61172.webp","ability-art/sheet-036":"assets/ability-art/sheet-036.6ed390a961.webp","ability-art/sheet-037":"assets/ability-art/sheet-037.3b833b29f6.webp","ability-art/sheet-038":"assets/ability-art/sheet-038.503980778d.webp","ability-art/sheet-039":"assets/ability-art/sheet-039.eb7e6d234d.webp","ability-art/sheet-040":"assets/ability-art/sheet-040.c55d9339d5.webp","ability-art/sheet-041":"assets/ability-art/sheet-041.2e724301d1.webp","ability-art/sheet-042":"assets/ability-art/sheet-042.ed47514015.webp","ability-art/sheet-043":"assets/ability-art/sheet-043.68b9e2ddb6.webp","ability-art/sheet-044":"assets/ability-art/sheet-044.d82e8bb731.webp","ability-art/sheet-045":"assets/ability-art/sheet-045.2bf03bfe56.webp","ability-art/sheet-046":"assets/ability-art/sheet-046.02081221da.webp","ability-art/sheet-047":"assets/ability-art/sheet-047.a92bfd17bd.webp","ability-art/sheet-048":"assets/ability-art/sheet-048.0871ec3b13.webp","ability-art/sheet-049":"assets/ability-art/sheet-049.3ec4537326.webp","ability-art/sheet-050":"assets/ability-art/sheet-050.b872ba2524.webp","ability-art/sheet-051":"assets/ability-art/sheet-051.83b5c11397.webp","ability-art/sheet-052":"assets/ability-art/sheet-052.af5e18d1c1.webp","ability-art/sheet-053":"assets/ability-art/sheet-053.c384179c46.webp","ability-art/sheet-054":"assets/ability-art/sheet-054.29b90622f2.webp","ability-art/sheet-055":"assets/ability-art/sheet-055.1253c94c87.webp","ability-art/sheet-056":"assets/ability-art/sheet-056.78647f29cd.webp","ability-art/sheet-057":"assets/ability-art/sheet-057.d9936bdd1d.webp","ability-art/sheet-058":"assets/ability-art/sheet-058.b4e6b94572.webp","ability-art/sheet-059":"assets/ability-art/sheet-059.47e7c209fe.webp","ability-art/sheet-060":"assets/ability-art/sheet-060.a0723852cb.webp","ability-art/sheet-061":"assets/ability-art/sheet-061.b7b0ed4035.webp","ability-art/sheet-062":"assets/ability-art/sheet-062.171f56935b.webp","ability-art/sheet-063":"assets/ability-art/sheet-063.65c31a32e2.webp","ability-art/sheet-064":"assets/ability-art/sheet-064.89f1045cd9.webp","ability-art/sheet-065":"assets/ability-art/sheet-065.8e0ee5b800.webp","ability-art/sheet-066":"assets/ability-art/sheet-066.3db3c55db7.webp","ability-art/sheet-067":"assets/ability-art/sheet-067.8263e83e8b.webp","ability-art/sheet-068":"assets/ability-art/sheet-068.f1bfb3900a.webp","ability-art/sheet-069":"assets/ability-art/sheet-069.30a2fe8110.webp","ability-art/sheet-070":"assets/ability-art/sheet-070.a9d9f53fb4.webp","ability-art/sheet-071":"assets/ability-art/sheet-071.deae7ee66b.webp","ability-art/sheet-072":"assets/ability-art/sheet-072.272031fd4c.webp","ability-art/sheet-073":"assets/ability-art/sheet-073.fbd59ab16d.webp","ability-art/sheet-074":"assets/ability-art/sheet-074.ae4a702b98.webp","ability-art/sheet-075":"assets/ability-art/sheet-075.8d44aa4759.webp","ability-art/sheet-076":"assets/ability-art/sheet-076.feeb5989d4.webp","ability-art/sheet-077":"assets/ability-art/sheet-077.948fb42d08.webp","ability-art/sheet-078":"assets/ability-art/sheet-078.c3d8b84f32.webp","ability-art/sheet-079":"assets/ability-art/sheet-079.c8afb3fe2f.webp","ability-art/sheet-080":"assets/ability-art/sheet-080.c1f316a007.webp","ability-art/sheet-081":"assets/ability-art/sheet-081.fdb920d335.webp","ability-art/sheet-082":"assets/ability-art/sheet-082.78052204fb.webp","ability-art/sheet-083":"assets/ability-art/sheet-083.3ebcd1dae4.webp","ability-art/sheet-084":"assets/ability-art/sheet-084.4c68f3d5e9.webp","ability-art/sheet-085":"assets/ability-art/sheet-085.ac6812cae0.webp","ability-art/sheet-086":"assets/ability-art/sheet-086.10240bda99.webp","ability-art/sheet-087":"assets/ability-art/sheet-087.e7cfb8a8b3.webp","ability-art/sheet-088":"assets/ability-art/sheet-088.913cbbc734.webp","ability-art/sheet-089":"assets/ability-art/sheet-089.093dcaec4e.webp","ability-art/sheet-090":"assets/ability-art/sheet-090.e9f171399b.webp","ability-art/sheet-091":"assets/ability-art/sheet-091.1b9427f4b8.webp","ability-art/sheet-092":"assets/ability-art/sheet-092.aac381f02d.webp","ability-art/sheet-093":"assets/ability-art/sheet-093.c02ee3301e.webp","ability-art/sheet-094":"assets/ability-art/sheet-094.4a296b0365.webp","ability-art/sheet-095":"assets/ability-art/sheet-095.2c2d7a1f59.webp","ability-art/sheet-096":"assets/ability-art/sheet-096.bc43773fc4.webp","ability-art/sheet-097":"assets/ability-art/sheet-097.41db3e1afb.webp","ability-art/sheet-098":"assets/ability-art/sheet-098.679f73681e.webp","ability-art/sheet-099":"assets/ability-art/sheet-099.6ffae29052.webp","ability-art/sheet-100":"assets/ability-art/sheet-100.9f30db4c1d.webp","ability-art/sheet-101":"assets/ability-art/sheet-101.b8121b6fe7.webp","ability-art/sheet-102":"assets/ability-art/sheet-102.50d8248f9a.webp","ability-art/sheet-103":"assets/ability-art/sheet-103.0899e3b53a.webp","ability-art/sheet-104":"assets/ability-art/sheet-104.e77a09a221.webp","ability-art/sheet-105":"assets/ability-art/sheet-105.7501ed9127.webp","ability-art/sheet-106":"assets/ability-art/sheet-106.6d63f6993b.webp","ability-art/sheet-107":"assets/ability-art/sheet-107.2448e11dc3.webp","ability-art/sheet-108":"assets/ability-art/sheet-108.a290c2249a.webp","ability-art/sheet-109":"assets/ability-art/sheet-109.ad147ce312.webp","ability-art/sheet-110":"assets/ability-art/sheet-110.1ebfadf7a6.webp","ability-art/sheet-111":"assets/ability-art/sheet-111.60c40f432c.webp","ability-art/sheet-112":"assets/ability-art/sheet-112.f3ccbd6f30.webp","ability-art/sheet-113":"assets/ability-art/sheet-113.080bdf0055.webp","ability-art/sheet-114":"assets/ability-art/sheet-114.08aa5da754.webp","ability-art/sheet-115":"assets/ability-art/sheet-115.63c2e2b979.webp","ability-art/sheet-116":"assets/ability-art/sheet-116.130006f485.webp","ability-art/sheet-117":"assets/ability-art/sheet-117.de1ceb9d0a.webp","ability-art/sheet-118":"assets/ability-art/sheet-118.5f67a2c695.webp","ability-art/sheet-119":"assets/ability-art/sheet-119.bfa62ca10c.webp","ability-art/sheet-120":"assets/ability-art/sheet-120.bd2260fbbf.webp","ability-art/sheet-121":"assets/ability-art/sheet-121.2b2e18dfe4.webp","ability-art/sheet-122":"assets/ability-art/sheet-122.7240381a6a.webp","foe-art/binder":"assets/foe-art/binder.ede8fa8436.webp","foe-art/biter":"assets/foe-art/biter.14648d0d95.webp","foe-art/brute":"assets/foe-art/brute.5df5f7a51b.webp","foe-art/bulwark":"assets/foe-art/bulwark.fff3481bdb.webp","foe-art/harrier":"assets/foe-art/harrier.3a6d1ead93.webp","foe-art/kiter":"assets/foe-art/kiter.8b1a6b792b.webp","foe-art/lurker":"assets/foe-art/lurker.8a31b45204.webp","foe-art/stinger":"assets/foe-art/stinger.2b20acffaf.webp","foe-art/tidecaller":"assets/foe-art/tidecaller.a370e0ab25.webp","foe-art/warden":"assets/foe-art/warden.1abcc51b46.webp"};
 window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3","sfx/ally-mass":"assets/audio/sfx/ally-mass.a42b7e9e48.mp3","sfx/ally-space":"assets/audio/sfx/ally-space.3adb6604b2.mp3","sfx/ally-time":"assets/audio/sfx/ally-time.dcaa4691cd.mp3","sfx/big-reward":"assets/audio/sfx/big-reward.5b427853d2.mp3","sfx/block-break":"assets/audio/sfx/block-break.5e8a571b28.mp3","sfx/boost":"assets/audio/sfx/boost.032b2b658a.mp3","sfx/bump":"assets/audio/sfx/bump.a302970354.mp3","sfx/click":"assets/audio/sfx/click.62964b4526.mp3","sfx/close":"assets/audio/sfx/close.f0c5aee0d4.mp3","sfx/comeback-charge":"assets/audio/sfx/comeback-charge.7a33d514ac.mp3","sfx/comeback-mass":"assets/audio/sfx/comeback-mass.78b1590812.mp3","sfx/comeback-space":"assets/audio/sfx/comeback-space.152a325a92.mp3","sfx/comeback-time":"assets/audio/sfx/comeback-time.bc1f7be2e3.mp3","sfx/confirm":"assets/audio/sfx/confirm.e4de9811a7.mp3","sfx/creature-hit":"assets/audio/sfx/creature-hit.03d7a219c9.mp3","sfx/crystal":"assets/audio/sfx/crystal.a1b7e57321.mp3","sfx/denied":"assets/audio/sfx/denied.04957755ac.mp3","sfx/drift-release":"assets/audio/sfx/drift-release.e738945c65.mp3","sfx/energy":"assets/audio/sfx/energy.934817b223.mp3","sfx/explosion":"assets/audio/sfx/explosion.3050127e5a.mp3","sfx/game-over":"assets/audio/sfx/game-over.702ea21020.mp3","sfx/goal":"assets/audio/sfx/goal.cfe75da49b.mp3","sfx/hover":"assets/audio/sfx/hover.ccadb0cfe6.mp3","sfx/impact":"assets/audio/sfx/impact.fe37fd06b0.mp3","sfx/joust-charge":"assets/audio/sfx/joust-charge.87f06324dc.mp3","sfx/joust-mass":"assets/audio/sfx/joust-mass.6224b3cb46.mp3","sfx/joust-space":"assets/audio/sfx/joust-space.f3c0a48ee9.mp3","sfx/joust-time":"assets/audio/sfx/joust-time.bb4491648e.mp3","sfx/kill-1":"assets/audio/sfx/kill-1.b66e724a8c.mp3","sfx/kill-2":"assets/audio/sfx/kill-2.ab0d89d7b1.mp3","sfx/kill-3":"assets/audio/sfx/kill-3.502d04263f.mp3","sfx/kill-4":"assets/audio/sfx/kill-4.9ea4c9bd63.mp3","sfx/kill-5":"assets/audio/sfx/kill-5.1dcb41de1d.mp3","sfx/kill-6":"assets/audio/sfx/kill-6.e4d67b43e1.mp3","sfx/laser":"assets/audio/sfx/laser.51b7a7d958.mp3","sfx/lets-go":"assets/audio/sfx/lets-go.724c055e35.mp3","sfx/mine":"assets/audio/sfx/mine.895f98ef93.mp3","sfx/open":"assets/audio/sfx/open.3f77dc083f.mp3","sfx/redeem":"assets/audio/sfx/redeem.dc1d933feb.mp3","sfx/score":"assets/audio/sfx/score.f1a1cb678d.mp3","sfx/shield-down":"assets/audio/sfx/shield-down.fe30285159.mp3","sfx/shield-up":"assets/audio/sfx/shield-up.20446b8988.mp3","sfx/skim":"assets/audio/sfx/skim.278c4db469.mp3","sfx/small-reward":"assets/audio/sfx/small-reward.d4f5f59ac8.mp3","sfx/spawn":"assets/audio/sfx/spawn.3226f9dbb6.mp3","sfx/speed-burst":"assets/audio/sfx/speed-burst.fbba886883.mp3","sfx/switch-2":"assets/audio/sfx/switch-2.26b3b37ab0.mp3","sfx/switch":"assets/audio/sfx/switch.037e07875f.mp3","sfx/upgrade":"assets/audio/sfx/upgrade.5b427853d2.mp3","music/chill-time-3":"assets/audio/music/chill-time-3.eca02cddb7.mp3","music/cosmic-shore-2":"assets/audio/music/cosmic-shore-2.5734c1223d.mp3","music/cosmic-shore-3-loop":"assets/audio/music/cosmic-shore-3-loop.bb6b2dbb29.mp3","music/cosmic-shore-3":"assets/audio/music/cosmic-shore-3.f3edad3958.mp3","music/disoriented":"assets/audio/music/disoriented.708257d7e5.mp3","music/end-game-outro":"assets/audio/music/end-game-outro.a4b43851e7.mp3","music/secret-hide-away":"assets/audio/music/secret-hide-away.42597bb658.mp3","music/severity":"assets/audio/music/severity.2952453c7a.mp3","music/sky-fire":"assets/audio/music/sky-fire.75c69b47e4.mp3","music/space-gliding":"assets/audio/music/space-gliding.87c150d42c.mp3","music/waited-so-long":"assets/audio/music/waited-so-long.5c0c2c9e3e.mp3"};
 
 /* ───── data/cards.js ───── */
@@ -369,8 +369,8 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       fx:[{v:'move', n:(P,E)=>1+P}],
       txt:(P,E)=>`Burst ${1+P} in any direction.` },
     { n:'Recoil Slam', ap:2, el:1, cd:2, dur:0, tgt:'foe_melee',
-      fx:[{v:'strike', kind:'melee', dmg:(P,E)=>2+P},{v:'force', kind:'push', n:(P,E)=>E},{v:'anchor', who:'foe', dur:1, ifAir:'C'},{v:'move', n:1, free:true}],
-      txt:(P,E)=>`Melee ${2+P}, shove the foe ${E}, and recoil 1 node. Draws on Charge in the air: the foe is also Anchored 1.` },
+      fx:[{v:'strike', kind:'melee', dmg:(P,E)=>2+P},{v:'force', kind:'push', n:(P,E)=>E},{v:'move', n:1, free:true}],
+      txt:(P,E)=>`Melee ${2+P}, shove the foe ${E}, and recoil 1 node.` },
     'Launch yourself and shove them the other way.');
   C('octopus','oct_ink','Ink Screen','S',0,
     { n:'Ink', ap:1, el:0, cd:1, dur:0, tgt:'self',
@@ -2690,8 +2690,8 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       fx:[{v:'strike', kind:'area', dmg:(P,E)=>1+P}],
       txt:(P,E)=>`Uncurl with a snap: every foe beside you takes ${1+P}.` },
     { n:'Pop', ap:1, el:1, cd:3, dur:0, tgt:'foe_adj_all',
-      fx:[{v:'strike', kind:'area', dmg:(P,E)=>2+E},{v:'force', kind:'push', n:1, area:true},{v:'force', kind:'push', n:1, area:true, ifAir:'S'},{v:'shield', val:1, dur:1}],
-      txt:(P,E)=>`Every foe beside you takes ${2+E} and is pushed 1; hold Shield 1 this round. Draws on Space in the air: they are pushed 1 more.` },
+      fx:[{v:'strike', kind:'area', dmg:(P,E)=>2+E},{v:'force', kind:'push', n:1, area:true},{v:'shield', val:1, dur:1}],
+      txt:(P,E)=>`Every foe beside you takes ${2+E} and is pushed 1; hold Shield 1 this round.` },
     'Curled tight, then all at once.');
   K(['hedgehog'],'heh_huff','Huff','C',0,
     { n:'Huff', ap:1, el:0, cd:1, dur:0, tgt:'foe_r2',
@@ -2918,25 +2918,27 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     tagline: 'Broad wings, a voice like a rusty hinge, and a grip nothing breaks.' });
   S('hawk', { name: 'Red-tailed Hawk', lean: 'S/M', icon: '🦅',
     tagline: 'A brick-red tail and a long scream. Quick in the hedges, quicker in the open; hangs on the wind and drops.' });
-  T.shareTrait('owl_bones', 'eagle', 'hawk');
-  T.shareTrait('owl_talon', 'eagle', 'hawk');
+  S('kestrel', { name: 'Kestrel', lean: 'S/C', icon: '🦅',
+    tagline: 'A small falcon that hangs still on the wind, reads the trails voles leave in light no one else sees, and drops.' });
+  T.shareTrait('owl_bones', 'eagle', 'hawk', 'kestrel');
+  T.shareTrait('owl_talon', 'eagle', 'hawk', 'kestrel');
 
-  K(['eagle','hawk'],'rap_sight','Keen Sight','C',0,
+  K(['eagle','hawk','kestrel'],'rap_sight','Keen Sight','C',0,
     { n:'Spot', ap:1, el:0, cd:1, dur:0, tgt:'self',
       fx:[{v:'reveal', radius:(P,E)=>3+P, dur:1},{v:'mark', nearest:true}],
       txt:(P,E)=>`See everything within ${3+P}, and Mark the nearest foe (the next hit on it deals +2).` },
     { n:'Eye of the Sky', ap:1, el:1, cd:3, dur:0, tgt:'foe_any',
       fx:[{v:'reveal', radius:(P,E)=>2+E, dur:1},{v:'reveal', target:true, dur:(P,E)=>2+E},{v:'mark', n:(P,E)=>1+h(E), dur:3}],
       txt:(P,E)=>`See everything within ${2+E} this round; pick a foe: Revealed for ${2+E} rounds, and it is Marked +${1+h(E)} for 3 rounds.` },
-    'It reads a newspaper from a mile up, if it cared to.', 'Raptors');
-  K(['eagle','hawk'],'rap_stoop','Stoop','M',0,
+    'It reads a newspaper from a mile up, if it cared to.', 'Birds of prey');
+  K(['eagle','hawk','kestrel'],'rap_stoop','Stoop','M',0,
     { n:'Drop', ap:1, el:0, cd:1, dur:0, tgt:'foe_r3',
       fx:[{v:'move', n:2, toward:true, free:true},{v:'strike', kind:'melee', dmg:(P,E)=>2+P, ifAdjacent:true}],
       txt:(P,E)=>`Drop up to 2 toward a foe within 3; if you end beside it, melee ${2+P}.` },
     { n:'Plummet', ap:1, el:1, cd:3, dur:0, tgt:'node_tele',
       fx:[{v:'blink', reach:(P,E)=>3+E, dest:'adjTarget', height:true},{v:'strike', kind:'melee', dmg:(P,E)=>3+E},{v:'weaken', val:1, dur:1}],
       txt:(P,E)=>`Fold the wings and fall beside a foe within ${3+E}, height included: melee ${3+E}, and it is Weakened 1 this round.` },
-    'Wings folded, and the whole sky behind it.', 'Raptors');
+    'Wings folded, and the whole sky behind it.', 'Birds of prey');
 
   // Bald eagle: Hollow Bones, Talon Strike, Keen Sight, Stoop, and these five
   K(['eagle'],'eag_soar','Soar','S',0,
@@ -3021,6 +3023,49 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       fx:[{v:'blink', reach:(P,E)=>2+E, dest:'adjTarget'},{v:'strike', kind:'melee', dmg:(P,E)=>2+E, revealTarget:true},{v:'hidden', dur:1}],
       txt:(P,E)=>`Burst out beside a foe within ${2+E}, hidden or not: melee ${2+E}, and you are Hidden 1.` },
     'Through the gap in the hedge before the sparrow saw the gap.');
+
+  // Kestrel (2.151; Garrett, 2026-12-12): Hollow Bones, Talon Strike, Keen Sight, Stoop, and these five. A falcon,
+  // not a hawk: it sits by the parrots on the tree, and shares the hunters' traits as a bird of prey.
+  K(['kestrel'],'kes_hover','Windhover','S',0,
+    { n:'Hang', ap:1, el:0, cd:1, dur:0, tgt:'self',
+      fx:[{v:'hover', dur:1},{v:'reveal', radius:(P,E)=>2+P, dur:1}],
+      txt:(P,E)=>`Hang still on the wind: Hover this round, and see within ${2+P}.` },
+    { n:'Still Point', ap:1, el:1, cd:3, dur:0, tgt:'self',
+      fx:[{v:'hover', dur:(P,E)=>1+h(E)},{v:'mark', nearest:true},{v:'empower', val:(P,E)=>1+E, uses:1, dur:2}],
+      txt:(P,E)=>`Hold one point of the sky: Hover ${1+h(E)}, Mark the nearest foe (the next hit on it deals +2), and your next strike deals +${1+E}.` },
+    'Head perfectly still while the wings work the wind.');
+  K(['kestrel'],'kes_trail','Vole Trails','C',0,
+    { n:'Read the Trail', ap:1, el:0, cd:1, dur:0, tgt:'foe_any',
+      fx:[{v:'reveal', target:true, dur:(P,E)=>1+h(P)},{v:'reveal', radius:1, dur:1, hintObjective:true}],
+      txt:(P,E)=>`Follow the trail any foe leaves: it is Revealed for ${1+h(P)} ${1+h(P) > 1 ? 'rounds' : 'round'}, and you sense how far the hidden objective lies.` },
+    { n:'Ultraviolet', ap:1, el:1, cd:3, dur:0, tgt:'self',
+      fx:[{v:'reveal', radius:(P,E)=>2+E, dur:1},{v:'mark', area:true, radius:(P,E)=>1+E}],
+      txt:(P,E)=>`See the glowing trails within ${2+E}: everything there is shown, and every foe within ${1+E} is Marked.` },
+    'The paths voles run are bright to it, in a colour we have no word for.');
+  K(['kestrel'],'kes_notch','Tomial Tooth','M',0,
+    { n:'Notch', ap:1, el:0, cd:1, dur:0, tgt:'foe_melee',
+      fx:[{v:'strike', kind:'melee', dmg:(P,E)=>1+P},{v:'execute', threshold:(P,E)=>2+P}],
+      txt:(P,E)=>`Melee ${1+P}; if it is left on ${2+P} or less, it falls.` },
+    { n:'Neck Bite', ap:1, el:1, cd:3, dur:0, tgt:'foe_melee',
+      fx:[{v:'strike', kind:'melee', dmg:(P,E)=>2+E, pierce:true},{v:'wound', n:(P,E)=>1+E, kind:'bite'}],
+      txt:(P,E)=>`Melee ${2+E} that ignores Shield, and it is Wounded ${1+E}.` },
+    'A notch in the beak, made for one quick bite.');
+  K(['kestrel'],'kes_fierce','Small and Fierce','C',0,
+    { n:'Mob', ap:1, el:0, cd:1, dur:0, tgt:'foe_r2',
+      fx:[{v:'strike', kind:'los', dmg:1},{v:'weaken', val:(P,E)=>1+h(P), dur:1}],
+      txt:(P,E)=>`Dive at a foe within 2: it takes 1 and is Weakened ${1+h(P)} this round.` },
+    { n:'Harry the Giant', ap:1, el:1, cd:3, dur:0, tgt:'foe_r3',
+      fx:[{v:'strike', kind:'any', dmg:(P,E)=>1+E},{v:'force', kind:'push', n:1},{v:'mark'}],
+      txt:(P,E)=>`Harry a foe within 3, however big: it takes ${1+E}, is pushed 1, and is Marked (the next hit on it deals +2).` },
+    'It chases buzzards off its patch, and they go.');
+  K(['kestrel'],'kes_ledge','Cliff Ledge','T',0,
+    { n:'Perch', ap:1, el:0, cd:1, dur:0, tgt:'node_move',
+      fx:[{v:'move', climb:true, n:1},{v:'shield', val:(P,E)=>1+h(P), dur:1}],
+      txt:(P,E)=>`Step up onto a ledge beside you, climbing, and hold Shield ${1+h(P)} this round.` },
+    { n:'Ledge Watch', ap:1, el:1, cd:3, dur:0, tgt:'self',
+      fx:[{v:'heal', n:(P,E)=>1+E},{v:'reveal', radius:3, dur:1},{v:'haste', n:1}],
+      txt:(P,E)=>`Rest on the ledge: heal ${1+E}, see within 3, and Haste 1: your track slides 1 extra column.` },
+    'Church towers, quarry faces, the ledge of a motorway sign.');
   /* ───────────────────────── WADERS ─────────────────────────
      crane · heron · egret · ibis · shoebill · flamingo. Every bird carries the owl's Hollow Bones; every wader
      Wade and Long Legs; all but the flamingo Spear Bill and Still Hunt. The heron carries Human's Tool Use.
@@ -3519,8 +3564,8 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       fx:[{v:'move', n:(P,E)=>1+P, ignoreFoes:true},{v:'reveal', radius:1, dur:1}],
       txt:(P,E)=>`Circle down ${1+P}, over foes, and see everything beside where you land.` },
     { n:'Pick the Weak', ap:1, el:1, cd:3, dur:0, tgt:'node_tele',
-      fx:[{v:'blink', reach:(P,E)=>2+E, dest:'adjTarget'},{v:'strike', kind:'melee', dmg:(P,E)=>2+E},{v:'execute', threshold:(P,E)=>1+E},{v:'execute', threshold:(P,E)=>3+2*E, ifAir:'M'}],
-      txt:(P,E)=>`Drop beside a foe within ${2+E} and peck it for ${2+E}; if that leaves it at ${1+E} hp or less, it falls. Draws on Mass in the air: it falls at ${3+2*E} or less.` },
+      fx:[{v:'blink', reach:(P,E)=>2+E, dest:'adjTarget'},{v:'strike', kind:'melee', dmg:(P,E)=>2+E},{v:'execute', threshold:(P,E)=>1+E}],
+      txt:(P,E)=>`Drop beside a foe within ${2+E} and peck it for ${2+E}; if that leaves it at ${1+E} hp or less, it falls.` },
     'It knows a fight is coming before the fighters do.');
   K(['raven'],'rav_memory','Raven Memory','T',0,
     { n:'I Know You', ap:1, el:0, cd:1, dur:0, tgt:'foe_r3',
@@ -4636,8 +4681,8 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       fx:[{v:'strike', kind:'melee', dmg:(P,E)=>3+P}],
       txt:(P,E)=>`Club it faster than a bullet: melee ${3+P}.` },
     { n:'Cavitation', ap:1, el:1, cd:4, dur:0, tgt:'foe_melee',
-      fx:[{v:'strike', kind:'melee', dmg:(P,E)=>3+E},{v:'strike', kind:'melee', dmg:(P,E)=>3+E, ifAir:'T'},{v:'strike', kind:'area', dmg:(P,E)=>1+h(E)}],
-      txt:(P,E)=>`Punch so fast the water boils: melee ${3+E}, then the shock hits every foe beside you for ${1+h(E)}. Draws on Time in the air: the punch lands twice.` },
+      fx:[{v:'strike', kind:'melee', dmg:(P,E)=>3+E},{v:'strike', kind:'area', dmg:(P,E)=>1+h(E)}],
+      txt:(P,E)=>`Punch so fast the water boils: melee ${3+E}, then the shock hits every foe beside you for ${1+h(E)}.` },
     'Two strikes from one punch: the club, then the bubble.');
   K(['mantis_shrimp'],'msh_spear','Spearer Arms','S',0,
     { n:'Spear', ap:1, el:0, cd:1, dur:0, tgt:'foe_r2',
@@ -5147,6 +5192,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   N('owls', 'Owls', 'Strigiformes', 'raptors', { of: ['owl'] });
   N('piciforms', 'Toucans and woodpeckers', 'Piciformes', 'afroaves', Object.assign({ of: ['toucan'] }, G));
   N('australaves', 'Parrots and songbirds', 'Psittacopasserae', 'telluraves', Object.assign({ of: ['parrot', 'raven'] }, G));
+  N('falconiforms', 'Falcons', 'Falconiformes', 'australaves', { of: ['kestrel'] });
 
   // mammals
   N('mammals', 'Mammals', 'Mammalia', 'amniotes');
@@ -5201,6 +5247,10 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       why: 'Birds that live off the open sea, from the auks, the gannets and the pelicans.',
       of: ['puffin', 'pelican', 'booby'],
     },
+    'Birds of prey': {
+      why: 'Hunters of the air with hooked bills and talons: the hawks and eagles, and the falcons, which are kin to the parrots and came to the same life.',
+      of: ['eagle', 'hawk', 'kestrel', 'owl'],
+    },
     'Armoured reptiles': {
       why: 'Reptiles in plate and shell: the crocodiles and the turtles.',
       of: ['crocodile', 'tortoise'],
@@ -5230,41 +5280,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       while (g && !T.TAXA[g].show) g = T.TAXA[g].parent;
       T.SPECIES[sp].branch = g ? T.TAXA[g].name : T.TAXA[id].name;
     }
-})(typeof window !== 'undefined' ? (window.T = window.T || {}) : (global.T = global.T || {}));
-
-
-/* ───── data/instincts.js ───── */
-/* ============================================================================
-   TUMULT — DATA: CLADE INSTINCTS (2.121)
-   ----------------------------------------------------------------------------
-   An instinct is one always-on rule a clade brings to every pilot of it, one
-   line on the pilot sheet (from the borrowed-mechanics shortlist: what makes a
-   fighter play like itself). It is not a card. Each bends one keyword a little,
-   through the same passive hooks gear uses (T.BOON_HOOKS), so the engine acts
-   on the hook and its value, never on the clade. Human is in every pilot and
-   has none. The first set covers the pre-made pilots' clades; the rest follow.
-   No instinct may be what a mission needs: each is small, and each is a twist
-   on something the whole squad can do another way.
-   ========================================================================== */
-(function (T) {
-  T.INSTINCTS = {};
-  const I = (clade, name, hook, val, txt) => (T.INSTINCTS[clade] = { clade, name, hook, val, txt });
-
-  I('octopus', 'Suckers', 'noPull', true, 'Nothing can pull you: your suckers hold.');
-  I('raven', 'Watcher', 'spot', 2, 'As your turn begins, the nearest foe within 2 of you is Marked.');
-  I('otter', 'Pocket Stone', 'missionStart', { bank: 'AP' }, 'You start each mission with 1 AP already banked: the stone you keep.');
-  I('eel', 'Live Wire', 'fieldDur', 1, 'Every Field you lay that has rounds lasts 1 round longer.');
-  I('hedgehog', 'Spines', 'thornsBonus', 1, 'Every Thorns you gain is 1 more.');
-  I('tortoise', 'Shell', 'shieldBonus', 1, 'Every Shield you gain is 1 more.');
-  I('mouse', 'Scurry', 'blinkReach', 1, 'Your Blinks reach 1 further.');
-  I('owl', 'Night Sight', 'keen', 1, 'Your reveals reach 1 further, and Hidden foes beside you are revealed as your turn begins.');
-  I('axolotl', 'Regrowth', 'autoRevive', 3, 'Once a mission, when you would go down, you rise with 3 hp instead.');
-  I('koi', 'Lucky Scales', 'missionStart', { bank: 'O' }, 'You start each mission with 1 Omni already banked.');
-  I('flamingo', 'Caustic Feet', 'hazardSoft', 1, 'Hazards deal 1 less to you.');
-  I('mantis_shrimp', 'Smasher', 'weapon', { reach: 'melee', n: 1 }, 'Your melee strikes deal 1 more.');
-
-  /** The instincts a pilot is born with: one for each of its clades that has one. */
-  T.instinctsOf = (h) => [...new Set(h.species || [])].map((sp) => T.INSTINCTS[sp]).filter(Boolean);
 })(typeof window !== 'undefined' ? (window.T = window.T || {}) : (global.T = global.T || {}));
 
 
@@ -5699,6 +5714,222 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
 })(typeof window !== 'undefined' ? (window.T = window.T || {}) : (global.T = global.T || {}));
 
 
+/* ───── data/instincts.js ───── */
+/* ============================================================================
+   TUMULT — DATA: CLADE INSTINCTS (2.121, every clade since 2.150)
+   ----------------------------------------------------------------------------
+   What a clade brings to every pilot of it, beside the basic actions that are
+   the human's (Garrett, 2026-12-12: "instincts should be an extension of the
+   basic actions that are unique to that species ... and include passives").
+   Each clade has two:
+   - an ACTION: its own take on a basic action, in T.BASIC with `clade` set.
+     Anytime, like the basics, but once a round; cheap, and still the floor,
+     never what a mission needs.
+   - a PASSIVE: one always-on rule, through the same hooks gear uses
+     (T.BOON_HOOKS), so the engine acts on the hook, never on the clade.
+   The mission screen lists them under the clade's name, after Human.
+   ========================================================================== */
+(function (T) {
+  const f = (n) => () => n;
+
+  /* ── passives ── `txt` is the rule; `does` is what the log says when it acts ("Rosh's Suckers: …") */
+  T.INSTINCTS = {};
+  const I = (clade, name, hook, val, txt, does) => (T.INSTINCTS[clade] = { clade, name, hook, val, txt, does });
+  const MELEE = { reach: 'melee', n: 1 };
+  const ON = true;
+
+  I('jerboa', 'Desert Feet', 'hazardSoft', 1, 'Hazards deal 1 less to you.', 'takes 1 less from the hazard');
+  I('hopper', 'Long Legs', 'blinkReach', 1, 'Your Blinks reach 1 further.', 'blinks 1 further');
+  I('owl', 'Night Sight', 'keen', 1, 'Your reveals reach 1 further, and Hidden foes beside you are revealed as your turn begins.', 'sees 1 further');
+  I('octopus', 'Suckers', 'noPull', ON, 'Nothing can pull you: your suckers hold.', 'holds fast against the pull');
+  I('gecko', 'Sticky Toes', 'climb', ON, 'Your steps may take a ledge.', 'climbs the ledge');
+  I('axolotl', 'Regrowth', 'autoRevive', 3, 'Once a mission, when you would go down, you rise with 3 hp instead.', 'rises with 3 hp');
+  I('eel', 'Live Wire', 'fieldDur', 1, 'Every Field you lay that has rounds lasts 1 round longer.', 'keeps the Field 1 round longer');
+  I('flytrap', 'Rooted', 'noPull', ON, 'Nothing can pull you: your roots hold.', 'stays rooted');
+  I('cordyceps', 'Spread', 'woundBonus', 1, 'Every Wound you deal is 1 more.', 'adds 1 to the Wound');
+  I('tardigrade', 'Unkillable', 'autoRevive', 2, 'Once a mission, when you would go down, you rise with 2 hp instead.', 'rises with 2 hp');
+  I('orangutan', 'Strong Arms', 'forceBonus', 1, 'Every push and pull you make moves 1 further.', 'moves it 1 further');
+  I('lemur', 'Sunbathe', 'missionStart', { bank: 'T' }, 'You start each mission with 1 Time already banked.', 'starts with 1 Time banked');
+  I('mandrill', 'Fangs', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('lynx', 'Tufted Ears', 'keen', 1, 'Your reveals reach 1 further, and Hidden foes beside you are revealed as your turn begins.', 'hears 1 further');
+  I('caracal', 'Spring', 'blinkReach', 1, 'Your Blinks reach 1 further.', 'springs 1 further');
+  I('ocelot', 'Rosettes', 'hiddenStart', 1, 'You start each mission Hidden for a round.', 'starts Hidden');
+  I('tiger', 'Claws', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('cheetah', 'Head Start', 'missionStart', { bank: 'AP' }, 'You start each mission with 1 AP already banked.', 'starts with 1 AP banked');
+  I('fennec', 'Sand Feet', 'hazardSoft', 1, 'Hazards deal 1 less to you.', 'takes 1 less from the hazard');
+  I('fox', 'Sly', 'hiddenStart', 1, 'You start each mission Hidden for a round.', 'starts Hidden');
+  I('jackal', 'Scavenger', 'missionStart', { bank: 'M' }, 'You start each mission with 1 Mass already banked.', 'starts with 1 Mass banked');
+  I('coyote', 'Trickster', 'missionStart', { bank: 'S' }, 'You start each mission with 1 Space already banked.', 'starts with 1 Space banked');
+  I('wolf', 'Pack Hunter', 'spot', 2, 'As your turn begins, the nearest foe within 2 of you is Marked.', 'marks the nearest foe');
+  I('hyena', 'Bone Crusher', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('otter', 'Pocket Stone', 'missionStart', { bank: 'AP' }, 'You start each mission with 1 AP already banked: the stone you keep.', 'starts with 1 AP banked');
+  I('badger', 'Thick Skin', 'thornsBonus', 1, 'Every Thorns you gain is 1 more.', 'adds 1 to the Thorns');
+  I('red_panda', 'Tree Climber', 'climb', ON, 'Your steps may take a ledge.', 'climbs the ledge');
+  I('raccoon', 'Deep Pockets', 'missionStart', { bank: 'C' }, 'You start each mission with 1 Charge already banked.', 'starts with 1 Charge banked');
+  I('walrus', 'Blubber', 'shieldBonus', 1, 'Every Shield you gain is 1 more.', 'adds 1 to the Shield');
+  I('orca', 'Breach', 'forceBonus', 1, 'Every push and pull you make moves 1 further.', 'moves it 1 further');
+  I('narwhal', 'Tusk Sense', 'keen', 1, 'Your reveals reach 1 further, and Hidden foes beside you are revealed as your turn begins.', 'senses 1 further');
+  I('yak', 'Shaggy Coat', 'hazardSoft', 1, 'Hazards deal 1 less to you.', 'takes 1 less from the hazard');
+  I('bison', 'Mass', 'forceBonus', 1, 'Every push and pull you make moves 1 further.', 'moves it 1 further');
+  I('oryx', 'Long Horns', 'thornsBonus', 1, 'Every Thorns you gain is 1 more.', 'adds 1 to the Thorns');
+  I('ram', 'Hard Head', 'shieldBonus', 1, 'Every Shield you gain is 1 more.', 'adds 1 to the Shield');
+  I('moose', 'Rack', 'forceBonus', 1, 'Every push and pull you make moves 1 further.', 'moves it 1 further');
+  I('deer', 'Alert', 'keen', 1, 'Your reveals reach 1 further, and Hidden foes beside you are revealed as your turn begins.', 'sees 1 further');
+  I('zebra', 'Stripes', 'hiddenStart', 1, 'You start each mission Hidden for a round.', 'starts Hidden');
+  I('mouse', 'Scurry', 'blinkReach', 1, 'Your Blinks reach 1 further.', 'blinks 1 further');
+  I('porcupine', 'Quills', 'thornsBonus', 1, 'Every Thorns you gain is 1 more.', 'adds 1 to the Thorns');
+  I('hare', 'Quick Start', 'missionStart', { bank: 'AP' }, 'You start each mission with 1 AP already banked.', 'starts with 1 AP banked');
+  I('black_hare', 'Night Coat', 'hiddenStart', 1, 'You start each mission Hidden for a round.', 'starts Hidden');
+  I('sloth', 'Slow Heart', 'autoRevive', 2, 'Once a mission, when you would go down, you rise with 2 hp instead.', 'rises with 2 hp');
+  I('armadillo', 'Armour', 'shieldBonus', 1, 'Every Shield you gain is 1 more.', 'adds 1 to the Shield');
+  I('pangolin', 'Scales', 'shieldBonus', 1, 'Every Shield you gain is 1 more.', 'adds 1 to the Shield');
+  I('hedgehog', 'Spines', 'thornsBonus', 1, 'Every Thorns you gain is 1 more.', 'adds 1 to the Thorns');
+  I('kangaroo', 'Hind Legs', 'forceBonus', 1, 'Every push and pull you make moves 1 further.', 'moves it 1 further');
+  I('opossum', 'Play Dead', 'autoRevive', 2, 'Once a mission, when you would go down, you rise with 2 hp instead.', 'gets back up with 2 hp');
+  I('platypus', 'Venom Spur', 'woundBonus', 1, 'Every Wound you deal is 1 more.', 'adds 1 to the Wound');
+  I('eagle', 'Eagle Eye', 'keen', 1, 'Your reveals reach 1 further, and Hidden foes beside you are revealed as your turn begins.', 'sees 1 further');
+  I('kestrel', 'Wind Eye', 'keen', 1, 'Your reveals reach 1 further, and Hidden foes beside you are revealed as your turn begins.', 'sees 1 further');
+  I('hawk', 'Hunting Eye', 'spot', 2, 'As your turn begins, the nearest foe within 2 of you is Marked.', 'marks the nearest foe');
+  I('crane', 'Grace', 'healBonus', 1, 'Every Heal you give is 1 more.', 'adds 1 to the Heal');
+  I('heron', 'Wader', 'hazardSoft', 1, 'Hazards deal 1 less to you.', 'takes 1 less from the hazard');
+  I('egret', 'Plumes', 'healBonus', 1, 'Every Heal you give is 1 more.', 'adds 1 to the Heal');
+  I('ibis', 'Sacred Bird', 'healBonus', 1, 'Every Heal you give is 1 more.', 'adds 1 to the Heal');
+  I('shoebill', 'Bill', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('flamingo', 'Caustic Feet', 'hazardSoft', 1, 'Hazards deal 1 less to you.', 'takes 1 less from the hazard');
+  I('puffin', 'Diver', 'blinkReach', 1, 'Your Blinks reach 1 further.', 'dives 1 further');
+  I('pelican', 'Pouch', 'missionStart', { bank: 'O' }, 'You start each mission with 1 Omni already banked.', 'starts with 1 Omni banked');
+  I('booby', 'Plunge', 'blinkReach', 1, 'Your Blinks reach 1 further.', 'plunges 1 further');
+  I('raven', 'Watcher', 'spot', 2, 'As your turn begins, the nearest foe within 2 of you is Marked.', 'marks the nearest foe');
+  I('parrot', 'Mimic', 'missionStart', { bank: 'C' }, 'You start each mission with 1 Charge already banked.', 'starts with 1 Charge banked');
+  I('toucan', 'Big Bill', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('hummingbird', 'Hover Wings', 'blinkReach', 1, 'Your Blinks reach 1 further.', 'darts 1 further');
+  I('peacock', 'Display', 'spot', 2, 'As your turn begins, the nearest foe within 2 of you is Marked.', 'marks the nearest foe');
+  I('ostrich', 'Kick', 'forceBonus', 1, 'Every push and pull you make moves 1 further.', 'moves it 1 further');
+  I('turkey', 'Gobble', 'missionStart', { bank: 'M' }, 'You start each mission with 1 Mass already banked.', 'starts with 1 Mass banked');
+  I('chameleon', 'Colour Shift', 'hiddenStart', 1, 'You start each mission Hidden for a round.', 'starts Hidden');
+  I('basilisk', 'Water Run', 'hazardSoft', 1, 'Hazards deal 1 less to you.', 'skims over the hazard');
+  I('horned_lizard', 'Horns', 'thornsBonus', 1, 'Every Thorns you gain is 1 more.', 'adds 1 to the Thorns');
+  I('crocodile', 'Death Roll', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('tortoise', 'Shell', 'shieldBonus', 1, 'Every Shield you gain is 1 more.', 'adds 1 to the Shield');
+  I('newt', 'Toxic Skin', 'thornsBonus', 1, 'Every Thorns you gain is 1 more.', 'adds 1 to the Thorns');
+  I('tree_frog', 'Poison Skin', 'woundBonus', 1, 'Every Wound you deal is 1 more.', 'adds 1 to the Wound');
+  I('koi', 'Lucky Scales', 'missionStart', { bank: 'O' }, 'You start each mission with 1 Omni already banked.', 'starts with 1 Omni banked');
+  I('clownfish', 'Anemone Home', 'shieldBonus', 1, 'Every Shield you gain is 1 more.', 'adds 1 to the Shield');
+  I('lionfish', 'Venom Spines', 'woundBonus', 1, 'Every Wound you deal is 1 more.', 'adds 1 to the Wound');
+  I('seahorse', 'Tail Grip', 'noPull', ON, 'Nothing can pull you: your tail holds.', 'holds fast against the pull');
+  I('snail', 'Coiled Shell', 'shieldBonus', 1, 'Every Shield you gain is 1 more.', 'adds 1 to the Shield');
+  I('jellyfish', 'Stingers', 'woundBonus', 1, 'Every Wound you deal is 1 more.', 'adds 1 to the Wound');
+  I('lobster', 'Crusher Claw', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('mantis_shrimp', 'Smasher', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('beetle', 'Carapace', 'shieldBonus', 1, 'Every Shield you gain is 1 more.', 'adds 1 to the Shield');
+  I('butterfly', 'Flutter', 'blinkReach', 1, 'Your Blinks reach 1 further.', 'flutters 1 further');
+  I('firefly', 'Glow', 'keen', 1, 'Your reveals reach 1 further, and Hidden foes beside you are revealed as your turn begins.', 'lights 1 further');
+  I('mantis', 'Raptor Arms', 'weapon', MELEE, 'Your melee strikes deal 1 more.', 'hits 1 harder');
+  I('scorpion', 'Venom', 'woundBonus', 1, 'Every Wound you deal is 1 more.', 'adds 1 to the Wound');
+
+  /** The passives a pilot is born with: one for each of its clades that has one. */
+  T.instinctsOf = (h) => [...new Set(h.species || [])].map((sp) => T.INSTINCTS[sp]).filter(Boolean);
+
+  /* ── actions ── each clade's own take on a basic action: anytime, once a round (T.canUseBasic) */
+  const A = (clade, n, icon, ap, tgt, fx, txt, el) =>
+    T.BASIC.push(Object.assign({ id: 'cl_' + clade, clade, once: true, n, icon, ap, tgt, fx, txt }, el ? { el } : {}));
+
+  A('jerboa', 'Hop', '⤴', 1, 'node_move', [{ v: 'move', n: f(2), climb: true }], 'Hop 2; a step may take a ledge.');
+  A('hopper', 'Spring', '↟', 1, 'node_tele', [{ v: 'blink', reach: f(2) }], 'Jump to a free space within 2.');
+  A('owl', 'Silent Swoop', '🪶', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(2) }, { v: 'weaken', val: f(1), dur: f(1) }], '2 damage to an adjacent foe, and it is Weakened 1 this round.');
+  A('octopus', 'Ink Cloud', '☁', 2, 'self', [{ v: 'hidden', dur: f(1) }, { v: 'weaken', val: 1, dur: 1, area: 'adj' }], 'You are Hidden until your next turn, and every foe beside you is Weakened 1.');
+  A('gecko', 'Tail Drop', '〰', 1, 'node_move', [{ v: 'decoy', dur: f(1), here: true }, { v: 'move', n: f(1) }], 'Leave a decoy where you stand and step 1.');
+  A('axolotl', 'Regrow', '✚', 1, 'self', [{ v: 'heal', n: f(2) }], 'Heal 2.');
+  A('eel', 'Jolt', 'ϟ', 0, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(2) }, { v: 'weaken', val: f(1), dur: f(1) }], 'Channel Charge: 2 damage to an adjacent foe, and it is Weakened 1 this round.', 'C');
+  A('flytrap', 'Snap Shut', '⊓', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(1) }, { v: 'anchor', who: 'foe', dur: f(1) }], '1 damage to an adjacent foe, and it is Anchored 1.');
+  A('cordyceps', 'Spore', '✳', 1, 'foe_r2', [{ v: 'wound', n: f(1), kind: 'venom' }], 'Wound a foe up to 2 nodes away 1.');
+  A('tardigrade', 'Endure', '◉', 1, 'self', [{ v: 'cleanse' }, { v: 'heal', n: f(1) }], 'Shake off what ails you, and heal 1.');
+  A('orangutan', 'Swing', '⌒', 1, 'node_move', [{ v: 'move', n: f(2), ignoreFoes: true, climb: true }], 'Swing 2, over foes and up ledges.');
+  A('lemur', 'Troop Call', '↗', 1, 'ally_move', [{ v: 'guide', n: f(1) }], 'Call your ally: Guide them 1, now, wherever they are.');
+  A('mandrill', 'Bare Teeth', '☠', 1, 'self', [{ v: 'weaken', val: 1, dur: 1, area: 'adj' }], 'Every foe beside you is Weakened 1 this round.');
+  A('lynx', 'Pounce', '⤵', 2, 'node_tele', [{ v: 'blink', reach: f(2), dest: 'adjTarget' }, { v: 'strike', kind: 'melee', dmg: f(1) }], 'Leap beside a foe within 2 and strike it for 1.');
+  A('caracal', 'Ear Flick', '◠', 1, 'self', [{ v: 'reveal', radius: f(2), dur: f(1) }], 'Reveal everything within 2 of you.');
+  A('ocelot', 'Stalk', '⋯', 2, 'node_move', [{ v: 'move', n: f(1) }, { v: 'hidden', dur: f(1) }], 'Step 1, and you are Hidden until your next turn.');
+  A('tiger', 'Maul', '⚔', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(3) }], '3 damage to an adjacent foe.');
+  A('cheetah', 'Dash', '»', 1, 'node_move', [{ v: 'move', n: f(3), exact: true }], 'Run exactly 3.');
+  A('fennec', 'Dig In', '⌄', 1, 'self', [{ v: 'hazardImmune', dur: 1 }, { v: 'shield', val: f(1), dur: f(1) }], 'Hazards cannot hurt you this round, and Shield 1 until your next turn.');
+  A('fox', 'Feint', '◌', 1, 'node_adj', [{ v: 'decoy', dur: f(1) }], 'Set a decoy on a free space beside you.');
+  A('jackal', 'Nip', '⚔', 1, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(3), ifFlanked: true, elseVal: f(1) }], '1 damage to an adjacent foe; 3 if it is Flanked.');
+  A('coyote', 'Howl', '♪', 2, 'party', [{ v: 'empower', val: f(1), uses: 1, dur: 1, party: true }], 'Your next strike, and every ally’s, deals 1 more this round.');
+  A('wolf', 'Harry', '⇉', 1, 'foe_melee', [{ v: 'force', kind: 'push', n: f(1) }, { v: 'mark' }], 'Push an adjacent foe 1, and it is Marked.');
+  A('hyena', 'Crunch', '⚔', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(2), pierce: true }], '2 damage to an adjacent foe, through its Shield.');
+  A('otter', 'Crack Open', '⚙', 1, 'node_adj', [{ v: 'interact', range: f(1) }], 'Interact with an adjacent objective for 1 AP.');
+  A('badger', 'Fearless', '✊', 1, 'self', [{ v: 'cleanse' }, { v: 'thorns', val: f(1), dur: f(1) }], 'Shake off what ails you, and Thorns 1 until your next turn.');
+  A('red_panda', 'Stand Tall', '↦', 1, 'foe_melee', [{ v: 'force', kind: 'push', n: f(1) }], 'Push an adjacent foe 1, for 1 AP.');
+  A('raccoon', 'Rummage', '↻', 1, 'self', [{ v: 'reroll', n: f(1) }], 'Reroll 1 banked die.');
+  A('walrus', 'Haul Out', '⇐', 2, 'foe_r2', [{ v: 'force', kind: 'pull', n: f(1) }], 'Pull a foe up to 2 nodes away 1 toward you.');
+  A('orca', 'Breach', '≈', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(2) }, { v: 'force', kind: 'push', n: f(1) }], '2 damage to an adjacent foe, and push it 1.');
+  A('narwhal', 'Tusk', '↣', 2, 'foe_los', [{ v: 'strike', kind: 'los', dmg: f(2) }], '2 damage to a foe in line of sight.');
+  A('yak', 'Shoulder Through', '⇒', 2, 'node_move', [{ v: 'move', n: f(1), ignoreFoes: true }, { v: 'shield', val: f(1), dur: f(1) }], 'Push through 1, over foes, and Shield 1 until your next turn.');
+  A('bison', 'Trample', '⁂', 2, 'foe_adj_all', [{ v: 'strike', kind: 'area', dmg: f(1) }], '1 damage to every foe beside you.');
+  A('oryx', 'Horn Guard', '⋀', 1, 'self', [{ v: 'shield', val: f(1), dur: f(1) }, { v: 'thorns', val: f(1), dur: f(1) }], 'Shield 1 and Thorns 1 until your next turn.');
+  A('ram', 'Headbutt', '⊳', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(1) }, { v: 'force', kind: 'push', n: f(2) }], '1 damage to an adjacent foe, and push it 2.');
+  A('moose', 'Antler Sweep', '⋎', 2, 'foe_adj_all', [{ v: 'force', kind: 'push', n: f(1), area: true }], 'Push every foe beside you 1.');
+  A('deer', 'Bound', '⤴', 1, 'node_move', [{ v: 'move', n: f(2) }, { v: 'reveal', radius: f(1), dur: f(1) }], 'Bound 2, and see everything beside where you land.');
+  A('zebra', 'Kick Back', '↤', 1, 'foe_melee', [{ v: 'force', kind: 'push', n: f(2) }], 'Push an adjacent foe 2.');
+  A('mouse', 'Slip By', '⇢', 1, 'node_move', [{ v: 'move', n: f(2), ignoreFoes: true }], 'Scurry 2, past foes.');
+  A('porcupine', 'Raise Quills', '✶', 1, 'self', [{ v: 'thorns', val: f(2), dur: f(1) }], 'Thorns 2 until your next turn.');
+  A('hare', 'Sprint', '»', 1, 'node_move', [{ v: 'move', n: f(3) }], 'Run 3.');
+  A('black_hare', 'Vanish', '◐', 1, 'self', [{ v: 'hidden', dur: f(1) }], 'Hidden until your next turn.');
+  A('sloth', 'Hang On', '⊥', 1, 'self', [{ v: 'anchor', who: 'self', dur: 1 }, { v: 'heal', n: f(1) }], 'Anchor yourself this round, and heal 1.');
+  A('armadillo', 'Roll Up', '◍', 1, 'self', [{ v: 'shield', val: f(2), dur: f(1) }], 'Shield 2 until your next turn.');
+  A('pangolin', 'Curl', '◎', 1, 'self', [{ v: 'shield', val: f(1), dur: f(1) }, { v: 'anchor', who: 'self', dur: 1 }], 'Shield 1 until your next turn; nothing can move you this round.');
+  A('hedgehog', 'Bristle', '✷', 1, 'self', [{ v: 'shield', val: f(1), dur: f(1) }, { v: 'thorns', val: f(1), dur: f(1) }], 'Curl up: Shield 1 and Thorns 1 until your next turn.');
+  A('kangaroo', 'Pouch Carry', '⇡', 1, 'ally_adj_move', [{ v: 'guide', n: f(3) }], 'Carry an adjacent ally: Guide them 3, now.');
+  A('opossum', 'Feign', '⌓', 1, 'self', [{ v: 'hidden', dur: f(1) }, { v: 'heal', n: f(1) }], 'Play dead: Hidden until your next turn, and heal 1.');
+  A('platypus', 'Spur', '⌁', 1, 'foe_melee', [{ v: 'wound', n: f(2), kind: 'venom' }], 'Wound an adjacent foe 2.');
+  A('eagle', 'Stoop', '⇓', 2, 'node_tele', [{ v: 'blink', reach: f(3), dest: 'adjTarget' }, { v: 'strike', kind: 'melee', dmg: f(2) }], 'Drop beside a foe within 3 and strike it for 2.');
+  A('kestrel', 'Hang on the Wind', '≈', 1, 'self', [{ v: 'hover', dur: f(1) }, { v: 'reveal', radius: f(1), dur: f(1) }], 'Hover until your next turn and reveal everything within 1 of you.');
+  A('hawk', 'Keen Eye', '◎', 1, 'foe_r3', [{ v: 'mark' }], 'Mark a foe up to 3 nodes away, for 1 AP.');
+  A('crane', 'Poise', '⌇', 1, 'self', [{ v: 'shield', val: f(1), dur: f(1) }, { v: 'haste', n: f(1) }], 'Shield 1 until your next turn, and Haste: your track slides 1 extra column.');
+  A('heron', 'Spear', '↘', 2, 'foe_r2', [{ v: 'strike', kind: 'any', dmg: f(2) }], '2 damage to a foe up to 2 nodes away.');
+  A('egret', 'Stir Up', '⋰', 1, 'foe_melee', [{ v: 'force', kind: 'push', n: f(1) }, { v: 'weaken', val: f(1), dur: f(1) }], 'Push an adjacent foe 1, and it is Weakened 1 this round.');
+  A('ibis', 'Probe', '⚙', 2, 'node_r2', [{ v: 'interact', range: f(2) }], 'Interact with an objective up to 2 nodes away (not up a ledge from below).');
+  A('shoebill', 'Stare', '◉', 1, 'foe_r2', [{ v: 'weaken', val: f(1), dur: f(1) }], 'A foe up to 2 nodes away is Weakened 1 this round.');
+  A('flamingo', 'Wade', '≋', 1, 'node_move', [{ v: 'hazardImmune', dur: 1 }, { v: 'move', n: f(1) }], 'Hazards cannot hurt you this round; step 1.');
+  A('puffin', 'Dive', '⇣', 1, 'node_tele', [{ v: 'blink', reach: f(2) }, { v: 'hidden', dur: f(1) }], 'Dive to a free space within 2, and stay Hidden until your next turn.');
+  A('pelican', 'Scoop', '⊍', 1, 'ally_adj', [{ v: 'heal', n: f(2), target: 'ally' }], 'Heal an adjacent ally 2.');
+  A('booby', 'Plunge', '⇓', 2, 'node_tele', [{ v: 'blink', reach: f(2), dest: 'adjTarget' }, { v: 'force', kind: 'push', n: f(1) }], 'Drop beside a foe within 2 and push it 1.');
+  A('raven', 'Mob', '◎', 1, 'foe_r2', [{ v: 'mark' }], 'Mark a foe up to 2 nodes away, for 1 AP.');
+  A('parrot', 'Mimic', '❝', 1, 'ally_adj', [{ v: 'mint', face: 'AP', n: f(1), target: 'ally' }], 'Give an adjacent ally 1 AP to spend this round.');
+  A('toucan', 'Bill Jab', '⚔', 1, 'foe_r2', [{ v: 'strike', kind: 'any', dmg: f(1) }], '1 damage to a foe up to 2 nodes away.');
+  A('hummingbird', 'Hover', '✦', 1, 'self', [{ v: 'hover', dur: f(1) }], 'Hover until your next turn: over ground, hazards and ledges.');
+  A('peacock', 'Fan Out', '❋', 1, 'self', [{ v: 'decoy', dur: f(1), here: true }, { v: 'shield', val: f(1), dur: f(1) }], 'A decoy on your space draws the foes, and Shield 1 until your next turn.');
+  A('ostrich', 'Kick', '⚔', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(2) }, { v: 'force', kind: 'push', n: f(1) }], '2 damage to an adjacent foe, and push it 1.');
+  A('turkey', 'Strut', '⇢', 1, 'node_move', [{ v: 'move', n: f(1) }, { v: 'shield', val: f(1), dur: f(1) }], 'Step 1, and Shield 1 until your next turn.');
+  A('chameleon', 'Tongue', '↜', 2, 'foe_r2', [{ v: 'force', kind: 'pull', n: f(1) }, { v: 'strike', kind: 'any', dmg: f(1) }], 'Pull a foe up to 2 nodes away 1, and 1 damage to it.');
+  A('basilisk', 'Run on Water', '≈', 1, 'node_move', [{ v: 'hazardImmune', dur: 1 }, { v: 'move', n: f(2) }], 'Hazards cannot hurt you this round; run 2.');
+  A('horned_lizard', 'Blood Squirt', '✹', 1, 'foe_r2', [{ v: 'weaken', val: f(1), dur: f(1) }, { v: 'strike', kind: 'any', dmg: f(1) }], '1 damage to a foe up to 2 nodes away, and it is Weakened 1 this round.');
+  A('crocodile', 'Lurk', '⌒', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(2) }, { v: 'anchor', who: 'foe', dur: f(1) }], '2 damage to an adjacent foe, and it is Anchored 1.');
+  A('tortoise', 'Withdraw', '⬢', 1, 'self', [{ v: 'shield', val: f(2), dur: f(1) }], 'Into the shell: Shield 2 until your next turn.');
+  A('newt', 'Regenerate', '✚', 1, 'self', [{ v: 'heal', n: f(1) }, { v: 'shield', val: f(1), dur: f(1) }], 'Heal 1, and Shield 1 until your next turn.');
+  A('tree_frog', 'Sticky Leap', '⤴', 1, 'node_tele', [{ v: 'blink', reach: f(2) }, { v: 'anchor', who: 'self', dur: 1 }], 'Leap to a free space within 2 and stick there: nothing can move you this round.');
+  A('koi', 'Swim Up', '⇡', 1, 'node_move', [{ v: 'move', n: f(1), climb: true }, { v: 'reroll', n: f(1) }], 'Swim 1, up a ledge if you like, and reroll 1 banked die.');
+  A('clownfish', 'Nestle', '❀', 1, 'ally_adj', [{ v: 'heal', n: f(1), target: 'ally' }, { v: 'shield', val: f(1), dur: f(1) }], 'Heal an adjacent ally 1, and Shield 1 until your next turn.');
+  A('lionfish', 'Fan Spines', '✺', 2, 'foe_adj_all', [{ v: 'wound', n: f(1), kind: 'venom', area: 'nodeArea', radius: 1 }], 'Wound every foe beside you 1.');
+  A('seahorse', 'Tail Hold', '§', 1, 'ally_adj', [{ v: 'empower', val: f(1), uses: 1, dur: 1, target: 'ally' }], 'An adjacent ally’s next strike this round deals 1 more.');
+  A('snail', 'Slime Trail', '∽', 1, 'node_move', [{ v: 'move', n: f(1) }, { v: 'hazardImmune', dur: 1 }], 'Step 1, and hazards cannot hurt you this round.');
+  A('jellyfish', 'Sting', '⌁', 1, 'foe_melee', [{ v: 'wound', n: f(1), kind: 'venom' }, { v: 'weaken', val: f(1), dur: f(1) }], 'Wound an adjacent foe 1, and it is Weakened 1 this round.');
+  A('lobster', 'Pinch', '⚔', 1, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(1) }, { v: 'anchor', who: 'foe', dur: f(1) }], '1 damage to an adjacent foe, and it is Anchored 1.');
+  A('mantis_shrimp', 'Club', '⚔', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(3) }], 'Club an adjacent foe for 3.');
+  A('beetle', 'Shell Up', '⬣', 1, 'self', [{ v: 'shield', val: f(1), dur: f(1) }, { v: 'hazardImmune', dur: 1 }], 'Shield 1 until your next turn, and hazards cannot hurt you this round.');
+  A('butterfly', 'Flit', '❦', 1, 'node_tele', [{ v: 'blink', reach: f(2) }], 'Flutter to a free space within 2.');
+  A('firefly', 'Flash', '✧', 1, 'self', [{ v: 'reveal', radius: f(1), dur: f(1) }, { v: 'weaken', val: 1, dur: 1, area: 'adj' }], 'Reveal everything beside you, and every foe beside you is Weakened 1 this round.');
+  A('mantis', 'Strike Fast', '⚔', 1, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(2) }], '2 damage to an adjacent foe, for 1 AP.');
+  A('scorpion', 'Tail Sting', '⌁', 2, 'foe_melee', [{ v: 'strike', kind: 'melee', dmg: f(1) }, { v: 'wound', n: f(2), kind: 'venom' }], '1 damage to an adjacent foe, and Wound it 2.');
+
+  T.BASIC_BY = {};
+  T.BASIC.forEach((b) => (T.BASIC_BY[b.id] = b));
+  /** A clade's own action, or null. */
+  T.cladeAction = (clade) => T.BASIC_BY['cl_' + clade] || null;
+})(typeof window !== 'undefined' ? (window.T = window.T || {}) : (global.T = global.T || {}));
+
+
 /* ───── data/story.js ───── */
 /* ============================================================================
    TUMULT — STORY (data)
@@ -6083,6 +6314,13 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       quiet: ['{A} hangs on the wind above camp, perfectly still, for no reason anyone can see.', '{A} races {B} to the ridge and gets there first, and waits.'],
       onward: ['"Hedges in {PLACE}?" {A} asks. "Good. I like hedges."', '"{THREAT}," {A} says. "Fast? So am I."'],
       reply: ['{A} rouses their feathers.', '"Mm," {A} says.', '{A} flicks their eyes to {B} and back to the sky.'],
+    },
+    kestrel: {
+      win: ['{A} drops the last foot of air onto it and holds there, wings mantled. "That one was mine."', '"Small things notice everything," {A} says, and goes back to watching the grass.'],
+      close: ['{A} sits on the highest perch in camp, feathers tight, and will not come down.', '"I held still too long," {A} says. "I always want to hold still a little too long."'],
+      quiet: ['{A} hangs over the edge of camp, head steady, wings working, watching something only they can see.', '{A} tells {B} which way the voles ran this morning, as if it matters. It does, to {A}.'],
+      onward: ['"Wind over {PLACE}?" {A} asks. "Then I can hang there as long as I like."', '"{THREAT} is big," {A} says. "I have chased bigger off my ledge."'],
+      reply: ['{A} bobs their head twice.', '"Kee," {A} says, and that is all.', '{A} looks past {B} at the grass, then back.'],
     },
     crane: {
       win: ["{A} bows, leaps, and bows again. \"That is the dance for winning.\"", "\"I have flown farther than this to do less,\" {A} says."],
@@ -8521,6 +8759,11 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     'weapon', // val: { reach: 'melee' | 'ranged', n } — added to every strike of that reach the holder makes (2.108)
     'thornsBonus', // val: added to every Thorns the holder gains (2.121)
     'hazardSoft', // val: taken off every hazard's damage to the holder (2.121)
+    'forceBonus', // val: added to every push and pull the holder makes (2.150)
+    'healBonus', // val: added to every Heal the holder gives (2.150)
+    'woundBonus', // val: added to every Wound the holder deals (2.150)
+    'climb', // the holder's steps may take a ledge, as a climber's do (2.150)
+    'hiddenStart', // val: the holder starts each mission Hidden for that many rounds (2.150)
   ];
   T.boonVals = function (h, hook) {
     if (!T.BOON_HOOKS.includes(hook)) throw new Error('unknown passive hook ' + hook);
@@ -8536,7 +8779,11 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   const boonSum = (h, hook) => T.boonVals(h, hook).reduce((sum, v) => sum + v, 0);
   T.boonSum = boonSum;
   /** The damage a hazard does to this unit: the rule's, less what softens it for a pilot (2.121). */
-  const hazardDmg = (u) => Math.max(0, R().HAZARD_DMG - (u.kind === 'hero' ? boonSum(u, 'hazardSoft') : 0));
+  const hazardDmg = (u, m) => {
+    const soft = u.kind === 'hero' ? boonSum(u, 'hazardSoft') : 0;
+    if (soft > 0 && m) instinctActs(m, u, 'hazardSoft');
+    return Math.max(0, R().HAZARD_DMG - soft);
+  };
   /** A weapon's reach for a strike of this kind: melee is melee; a strike along a line or anywhere is ranged;
    *  an area strike has none, so no weapon adds to it (2.108). */
   T.weaponReach = (kind) => (kind === 'melee' ? 'melee' : kind === 'los' || kind === 'any' ? 'ranged' : null);
@@ -8623,7 +8870,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       decoys: [],
       pets: [],
       dusk: [],
-      air: { M: 0, C: 0, S: 0, T: 0, O: 0 },
       fields: [],
       objective: spec.objective,
       clock: spec.clock ? Object.assign({}, spec.clock) : null,
@@ -8673,6 +8919,11 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
           h.pool -= 1;
           bank(h, v.bank, 'plain');
         }
+      instinctActs(m, h, 'missionStart');
+      for (const d of T.boonVals(h, 'hiddenStart')) {
+        setHidden(m, h, d, true);
+        instinctActs(m, h, 'hiddenStart');
+      }
     });
     // each pilot's pets set out on its own node with it (src/data/pets.js)
     T.registerPets(m.heroes);
@@ -8696,6 +8947,17 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   /* ───────────────────────────── LOG / FX ───────────────────────────── */
   const say = (m, text, who) => m.log.push({ r: m.round, who: who || 'dm', text });
   const fx = (m, o) => m.fx.push(o);
+  /**
+   * A pilot's instinct on this hook has just changed what happened (2.150): say so in the log and float its
+   * name over the pilot, so an always-on rule is seen when it acts. Gear on the same hook says nothing here.
+   */
+  function instinctActs(m, h, hook) {
+    if (!m || !h || h.kind !== 'hero' || !m.log) return;
+    const x = T.instinctsOf(h).find((i) => i.hook === hook);
+    if (!x) return;
+    say(m, `✦ ${h.name}'s ${x.name}: ${x.does}.`, 'sys');
+    fx(m, { t: 'instinct', ent: h.uid, name: x.name });
+  }
   T.say = say;
   T.fx = fx;
   /**
@@ -9027,7 +9289,10 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   /* ───────────────────────────── STATE HELPERS ───────────────────────────── */
   const st = (ent) => ent.states;
   function addShield(m, ent, v, t, all) {
-    if (ent.kind === 'hero') v += boonSum(ent, 'shieldBonus');
+    if (ent.kind === 'hero' && boonSum(ent, 'shieldBonus')) {
+      v += boonSum(ent, 'shieldBonus');
+      instinctActs(m, ent, 'shieldBonus');
+    }
     const s = st(ent).Shield;
     if (!s || v > s.v || (v === s.v && t > s.t))
       st(ent).Shield = { v, t: Math.max(t, s ? s.t : 0), all: !!(all || (s && s.all)) };
@@ -9067,6 +9332,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   }
   /** Hovering heroes and climbing forms walk the climb edges up to height nodes (Weightless: an older save's Hover). */
   function canClimb(ent) {
+    if (ent.kind === 'hero' && T.boonVals(ent, 'climb').length) return true;
     return !!(st(ent).Hover || st(ent).Weightless || (st(ent).Morph && st(ent).Morph.climb));
   }
   function addTimed(m, ent, name, t, extra) {
@@ -9123,30 +9389,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     return p;
   };
   T.livePets = (m) => (m.pets || []).filter((p) => !p.dead);
-  /**
-   * Resonance (2.118): elements in the air. Playing an Ethereal face leaves its element there, strong
-   * (2) this round and fading (1) the next, then gone. A face that draws on an element takes it for a
-   * bonus and spends it; Omni in the air stands in for any element. The squad shares the air.
-   */
-  T.AIR_ELS = ['M', 'C', 'S', 'T', 'O'];
-  T.leaveInAir = function (m, el) {
-    m.air = m.air || { M: 0, C: 0, S: 0, T: 0, O: 0 };
-    m.air[el] = 2;
-    say(m, `${T.ETHERIONS[el].name} hangs in the air.`, 'sys');
-  };
-  /** What the air holds of `el` (its own, else Omni), or null. */
-  T.inAir = (m, el) => (m.air && m.air[el] > 0 ? el : m.air && m.air.O > 0 ? 'O' : null);
-  /** Draw on `el` for this play: spend it (or Omni) once, however many effects of the face ask for it. */
-  function drawAir(m, el, ctx) {
-    ctx.drewAir = ctx.drewAir || {};
-    if (ctx.drewAir[el]) return true;
-    const got = T.inAir(m, el);
-    if (!got) return false;
-    m.air[got] = 0;
-    ctx.drewAir[el] = got;
-    say(m, `It draws on the ${T.ETHERIONS[got].name} in the air.`, 'sys');
-    return true;
-  }
   /**
    * Flanked (2.115): a unit with units of the other side on two different spaces beside it. For a foe,
    * the other side is the squad: pilots standing, their pets and their decoys. For a pilot, it is foes.
@@ -9310,7 +9552,10 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       }
       if (opts.strike && ss.Morph) dmg += ss.Morph.bonus || 0;
       // a weapon adds to every strike of its reach (2.108); a strike that deals nothing stays at nothing
-      if (opts.strike && dmg > 0) dmg += T.weaponBonus(source, kind);
+      if (opts.strike && dmg > 0 && T.weaponBonus(source, kind)) {
+        dmg += T.weaponBonus(source, kind);
+        if (T.weaponReach(kind) === 'melee') instinctActs(m, source, 'weapon');
+      }
       if (opts.strike) {
         const flags = source.roundFlags || (source.roundFlags = {});
         flags.struck = true;
@@ -9473,6 +9718,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       m.secondWindUsed = true;
       h.hp = rise;
       say(m, `A second wind — ${h.name} rises again with ${rise}.`, 'sys');
+      instinctActs(m, h, 'autoRevive');
       fx(m, { t: 'revive', ent: h.uid });
       return;
     }
@@ -9564,6 +9810,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     }
     if (forceImmune(target) || (target.kind === 'hero' && T.boonVals(target, 'noPull').length)) {
       say(m, `${target.name} holds fast.`);
+      if (!forceImmune(target)) instinctActs(m, target, 'noPull');
       return 0;
     }
     if (gravityOf(m) === 'light') n += 1;
@@ -9852,7 +10099,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     m.fields = m.fields.filter((f) => f.trips == null || f.trips > 0);
     for (const u of units())
       if (bd.nodes[u.pos].hazard && !hazardImmune(u) && !u.boss) {
-        const d = T.damage(m, null, u, hazardDmg(u), { kind: 'true', trueDmg: true, label: 'floods over' });
+        const d = T.damage(m, null, u, hazardDmg(u, m), { kind: 'true', trueDmg: true, label: 'floods over' });
         if (u.kind === 'hero') m.stats.hazardDmg += d;
       }
     for (const u of units()) {
@@ -9866,7 +10113,10 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   /* ───────────────────────────── REVEAL ───────────────────────────── */
   function revealArea(m, actor, center, radius, dur, opts) {
     opts = opts || {};
-    if (actor.kind === 'hero') radius += boonSum(actor, 'keen');
+    if (actor.kind === 'hero' && boonSum(actor, 'keen') && radius < 99) {
+      radius += boonSum(actor, 'keen');
+      instinctActs(m, actor, 'keen');
+    }
     const nodes =
       radius >= 99 ? Object.keys(m.board.nodes).map(Number) : [center].concat(B.within(m.board, center, radius, true));
     const set = new Set(nodes);
@@ -10194,8 +10444,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       });
       say(m, `${body.name} waits for dusk.`, 'hero');
     } else T.runEffects(m, body, face.fx, rctx);
-    // Resonance (2.118): an Ethereal face leaves its element in the air, after it has drawn on what was there
-    if (T.isEthFace(faceKey) && T.AIR_ELS.includes(elt)) T.leaveInAir(m, elt);
     if (body !== h) delete rctx.pendingFreeMove; // a free step a pet's face grants is the pet's, and it has taken it
     T.afterAction(m);
     return { ok: true, ctx: rctx };
@@ -10266,8 +10514,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         if (f.ifFlanked && !T.isFlanked(m, t)) return false;
         if (f.ifHpBelow != null && t.hp >= num(f.ifHpBelow, P, E)) return false;
       }
-      // last, so the element is spent only when everything else holds
-      if (f.ifAir && !drawAir(m, f.ifAir, ctx)) return false;
       return true;
     };
     const met = condOk();
@@ -10355,7 +10601,11 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
           const t = targetEnt(m, ctx) || ctx.lastTarget;
           if (t) targets = [t];
         }
-        const n = num(f.n, P, E);
+        let n = num(f.n, P, E);
+        if (n > 0 && targets.length && actor.kind === 'hero' && boonSum(actor, 'woundBonus')) {
+          n += boonSum(actor, 'woundBonus');
+          instinctActs(m, actor, 'woundBonus');
+        }
         const heal = num(f.healOwner, P, E) || 0;
         const stay = num(f.stay, P, E) || 0;
         for (const t of targets) {
@@ -10440,6 +10690,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       case 'blink': {
         if (!isHero) break;
         const r = num(f.reach, P, E) + boonSum(actor, 'blinkReach');
+        if (boonSum(actor, 'blinkReach')) instinctActs(m, actor, 'blinkReach');
         let dest = ctx.node;
         if (f.dest === 'adjTarget') {
           const t = targetEnt(m, ctx);
@@ -10616,8 +10867,12 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       }
       /* ---------- FORCE ---------- */
       case 'force': {
-        const n = num(f.n, P, E);
+        let n = num(f.n, P, E);
         if (n <= 0) break;
+        if (actor.kind === 'hero' && boonSum(actor, 'forceBonus')) {
+          n += boonSum(actor, 'forceBonus');
+          instinctActs(m, actor, 'forceBonus');
+        }
         let targets = [];
         if (f.area) {
           const r = f.radius != null ? num(f.radius, P, E) : 1;
@@ -10807,6 +11062,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         const n = num(f.val, P, E) + (actor.kind === 'hero' ? boonSum(actor, 'thornsBonus') : 0);
         const d = num(f.dur, P, E) || 1;
         if (n <= 0) break;
+        if (actor.kind === 'hero' && boonSum(actor, 'thornsBonus')) instinctActs(m, actor, 'thornsBonus');
         const th = st(actor).Thorns || {};
         if (f.next) {
           th.next = Math.max(th.next || 0, n);
@@ -10862,8 +11118,12 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       case 'heal': {
         // Heal N (2.90): restore N vitality; a downed pilot it reaches gets up with N. `ward: R` holds it
         // instead: if you go down within R rounds, it lands then and you get up with N.
-        const n = num(met ? f.n : f.elseVal, P, E);
+        let n = num(met ? f.n : f.elseVal, P, E);
         if (n <= 0) break;
+        if (actor.kind === 'hero' && boonSum(actor, 'healBonus')) {
+          n += boonSum(actor, 'healBonus');
+          instinctActs(m, actor, 'healBonus');
+        }
         if (f.ward != null) {
           actor.states.Phoenix = { hp: n, t: num(f.ward, P, E) };
           say(m, `${actor.name} holds a Heal in reserve (${n} if downed within ${num(f.ward, P, E)}).`, 'hero');
@@ -11029,6 +11289,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         m.fields.push(fl);
         if (fl.fx.some((x) => x.kw === 'reveal')) revealArea(m, actor, nodes ? nodes[0] : actor.pos, radius, 1);
         say(m, `${actor.name} lays a Field ${around != null ? 'around themself' : 'on node ' + nodes[0]}.`, 'hero');
+        if (f.dur != null && actor.kind === 'hero' && boonSum(actor, 'fieldDur')) instinctActs(m, actor, 'fieldDur');
         fx(m, { t: 'trapSet', node: nodes ? nodes[0] : actor.pos });
         break;
       }
@@ -11344,6 +11605,10 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     if (!b) return { ok: false, why: 'unknown action' };
     if (h.downed || h.rested) return { ok: false, why: h.downed ? 'downed' : 'resting' };
     if (h.ride != null) return { ok: false, why: 'inside a vehicle: its cards, or a Mounted face' };
+    // a clade's own action (2.150) is for pilots of that clade, once a round
+    if (b.clade && !(h.species || []).includes(b.clade)) return { ok: false, why: 'not your clade' };
+    if (b.once && h.roundFlags && h.roundFlags.used && h.roundFlags.used.includes(id))
+      return { ok: false, why: 'once a round' };
     if (T.apValue(h) < b.ap) return { ok: false, why: 'need ' + b.ap + ' AP' };
     if (b.el && !T.canPay(h, b.ap, b.el, 1)) return { ok: false, why: 'needs ' + b.el + ' (or Omni)' };
     const tg = T.targetsFor(m, h, b.tgt, b, 0, 0, pick);
@@ -11359,7 +11624,11 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     if (!al.ok) return al;
     const b = T.BASIC_BY[id];
     T.pay(h, b.ap, b.el, b.el ? 1 : 0);
-    say(m, `${h.name}: ${b.n} (${b.ap} AP${b.el ? ' + ' + b.el + ', channelled' : ''}).`, 'hero');
+    if (b.once) {
+      h.roundFlags = h.roundFlags || { struck: false };
+      h.roundFlags.used = (h.roundFlags.used || []).concat(id);
+    }
+    say(m, `${h.name}: ${b.clade ? '✦ ' : ''}${b.n} (${b.ap} AP${b.el ? ' + ' + b.el + ', channelled' : ''}).`, 'hero');
     const rctx = Object.assign({}, ctx || {}, { P: 0, E: 0 });
     if (al.ally != null) rctx.ally = al.ally;
     T.runEffects(m, h, b.fx, rctx);
@@ -11502,13 +11771,19 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     // keen sense
     if (T.boonVals(h, 'keen').length)
       for (const e of T.liveEnemies(m))
-        if (isHidden(e) && B.adjacent(m.board, h.pos, e.pos)) breakHidden(m, e, 'keen sense');
+        if (isHidden(e) && B.adjacent(m.board, h.pos, e.pos)) {
+          breakHidden(m, e, 'keen sense');
+          instinctActs(m, h, 'keen');
+        }
     // a lantern spots the nearest foe
     for (const r of T.boonVals(h, 'spot')) {
       const near = T.liveEnemies(m)
         .filter((e) => !isHidden(e) && B.dist(m.board, h.pos, e.pos, true) <= r)
         .sort((a, b) => B.dist(m.board, h.pos, a.pos, true) - B.dist(m.board, h.pos, b.pos, true) || a.uid - b.uid)[0];
-      if (near && !(st(near).Marked && st(near).Marked.next)) markUnit(m, near, { next: 2 });
+      if (near && !(st(near).Marked && st(near).Marked.next)) {
+        markUnit(m, near, { next: 2 });
+        instinctActs(m, h, 'spot');
+      }
     }
   };
 
@@ -11604,7 +11879,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         hulls.add(h.ride);
       }
       say(m, `${h.name} is caught in the hazard.`, 'enemy');
-      const d = T.damage(m, null, h, hazardDmg(h), { kind: 'true', trueDmg: true, label: 'floods over' });
+      const d = T.damage(m, null, h, hazardDmg(h, m), { kind: 'true', trueDmg: true, label: 'floods over' });
       m.stats.hazardDmg += d;
     }
     for (const p of T.livePets(m))
@@ -11618,8 +11893,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       }
     // Fields spring on whoever ends the round in them
     fieldsAtRoundEnd(m);
-    // Resonance: strong fades, fading is gone
-    if (m.air) for (const k of T.AIR_ELS) if (m.air[k] > 0) m.air[k]--;
     // Wounds bite, then drop by 1
     for (const u of T.liveEnemies(m).concat(T.liveHeroes(m), T.livePets(m))) {
       const w = st(u).Wound;
@@ -16028,7 +16301,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
    * exactly where it was, in the middle of a round if need be. Saving draws no random number.
    * T.SAVE_VERSION goes up whenever the saved shape changes; `migrate` brings older saves forward.
    */
-  T.SAVE_VERSION = 33;
+  T.SAVE_VERSION = 34;
   T.serializeRun = function (run) {
     const m = run.mission;
     // the mission plays the run's own heroes: write them once, and leave out the animation queue
@@ -16440,6 +16713,11 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         for (const g of h.gear) if (T.GEAR_BY[g.id]) migrateGearCard(h, g.id);
       }
       r.v = 33;
+    },
+    // 2.150 took Resonance out (Garrett, 2026-12-12): a mission keeps no elements in the air.
+    33(r) {
+      if (r.mission) delete r.mission.air;
+      r.v = 34;
     },
   };
   function migrateGearCard(h, gearId) {
@@ -17094,6 +17372,382 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
 })(typeof window !== 'undefined' ? (window.T = window.T || {}) : (global.T = global.T || {}));
 
 
+/* ───── engine/storybox.js ───── */
+/* ============================================================================
+   TUMULT — THE STORY BOX'S MEMORY (engine, pure)
+   Garrett, 2026-12-12: no screen waits on a story question any more. A story box
+   stays on every screen; players may type into it, opt into a question, or
+   ignore it. It notices what happens in play (a pilot on the brink, a fall, a
+   rise, a play the world added to, a crowd felled at once, an elite brought
+   down) and keeps what players answer. When a player asks for a question, it
+   picks the most interesting and most personal one from what happened since and
+   from their own earlier answers, so the more they answer, the more their
+   answers shape what comes next.
+
+   Everything here is pure and deterministic: a journal is plain data that the
+   UI keeps on the device (src/ui/storybox.js, localStorage tumult_v2_story);
+   these functions read missions and journals and return new values.
+   ========================================================================== */
+(function (T) {
+  const MAX_BEATS = 120;
+  const MAX_ANSWERS = 300;
+  const MAX_FRAGMENT = 90;
+  T.STORY_TEXT_MAX = 500;
+
+  /** A new, empty journal. */
+  T.newStoryJournal = () => ({ v: 1, beats: [], answers: [], skips: {}, follows: {}, seq: 0 });
+
+  /** A journal as it came out of storage, made safe to read (anything missing is filled in). */
+  T.storyJournal = function (j) {
+    const n = T.newStoryJournal();
+    if (!j || typeof j !== 'object') return n;
+    return {
+      v: 1,
+      beats: Array.isArray(j.beats) ? j.beats.filter((b) => b && b.kind).slice(-MAX_BEATS) : [],
+      answers: Array.isArray(j.answers) ? j.answers.filter((a) => a && a.text).slice(-MAX_ANSWERS) : [],
+      skips: j.skips && typeof j.skips === 'object' ? j.skips : {},
+      follows: j.follows && typeof j.follows === 'object' ? j.follows : {},
+      seq: j.seq | 0,
+    };
+  };
+
+  /* ───────────── noticing: what happened in play ───────────── */
+
+  /** How interesting each kind of moment is, and what one is called. */
+  T.STORY_BEATS = {
+    bigkill: { score: 9, name: 'an elite brought down' },
+    brink: { score: 8, name: 'a pilot on the brink' },
+    clutch: { score: 8, name: 'a win by a thread' },
+    down: { score: 7, name: 'a pilot down' },
+    up: { score: 7, name: 'a pilot back on their feet' },
+    multikill: { score: 7, name: 'a crowd felled at once' },
+    combo: { score: 6, name: 'a play the world added to' },
+    loss: { score: 6, name: 'a mission lost' },
+    bighit: { score: 5, name: 'a huge blow' },
+    flawless: { score: 4, name: 'a mission without a scratch' },
+  };
+  /** The lines the engine narrates that are only bookkeeping (as the mission screen's combo marks read them). */
+  const ROUTINE = [/ strikes a .* for \d+\.$/, / collapses\.$/, / is destroyed\.$/, /^The (round|clock)/];
+  const CATCH = [/holds fast/, /afterimage/, /outside time/, /fully blunted/];
+  const brinkOf = (h) => Math.max(3, Math.floor(h.maxHp * 0.2));
+  const BIG_HIT = 8;
+
+  /** What the story box remembers of a mission between two looks at it. */
+  T.storySnap = function (m) {
+    return {
+      id: String(m.seed) + '|' + (m.title || '') + '|' + (m.page || ''),
+      round: m.round,
+      phase: m.phase || '',
+      logN: m.log.length,
+      fxN: (m.fx || []).length,
+      heroes: m.heroes.map((h) => (h ? { hp: h.hp, downed: !!h.downed } : null)),
+      foes: m.enemies.filter((e) => e.alive).map((e) => e.uid),
+      over: !!m.over,
+    };
+  };
+
+  /**
+   * The moments between two looks at a mission: [{ kind, hero, round, score, text, n, foe, hp }]. `before` is
+   * a T.storySnap; `acting` is the hero who just moved, when the screen knows it. Pure.
+   */
+  T.storyBeats = function (before, m, acting) {
+    if (!before || before.id !== T.storySnap(m).id) return [];
+    const out = [];
+    const add = (kind, hero, o) =>
+      out.push(Object.assign({ kind, hero, round: m.round, score: T.STORY_BEATS[kind].score }, o || {}));
+    // pilots: on the brink, down, up again
+    m.heroes.forEach((h, i) => {
+      const was = before.heroes[i];
+      if (!h || !was) return;
+      if (h.downed && !was.downed) add('down', i);
+      else if (!h.downed && was.downed) add('up', i, { hp: h.hp });
+      else if (!h.downed && h.hp <= brinkOf(h) && was.hp > brinkOf(h)) add('brink', i, { hp: h.hp });
+    });
+    // foes felled, big blows and the world's own lines: only for what a pilot did, not the foes' turn
+    const pilotsTurn = before.round === m.round && !/enemy|end/.test(m.phase || '');
+    const actor = acting != null && m.heroes[acting] ? acting : null;
+    if (pilotsTurn && actor != null) {
+      const fell = m.enemies.filter((e) => !e.alive && before.foes.includes(e.uid));
+      const big = fell.find((e) => e.elite || e.boss);
+      if (big) add('bigkill', actor, { foe: big.name });
+      else if (fell.length >= 2) add('multikill', actor, { n: fell.length, foe: fell[0].name });
+      const lines = m.log.slice(before.logN).filter((l) => l.who === 'dm' && !ROUTINE.some((re) => re.test(l.text)));
+      const good = lines.filter((l) => !CATCH.some((re) => re.test(l.text)));
+      if (good.length)
+        add('combo', actor, {
+          text: good[0].text,
+          score: T.STORY_BEATS.combo.score + Math.min(2, good.length - 1) + (fell.length ? 1 : 0),
+        });
+      const hit = (m.fx || [])
+        .slice(before.fxN)
+        .filter((f) => f.t === 'dmg' && m.enemies.some((e) => e.uid === f.ent))
+        .reduce((a, f) => Math.max(a, f.amount || 0), 0);
+      if (hit >= BIG_HIT && !big) add('bighit', actor, { n: hit });
+    }
+    // the end of the mission
+    if (m.over && !before.over) {
+      if (!m.won) add('loss', m.heroes.findIndex((h) => h) || 0);
+      else {
+        const low = m.heroes
+          .map((h, i) => [h, i])
+          .filter(([h]) => h && !h.downed && h.hp <= brinkOf(h))
+          .sort((a, b) => a[0].hp - b[0].hp)[0];
+        if (low) add('clutch', low[1], { hp: low[0].hp });
+        else if (m.heroes.every((h) => !h || h.hp >= h.maxHp)) add('flawless', 0);
+      }
+    }
+    return out;
+  };
+
+  /**
+   * Keep moments in the journal, each with the pilot's name, the place and when (`at`, an ISO time from the
+   * screen). Returns the new journal; the oldest go past MAX_BEATS.
+   */
+  T.storyKeepBeats = function (journal, beats, where) {
+    const j = T.storyJournal(journal);
+    for (const b of beats) {
+      j.seq++;
+      j.beats.push(
+        Object.assign({}, b, {
+          id: 'b' + j.seq,
+          name: (where.names && where.names[b.hero]) || 'The squad',
+          place: where.place || 'the route',
+          at: where.at || '',
+          used: false,
+        }),
+      );
+    }
+    j.beats = j.beats.slice(-MAX_BEATS);
+    return j;
+  };
+
+  /* ───────────── reading answers back ───────────── */
+
+  /** The first sentence of an answer, short enough to quote back. */
+  T.storyFragment = function (text) {
+    let s = String(text || '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const end = s.search(/[.!?](\s|$)/);
+    if (end > 0) s = s.slice(0, end);
+    if (s.length > MAX_FRAGMENT) s = s.slice(0, s.lastIndexOf(' ', MAX_FRAGMENT)).replace(/[,;:]$/, '') + '…';
+    return s;
+  };
+  const STOP = new Set(
+    'I The A An And But Then When Where What Who Why How They He She It We You Tumult Ark Heart Rally Shield Mark Field Link Wound Haste Blink Reveal Cleanse Anchor Thorns Heal Omni Mass Charge Space Time Yes No Not Never Always'.split(
+      ' ',
+    ),
+  );
+  /** Names an answer brings in (a capitalised word not at a sentence's start, and not a pilot of the squad). */
+  T.storyNames = function (text, known) {
+    const skip = new Set((known || []).map((k) => String(k).split(' ')[0]));
+    const out = [];
+    const re = /(^|[.!?]\s+|\S\s+)([A-Z][a-z]{2,})/g;
+    let mo;
+    while ((mo = re.exec(String(text || '')))) {
+      const atStart = mo[1] === '' || /[.!?]/.test(mo[1]);
+      const w = mo[2];
+      if (atStart || STOP.has(w) || skip.has(w) || out.includes(w)) continue;
+      out.push(w);
+    }
+    return out;
+  };
+
+  /* ───────────── asking: the most interesting, most personal question ───────────── */
+
+  const pick = (list, k) => list[((k % list.length) + list.length) % list.length];
+  const hashOf = (s) => {
+    let h = 0;
+    for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) | 0;
+    return Math.abs(h);
+  };
+  /** What happened, in a sentence (no question), for a moment. */
+  function said(b) {
+    const at = b.place ? ' on ' + b.place : '';
+    switch (b.kind) {
+      case 'brink':
+        return `${b.name} was down to ${b.hp} vitality${at}`;
+      case 'down':
+        return `${b.name} went down${at}`;
+      case 'up':
+        return `${b.name} got back up${at}`;
+      case 'combo':
+        return `${b.name} pulled off a play the world itself remarked on${at}: “${b.text}”`;
+      case 'multikill':
+        return `${b.name} brought down ${b.n} foes in one go${at}`;
+      case 'bigkill':
+        return `${b.name} felled the ${b.foe}${at}`;
+      case 'bighit':
+        return `${b.name} landed a ${b.n}-point blow${at}`;
+      case 'clutch':
+        return `the squad won${at} with ${b.name} on ${b.hp} vitality`;
+      case 'loss':
+        return `${b.place || 'The mission'} was lost`;
+      case 'flawless':
+        return `the squad came through${at} without a scratch`;
+      default:
+        return `${b.name} was there${at}`;
+    }
+  }
+  /** The questions a moment raises, by kind. */
+  const ASK = {
+    brink: ['What went through their head?', 'What kept them standing?', 'Who were they fighting to get back to?'],
+    down: ['Who did they think of as they fell?', 'What did they lose there?', 'What will they do differently?'],
+    up: ['Who pulled them up, and what was said?', 'What made them get up?', 'Do they owe someone for it now?'],
+    combo: ['Where did they learn a move like that?', 'Was it planned, or luck?', 'Who taught them to see that?'],
+    multikill: ['How do they feel about it afterwards?', 'Is this who they want to be?', 'Who saw it?'],
+    bigkill: ['What will they tell people about it?', 'What did it cost them?', 'Was it personal?'],
+    bighit: ['Where does that strength come from?', 'What were they angry about?', 'Did it frighten them?'],
+    clutch: ['What do they do when it is over?', 'Who do they tell first?', 'How close was it, really?'],
+    loss: ['Who do they blame?', 'What did the place take from them?', 'What will they carry from it?'],
+    flawless: ['Too easy, or exactly as planned?', 'Who do they credit?', 'What are they not telling the others?'],
+  };
+  /** Questions that carry an earlier answer on, by how many times it has been carried. */
+  const FOLLOW = [
+    'What happened next?',
+    'Who else knows this?',
+    'When did that start?',
+    'What would they never admit about it?',
+    'How has it changed them since?',
+  ];
+  const SPARK = [
+    'What does {name} carry that nobody else sees?',
+    'What is the one thing {name} would never do?',
+    'Who taught {name} to fly?',
+    'What does {name} want from this expedition?',
+  ];
+
+  /**
+   * The question to ask now, or null: the highest-scoring of
+   *   – a moment since the last answer (the most dramatic, the newest, the pilot most answered about),
+   *     carrying on an earlier answer about the same pilot when there is one;
+   *   – a follow-up on an earlier answer (quoting it back; a name it brought in comes back as its own question);
+   *   – a spark about a pilot of the squad, when nothing has happened yet.
+   * `ctx` = { names: [the squad's pilots], place }. Returns { id, text, about, beat, from, kind, score }.
+   */
+  T.storyQuestion = function (journal, ctx) {
+    const j = T.storyJournal(journal);
+    const names = (ctx && ctx.names) || [];
+    const cands = [];
+    const answersAbout = (name) => j.answers.filter((a) => a.about === name);
+    const skips = (id) => j.skips[id] || 0;
+    const add = (c) => cands.push(Object.assign(c, { score: c.score - 4 * skips(c.id) }));
+    // moments
+    const open = j.beats.filter((b) => !b.used);
+    open.forEach((b, k) => {
+      const recency = Math.max(0, 3 - (open.length - 1 - k));
+      const mine = answersAbout(b.name);
+      const personal = Math.min(3, mine.length) + (names.includes(b.name) ? 1 : 0);
+      const ask = pick(ASK[b.kind] || ASK.brink, hashOf(b.id) + skips('beat:' + b.id));
+      const head = said(b);
+      const last = mine[mine.length - 1];
+      if (last) {
+        add({
+          id: 'beat:' + b.id,
+          kind: 'moment+answer',
+          about: b.name,
+          beat: b.id,
+          from: last.id,
+          text: `You told us ${b.name}: “${T.storyFragment(last.text)}”. Now ${head.charAt(0).toLowerCase() + head.slice(1)}. ${ask}`,
+          score: b.score + recency + personal + 3,
+        });
+      } else
+        add({
+          id: 'beat:' + b.id,
+          kind: 'moment',
+          about: b.name,
+          beat: b.id,
+          text: `${head.charAt(0).toUpperCase() + head.slice(1)}. ${ask}`,
+          score: b.score + recency + personal,
+        });
+    });
+    // follow-ups on earlier answers
+    j.answers.forEach((a, k) => {
+      const done = j.follows[a.id] || 0;
+      if (done >= 3 || String(a.text).trim().length < 8) return;
+      const frag = T.storyFragment(a.text);
+      const newest = Math.max(0, 2 - (j.answers.length - 1 - k));
+      const inSquad = names.includes(a.about) ? 1 : 0;
+      for (const who of T.storyNames(a.text, names.concat(a.about ? [a.about] : []))) {
+        if (j.answers.some((x) => x.from === a.id && x.qid === 'name:' + a.id + ':' + who)) continue;
+        add({
+          id: 'name:' + a.id + ':' + who,
+          kind: 'name',
+          about: a.about,
+          from: a.id,
+          text: `You mentioned ${who}${a.about ? ` when you told us about ${a.about}` : ''}. Who is ${who} to them, and where are they now?`,
+          score: 6 + newest + inSquad - done,
+        });
+      }
+      add({
+        id: 'follow:' + a.id + ':' + done,
+        kind: 'follow',
+        about: a.about,
+        from: a.id,
+        text: `You said${a.about ? ` of ${a.about}` : ''}: “${frag}”. ${pick(FOLLOW, done + hashOf(a.id))}`,
+        score: 4 + Math.min(3, Math.floor(String(a.text).length / 60)) + newest + inSquad - 2 * done,
+      });
+    });
+    // a spark, when nothing else is waiting
+    names.forEach((n, i) =>
+      add({
+        id: 'spark:' + n + ':' + answersAbout(n).length,
+        kind: 'spark',
+        about: n,
+        text: pick(SPARK, answersAbout(n).length + i).replace('{name}', n),
+        score: 1 - answersAbout(n).length * 0.1,
+      }),
+    );
+    if (!cands.length) return null;
+    cands.sort((a, b) => b.score - a.score || (a.id < b.id ? -1 : 1));
+    return cands[0];
+  };
+
+  /**
+   * Keep what a player typed: an answer to `q` (from T.storyQuestion), or, with no question, a free note.
+   * `o` = { text, about, at, place }. The moment asked about is used; the answer it followed is carried
+   * one step further. Returns the new journal.
+   */
+  T.storyAnswer = function (journal, q, o) {
+    const j = T.storyJournal(journal);
+    const text = String((o && o.text) || '')
+      .replace(/[\u0000-\u001f\u007f]/g, ' ')
+      .trim()
+      .slice(0, T.STORY_TEXT_MAX);
+    if (!text) return j;
+    j.seq++;
+    const a = {
+      id: 'a' + j.seq,
+      text,
+      about: (q && q.about) || (o && o.about) || '',
+      at: (o && o.at) || '',
+      place: (o && o.place) || '',
+    };
+    if (q) {
+      a.qid = q.id;
+      a.q = q.text;
+      if (q.from) a.from = q.from;
+      if (q.beat) {
+        a.beat = q.beat;
+        const b = j.beats.find((x) => x.id === q.beat);
+        if (b) b.used = true;
+      }
+      if (q.from) j.follows[q.from] = (j.follows[q.from] || 0) + 1;
+    }
+    j.answers.push(a);
+    j.answers = j.answers.slice(-MAX_ANSWERS);
+    return j;
+  };
+
+  /** Pass on a question: it falls behind the others (asked again only if nothing better is waiting). */
+  T.storySkip = function (journal, q) {
+    const j = T.storyJournal(journal);
+    if (q && q.id) j.skips[q.id] = (j.skips[q.id] || 0) + 1;
+    return j;
+  };
+})(typeof window !== 'undefined' ? (window.T = window.T || {}) : (global.T = global.T || {}));
+
+
 /* ───── ui/backend.js ───── */
 /* ============================================================================
    TUMULT — THE BACKEND SEAM.
@@ -17417,6 +18071,9 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     ],
     'clade.eagle': 'M4 22 5 12 8 6 13 4 18 5 22 8 22 13 19 11 18 9 15 11 12 22zM13.8 7 15 5.8 16.2 7 15 8.2z',
     'clade.hawk': 'M12 6 14 8 23 7 21 10 15 12 14 18 16 21 12 20 8 21 10 18 9 12 3 10 1 7 10 8z',
+    // a kestrel hanging on the wind: long pointed wings raised, the tail fanned below
+    'clade.kestrel':
+      'M12 4 13.3 5.6 13.1 8.6 21 5 23.5 6.2 15.2 11 13.7 12.2 13.6 16 15.4 21.2 12 22.6 8.6 21.2 10.4 16 10.3 12.2 8.8 11 0.5 6.2 3 5 10.9 8.6 10.7 5.6z',
     'clade.crane': 'M15 1 18 2 23 3 18 4 16 4 14 10 17 12 18 16 14 17 13 23 12 23 12 17 8 15 3 16 8 12 12 10z',
     'clade.heron':
       'M13 1 16 2 22 3 16 4 14 5 16 8 13 10 17 12 18 16 14 17 13 23 12 23 12 17 8 15 3 15 8 12 11 10 13 8 11 5z',
@@ -17698,7 +18355,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       'lobster',
       'mantis_shrimp',
     ],
-    ['beetle', 'butterfly', 'firefly', 'mantis', 'scorpion', 'wolf', 'raccoon'],
+    ['beetle', 'butterfly', 'firefly', 'mantis', 'scorpion', 'wolf', 'raccoon', 'kestrel'],
   ];
   const PORTRAIT = {};
   U.PORTRAIT_SHEETS.forEach((ids, s) => ids.forEach((id, i) => (PORTRAIT[id] = { sheet: s + 1, i, n: ids.length })));
@@ -17848,7 +18505,8 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     ['sco_pincers.P', 'sco_pincers.E', 'sco_sense.P', 'sco_sense.E', 'sco_sting.E'],
     ['wol_relay.P', 'wol_relay.E', 'wol_test.P', 'wol_test.E', 'wol_scent.P', 'wol_scent.E', 'wol_harry.P', 'wol_harry.E', 'wol_pair.P'],
     ['wol_pair.E', 'rac_paws.P', 'rac_paws.E', 'rac_latch.P', 'rac_latch.E', 'rac_mask.P', 'rac_mask.E', 'rac_hands.P', 'rac_hands.E'],
-    ['rac_wash.P', 'rac_wash.E', 'rac_climb.P', 'rac_climb.E'],
+    ['rac_wash.P', 'rac_wash.E', 'rac_climb.P', 'rac_climb.E', 'kes_fierce.P', 'kes_fierce.E', 'kes_hover.P', 'kes_hover.E', 'kes_ledge.P'],
+    ['kes_ledge.E', 'kes_notch.P', 'kes_notch.E', 'kes_trail.P', 'kes_trail.E'],
   ];
   const AT = {};
   U.ABILITY_SHEETS.forEach((keys, s) => keys.forEach((k, i) => (AT[k] = { sheet: s + 1, i })));
@@ -17972,13 +18630,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       icon: 'kw.burst',
       tone: 'neutral',
       tip: 'Burn: once this face resolves, its whole card is gone until the mission ends, both faces with it. Haste and every other effect cannot bring it back sooner; it is back in hand at the next mission.',
-    },
-    {
-      id: 'resonance',
-      re: 'Resonance|Draws on (?:Mass|Charge|Space|Time|Omni) in the air',
-      icon: 'kw.empower',
-      tone: 'good',
-      tip: 'Resonance: every Ethereal face you play leaves its element in the air, for this round and the next. A face that draws on an element takes it for its bonus, and it is gone; Omni in the air stands in for any element. The squad shares the air.',
     },
     {
       id: 'dusk',
@@ -18546,7 +19197,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
 
   /* ───────────── header strip ───────────── */
   function header(title, right) {
-    return `<div class="row" style="margin-bottom:10px"><span class="kick">Tumult</span><h2 style="margin:0 6px">${title}</h2><span class="right row"><button class="ghost sm" data-act="toggleSound">${U.sound ? '🔊' : '🔇'}</button><button class="ghost sm" data-act="help">? Help</button><button class="ghost sm" data-act="atlas">Atlas</button><button class="ghost sm" data-act="codex">Codex</button><button class="ghost sm" data-act="look" data-tip="The sea behind the game, its accent and how much moves">Look</button>${right || ''}</span></div>`;
+    return `<div class="row" style="margin-bottom:10px"><span class="kick">Windrift</span><h2 style="margin:0 6px">${title}</h2><span class="right row"><button class="ghost sm" data-act="toggleSound">${U.sound ? '🔊' : '🔇'}</button><button class="ghost sm" data-act="help">? Help</button><button class="ghost sm" data-act="atlas">Atlas</button><button class="ghost sm" data-act="codex">Codex</button><button class="ghost sm" data-act="look" data-tip="The sea behind the game, its accent and how much moves">Look</button>${right || ''}</span></div>`;
   }
   U.header = header;
   /** The way out of a run screen: to the title (the run is saved), or out of an online game. */
@@ -18575,7 +19226,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     const scene = U.sceneSrc(who);
     return `${scene ? `<div class="title-scene" style="background-image:url(${scene})"></div><div class="title-veil"></div><div class="title-cap"><b>${esc(who.name)}</b> · ${esc(U.callsignOf(who))} · ${esc(who.clades.join(' · '))} ${U.canonMark ? U.canonMark('pilot:' + who.key, `${who.name}, callsign ${U.callsignOf(who)}: ${who.clades.join(' and ')}`, 'title:caption') : ''}</div>` : ''}<div class="title">
       <div class="kick">An expedition on Tumult</div>
-      <h1>TUMULT</h1>
+      <h1>WINDRIFT</h1>
       <div class="sub">Draft a squad of pilots from Tumult's bloodlines and lead them down from the Ark, across Tumult by land, sea and air, to the Heart at the end of the route. Every turn is a puzzle: four dice, a six-column track, and enemies that tell you what they'll do.</div>
       ${U.welcomeTitle ? U.welcomeTitle(meta, hasSave) : ''}
       <div class="btns">${U.isNewPlayer && U.isNewPlayer(meta, hasSave) ? '<button data-act="newRun" data-tip="Draft your own pilots from the bloodlines, card by card.">Build your own squad</button>' : '<button class="primary" data-act="newRun">New Expedition</button>'}${hasSave ? '<button data-act="continueRun">Continue</button>' : ''}<button data-act="atlas">Atlas</button><button data-act="codex">Codex</button><button data-act="help">How to Play</button><button data-act="canonList" data-tip="Answers and corrections you have written while playing">Canon</button><button class="ghost" data-act="toggleSound">${U.sound ? '🔊 Sound on' : '🔇 Sound off'}</button><button class="ghost" data-act="look" data-tip="The sea behind the game, its accent and how much moves">Look</button></div>
@@ -20729,7 +21380,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   }
   /** The ways out of a run screen that every screen keeps: sound, help, look, title. Slim, top right. */
   function topbar(run, extra) {
-    return `<div class="am-top"><span class="kick">Tumult</span><span class="right row">${extra || ''}${run ? U.purseHTML(run) : ''}<button class="ghost sm" data-act="toggleSound" aria-label="Sound">${U.sound ? '🔊' : '🔇'}</button><button class="ghost sm" data-act="help">?</button><button class="ghost sm" data-act="look">Look</button>${U.titleBtn()}</span></div>`;
+    return `<div class="am-top"><span class="kick">Windrift</span><span class="right row">${extra || ''}${run ? U.purseHTML(run) : ''}<button class="ghost sm" data-act="toggleSound" aria-label="Sound">${U.sound ? '🔊' : '🔇'}</button><button class="ghost sm" data-act="help">?</button><button class="ghost sm" data-act="look">Look</button>${U.titleBtn()}</span></div>`;
   }
   /** The painting behind a screen, and the veil that lets words read on it. */
   const backdrop = (key, cls) =>
@@ -22306,13 +22957,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       const t = m.enemies.find((e) => e.type === ob.target);
       prog = t ? `${t.name} ${Math.max(0, t.hp)}/${t.maxHp}` : 'destroyed';
     }
-    // Resonance (2.118): the elements in the air, strong this round or fading
-    const airPill = (mm) => {
-      const up = T.AIR_ELS.filter((k) => mm.air && mm.air[k] > 0);
-      if (!up.length) return '';
-      const say = up.map((k) => `${T.ETHERIONS[k].name}${mm.air[k] > 1 ? '' : ' (fading)'}`).join(', ');
-      return `<span class="pill air-pill" data-tip="${esc('In the air (Resonance): ' + say + '. A face that draws on one takes it; Omni stands in for any.')}">≋ ${esc(up.map((k) => T.ETHERIONS[k].name).join(' · '))}</span>`;
-    };
     const clock = m.clock
       ? `<span class="clock ${m.clock.value <= 2 ? 'hot' : ''}" data-tip="${esc(m.clock.label + ' · round ' + m.round)}"><span class="cv">⏳ ${m.clock.value}</span><small class="rnd">round ${m.round}</small></span>`
       : `<span class="pill mono">Round ${m.round}</span>`;
@@ -22334,60 +22978,21 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     // the screen's own buttons, behind one menu: the playtest's Plan and Report, sound, help, look, the way out
     const menuBtn = `<button class="ghost sm mmenu-btn${ms.menu ? ' on' : ''}" data-act="mmenu" aria-expanded="${!!ms.menu}" aria-label="Menu" data-tip="Sound, help, look and the way out">☰</button>`;
     const menu = `<div class="mmenu${ms.menu ? ' open' : ''}">${U.missionTopExtra ? U.missionTopExtra(m) : ''}<button class="ghost sm" data-act="toggleSound">${U.sound ? '🔊 Sound' : '🔇 Sound'}</button><button class="ghost sm" data-act="help">? Help</button><button class="ghost sm" data-act="${U.openQuick ? 'quick' : 'look'}" data-tip="Theme, sound, hints and the way out">⚙ Settings</button>${U.titleBtn()}</div>`;
-    const ae = document.activeElement;
-    const typing = ae && ae.id === 'turnNote' ? [ae.selectionStart, ae.selectionEnd] : null;
-    const noteOpen = ms.noteOpen || !!typing || !!ms.noteDraft;
-    const changed = setHTML(
+    setHTML(
       $('#mtop'),
       `<div class="topbar"><div class="mhead"><div class="kickrow"><span class="kick">${esc(m.archetype === 'boss' ? 'Finale' : m.archetype === 'elite' ? 'Elite' : 'Mission')} · tier ${m.tier}${m.page && T.PAGE_BY[m.page] ? ` · <button class="linkish" data-act="atlasHere" data-tip="This place in the atlas: its board, its rules and its field notes">${esc(T.PAGE_BY[m.page].name)}</button>` : ''}</span>${condsChip}</div><h3 style="margin:0">${esc(m.title)}</h3>
       <div class="obj${U.layout.obj ? ' open' : ''}" data-act="fold" data-arg="obj" title="${U.layout.obj ? 'Click to fold the objective to two lines' : 'Click to read the whole objective'}"><div class="obj-txt"><b>Objective:</b> ${esc(ob.text)}</div><div class="small dim obj-bonus"><span class="obj-bar" style="--p:${Math.round(100 * T.objectiveProgress(m))}%"><i></i></span><span class="pill obj-prog${U.ms.obJust > Date.now() ? ' just' : ''}" style="--p:${Math.round(100 * T.objectiveProgress(m))}%" data-tip="How far the objective has come">${prog}</span> ${m.bonus.map((b) => '<span class="bonus">○ ' + esc(b.text) + '</span>').join(' ')}</div></div></div>
-      <div class="tpills">${clock}${airPill(m)}${U.purseHTML(m, true)}</div>
-      <div class="endgrp${noteOpen ? ' note-open' : ''}"><div class="endrow">${undoBtn(m)}<button class="ghost sm note-btn${noteOpen ? ' on' : ''}" data-act="noteOpen" aria-expanded="${noteOpen}" aria-label="Write a line of story" data-tip="Give this turn a line of story">✎</button>${U.musicBtnHTML ? U.musicBtnHTML('ghost sm sh-music') : ''}${menuBtn}<button class="primary endbtn" data-act="endRound" ${m.over ? 'disabled' : ''}>${U.endRoundLabel ? U.endRoundLabel() : 'End Round ▶'}</button></div><div class="turnline small">${turnLine(U.run)}</div>${noteBox(m)}${menu}</div></div>`,
+      <div class="tpills">${clock}${U.purseHTML(m, true)}</div>
+      <div class="endgrp"><div class="endrow">${undoBtn(m)}${U.musicBtnHTML ? U.musicBtnHTML('ghost sm sh-music') : ''}${menuBtn}<button class="primary endbtn" data-act="endRound" ${m.over ? 'disabled' : ''}>${U.endRoundLabel ? U.endRoundLabel() : 'End Round ▶'}</button></div><div class="turnline small">${turnLine(U.run)}</div>${menu}</div></div>`,
     );
     const end2 = $('#mend2');
     if (end2) {
       end2.textContent = U.endRoundLabel ? U.endRoundLabel() : 'End Round ▶';
       end2.disabled = !!m.over;
     }
-    const box = changed && typing && $('#turnNote');
-    if (box) {
-      box.focus();
-      box.setSelectionRange(typing[0], typing[1]);
-    }
   }
 
-  /**
-   * The story box beside End turn: every player may give the round a line of story, as the pilot they have
-   * selected (or their own, when they are looking at someone else's), on their own turn or while others take
-   * theirs. It is kept with the mission's log (T.addNote) and goes on to the chronicle.
-   */
-  function noteBox(m) {
-    const ms = U.ms;
-    const own = (j) => !U.run || T.mayActFor(U.run, U.seats, j);
-    let i = ms.noteHero != null && ms.noteDraft != null ? ms.noteHero : ms.heroIdx;
-    if (!own(i)) i = m.heroes.findIndex((x, j) => x && own(j));
-    const h = m.heroes[i];
-    if (m.over || !h || !own(i)) return '';
-    const noted = m.log.find((l) => l.who === 'note' && l.hero === i && l.r === m.round);
-    const val = ms.noteDraft != null ? ms.noteDraft : noted ? noted.text : '';
-    const tip =
-      'Optional: what this turn looked like, in a line of story. It changes nothing in play. It is kept in the log, told again between stops, and in the record of the run.';
-    return `<label class="turn-note${noted ? ' noted' : ''}" data-tip="${esc(tip)}"><span class="tn-ic">✎</span><input id="turnNote" maxlength="${T.NOTE_MAX}" autocomplete="off" placeholder="${esc(h.name)}, this turn, in a line of story…" value="${esc(val)}"></label>`;
-  }
-  /** Keep what was typed in the story box, as a line of story for its pilot this round. */
-  function commitNote() {
-    const ms = U.ms;
-    if (!ms || ms.noteDraft == null) return;
-    const m = M();
-    const i = ms.noteHero != null ? ms.noteHero : ms.heroIdx;
-    const text = ms.noteDraft;
-    ms.noteDraft = null;
-    ms.noteHero = null;
-    if (!m || m.over) return;
-    const r = U.exec({ op: 'note', hero: i, text });
-    if (r && r.ok === false && r.why) U.toast(esc(r.why));
-  }
-  U.commitNote = commitNote;
+  // a line of story for the round is written in the story box (src/ui/storybox.js), which stays on every screen
   // the menu closes when anything else on the page is clicked
   document.addEventListener('click', (e) => {
     if (!U.ms || !U.ms.menu || U.screen !== 'mission' || !U.run || !U.run.mission) return;
@@ -22395,24 +23000,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     U.ms.menu = false;
     renderTop(M());
   });
-  document.addEventListener('input', (e) => {
-    if (!e.target || e.target.id !== 'turnNote' || !U.ms) return;
-    if (U.ms.noteDraft == null) {
-      const m = M();
-      const own = (j) => !U.run || T.mayActFor(U.run, U.seats, j);
-      U.ms.noteHero = own(U.ms.heroIdx) || !m ? U.ms.heroIdx : m.heroes.findIndex((x, j) => x && own(j));
-    }
-    U.ms.noteDraft = e.target.value;
-  });
-  document.addEventListener('change', (e) => {
-    if (!e.target || e.target.id !== 'turnNote' || U.screen !== 'mission') return;
-    const had = U.ms.noteDraft != null && U.ms.noteDraft.trim();
-    commitNote();
-    renderLog(M());
-    const box = e.target.closest('.turn-note');
-    if (box) box.classList.toggle('noted', !!had);
-  });
-
   function renderTargetBar(m) {
     const ms = U.ms;
     const el = $('#mtarget');
@@ -22966,7 +23553,15 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     const inst = T.instinctsOf(h)
       .map((x) => `✦ ${x.name}: ${x.txt}`)
       .join(' · ');
-    const head = `<div class="hh">${U.portrait(h, 'md')}<span class="nm"${inst ? ` data-tip="${esc(inst)}"` : ''}>${esc(h.name)}${inst ? ' <small class="dim">✦</small>' : ''}</span>${U.seatTag ? U.seatTag(i) : ''}<span class="tt">${esc(h.title)}</span><span class="hp">${h.downed ? 'DOWNED' : h.hp + '/' + h.maxHp}${heading(i)}</span></div>
+    const head = `<div class="hh">${U.portrait(h, 'md')}<span class="nm"${inst ? ` data-tip="${esc(inst)}"` : ''}>${esc(h.name)}${
+      inst
+        ? ` <small class="inst">✦ ${esc(
+            T.instinctsOf(h)
+              .map((x) => x.name)
+              .join(' · '),
+          )}</small>`
+        : ''
+    }</span>${U.seatTag ? U.seatTag(i) : ''}<span class="tt">${esc(h.title)}</span><span class="hp">${h.downed ? 'DOWNED' : h.hp + '/' + h.maxHp}${heading(i)}</span></div>
       <div class="hpbar" style="margin-top:4px"><i style="width:${(100 * Math.max(0, h.hp)) / h.maxHp}%"></i></div>
       <div class="states">${T.petsOf(m, h)
         .concat((m.pets || []).filter((p) => p.dead && p.owner === h.uid))
@@ -23066,6 +23661,33 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         ${more.length ? `<button class="sm ghost more-btn" data-act="moreActs" aria-expanded="${moreOpen}" data-tip="Actions you cannot take right now, and why in each one's tip">${moreOpen ? 'Hide what you can’t do ▴' : `Can’t do now (${more.length}) ▾`}</button>` : ''}
         <span class="more-acts">${more.join('')}</span>
       </div>`;
+    // the clades' own (2.150): after Human's basic actions, a section for each of the pilot's other clades, with
+    // its action (anytime, once a round) and its passive
+    const cladeSecs = [...new Set(h.species || [])]
+      .filter((sp) => sp !== 'human' && (T.cladeAction(sp) || T.INSTINCTS[sp]))
+      .map((sp) => {
+        const b = T.cladeAction(sp);
+        const x = T.INSTINCTS[sp];
+        let btn = '';
+        if (b) {
+          const chk = m.over ? { ok: false, why: '' } : T.canUseBasic(m, h, b.id);
+          const cost = b.el
+            ? `<span class="acost acost-el" style="--c:${EL[b.el].color}">${U.ic('el.' + b.el, b.el)}${b.ap ? '+' + b.ap : ''}</span>`
+            : `<span class="acost">${b.ap}</span>`;
+          const tip = `${b.n} (${b.el ? `${b.ap ? b.ap + ' AP + ' : ''}1 ${EL[b.el].name} or Omni` : b.ap + ' AP'}, once a round): ${b.txt}${chk.ok || !chk.why ? '' : ` Not now: ${chk.why}.`}`;
+          // doable now: a button; not now (used this round, or nothing to pay with): a quiet label, never a greyed button in view
+          btn = chk.ok
+            ? `<button class="sm clade-act" data-act="basic" data-arg="${i}|${b.id}" data-tip="${esc(esc(tip) + U.kwGloss(b.txt))}">${esc(b.icon || '✦')} ${esc(b.n)} ${cost}</button>`
+            : `<span class="clade-act off" data-tip="${esc(esc(tip) + U.kwGloss(b.txt))}">${esc(b.icon || '✦')} ${esc(b.n)} ${cost}${chk.why ? ` <i>${esc(chk.why)}</i>` : ''}</span>`;
+        }
+        const pas = x
+          ? `<span class="pill inst-pill" data-tip="${esc(`${x.name}, always on: ${x.txt}`)}">✦ ${esc(x.name)}</span>`
+          : '';
+        const name = T.SPECIES[sp] ? T.SPECIES[sp].name : sp;
+        return `<div class="act-sec clade-sec"><div class="act-h">${esc(name)}</div><div class="clade-acts">${btn}${pas}</div></div>`;
+      })
+      .join('');
+    const actionSecs = `<div class="act-sec human-sec"><div class="act-h">Human</div>${actions}</div>${cladeSecs}`;
     const gearRow = gear || cons ? `<div class="gearrow">${gear}${cons}</div>` : '';
     if (sel) {
       // the dock: who you are flying and what they have to spend on the left, the hand in the middle, the
@@ -23092,26 +23714,26 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         ${U.diceKey()}
       </div>
       <div class="dk-hand"><div class="track dk-track${h.track.length ? '' : ' empty'}"><span class="tlab tready" data-tip="Cards in hand, ready to play">Track · ready ${h.cards.length - h.track.length}</span>${trackCols.join('')}</div><div class="hand">${hand}</div></div>
-      <div class="dk-acts">${actions}${gearRow}</div>
+      <div class="dk-acts">${actionSecs}${gearRow}</div>
     </div>`;
     }
     return `<div class="hero peeking ${h.downed ? 'downed' : ''}" data-act="selHero" data-arg="${i}">
       ${head}${diceRow}<div class="fold-sum small dim"><span>Not being flown: click to fly ${esc(h.name)}</span><button class="ghost sm peek" data-act="peek" data-arg="${i}">Hide cards ▴</button></div>
       ${h.track.length ? `<div class="track">${trackCols.join('')}</div>` : ''}
       <div class="hand">${hand}</div>
-      ${actions}
+      ${actionSecs}
       ${gearRow}
     </div>`;
   }
   /** The basic actions as the dock shows them: one per name, its first entry in T.BASIC standing for the rest. */
   function basicHeads() {
     const seen = new Set();
-    return T.BASIC.filter((b) => !seen.has(b.n) && seen.add(b.n));
+    return T.BASIC.filter((b) => !b.clade && !seen.has(b.n) && seen.add(b.n));
   }
   /** Every way of taking the basic action this id names: the same action, paid for in AP or with an etherion. */
   function basicVariants(id) {
     const b = T.BASIC_BY[id];
-    return b ? T.BASIC.filter((x) => x.n === b.n) : [];
+    return b ? T.BASIC.filter((x) => x.n === b.n && x.clade === b.clade) : [];
   }
   /** The ways of paying for it this pilot can use now. */
   function usableVariants(m, h, id) {
@@ -24099,6 +24721,10 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
           if (node != null && f.amount > 0) floater(node, '+' + f.amount, 'heal', delay);
           delay += 120;
           break;
+        case 'instinct':
+          if (node != null) floater(node, '✦ ' + f.name, 'instinct', delay);
+          delay += 120;
+          break;
         case 'shielded':
           if (node != null) floater(node, '🛡 ' + f.blocked, 'block', delay);
           break;
@@ -24147,7 +24773,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       .map((b) => `<div class="bonus ${b.achieved ? 'ok' : 'no'}">${b.achieved ? '✓' : '○'} ${esc(b.text)}</div>`)
       .join('');
     U.openModal(
-      `<h2>${m.won ? 'Mission complete' : 'Mission failed'}</h2><p class="dim">${esc(m.title)} · ${m.round} rounds · ${m.stats.kills} foes destroyed</p>${m.won ? bonus : `<p>${m.heroes.every((h) => h.downed) ? 'The whole squad is down: the expedition ends here. Your pilots will be whole again for the next one.' : U.run.lifeline > 0 && !m.isBoss ? 'Your Lifeline will carry you on — no rewards from this stop.' : 'Tumult keeps the expedition.'}</p>`}${U.momentQuestion ? U.momentQuestion(m) : ''}${U.placeQuestion ? U.placeQuestion(m) : ''}${U.missionOverExtra ? U.missionOverExtra(m) : ''}<div class="row" style="margin-top:12px"><button class="primary" data-act="missionDone">Continue</button></div>`,
+      `<h2>${m.won ? 'Mission complete' : 'Mission failed'}</h2><p class="dim">${esc(m.title)} · ${m.round} rounds · ${m.stats.kills} foes destroyed</p>${m.won ? bonus : `<p>${m.heroes.every((h) => h.downed) ? 'The whole squad is down: the expedition ends here. Your pilots will be whole again for the next one.' : U.run.lifeline > 0 && !m.isBoss ? 'Your Lifeline will carry you on — no rewards from this stop.' : 'Tumult keeps the expedition.'}</p>`}${U.missionOverExtra ? U.missionOverExtra(m) : ''}<div class="row" style="margin-top:12px"><button class="primary" data-act="missionDone">Continue</button></div>`,
     );
   }
 
@@ -24441,15 +25067,10 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         return true;
       // the screen's own folds: they change only what is shown on this screen
       case 'mmenu':
-      case 'conds':
-      case 'noteOpen': {
+      case 'conds': {
         const k = act === 'mmenu' ? 'menu' : act;
         ms[k] = !ms[k];
         renderTop(m);
-        if (act === 'noteOpen' && ms.noteOpen) {
-          const box = $('#turnNote');
-          if (box) box.focus();
-        }
         return true;
       }
       // the HUD's own shape: framed or full screen, the trays, the phone's tabs (kept with the folds)
@@ -24739,7 +25360,6 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
           U.toast(t.open ? 'Your turn is over for this round.' : `It is ${esc(t.name)}'s turn.`);
           return true;
         }
-        commitNote();
         // with the next turn open, a player may end theirs without acting: on one screen, the selected pilot's
         const seat = t && t.open && !U.seats ? T.ownerOf(U.run, ms.heroIdx) : undefined;
         U.exec(seat != null ? { op: 'ready', seat } : { op: 'ready' });
@@ -26105,9 +26725,8 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
    text it shows about places, pilots, foes and events sits a small mark:
    "Correct this". A player can say it is wrong, add a detail, or say they love
    it, and that becomes a proposed canon record (src/engine/canon.js). When a
-   pilot is drafted, the game asks one question about the Cosmic Shore pilot
-   whose painting they wear. Every question can be skipped, and the asking can
-   be turned off; the marks never pop up on their own.
+   player opts in, the story box (src/ui/storybox.js) asks questions; nothing
+   waits on one (2.150), and the marks never pop up on their own.
    Records stay on this device until copied (title screen → Canon).
    ========================================================================== */
 (function (T) {
@@ -26130,7 +26749,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
 
   /** Whether the game should ask questions as it goes (the marks are always there). */
   U.canonAsks = function () {
-    return T.loadMeta().askCanon !== false;
+    return !!(U.story && U.story.ask);
   };
 
   /** Where the player is, kept with every record so a reviewer can see what they saw. */
@@ -26261,108 +26880,9 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       if (key && U.canonPrompts[key]) U.canonPrompts[key].text = e.target.value;
     });
 
-  /** The draft: a question about the Cosmic Shore pilot whose painting this hero wears. */
-  U.pilotQuestion = function (hero, d) {
-    const a = U.pilotOf && U.pilotOf(hero);
-    if (!a || !U.canonAsks()) return '';
-    const key = 'draft' + d.heroIdx;
-    const subject = 'pilot:' + a.key;
-    let q = U.canonPrompts[key];
-    if (!q || q.subject !== subject) {
-      const clade = (c) => String(c).replace(/_/g, ' ');
-      const p = T.canonPrompt(subject, {
-        answered: answered(),
-        turn: T.loadMeta().runs + d.heroIdx,
-        noClades: !U.isExact(a, hero),
-        who: { name: a.name, a: clade(a.clades[0]), b: clade(a.clades[1]) },
-      });
-      if (!p) return '';
-      q = U.canonPrompts[key] = {
-        p,
-        subject,
-        where: 'draft:question',
-        text: '',
-        context: { hero: hero.name, painting: U.isExact(a, hero) ? 'exact' : 'stand-in' },
-        head: `<div class="row">${U.portrait(hero, 'xs')}<b>${esc(a.name)}</b><span class="dim small">${esc(U.callsignOf(a))} · ${U.isExact(a, hero) ? '' : `the pilot whose painting ${esc(hero.name)} wears · `}tell us about them</span></div>`,
-      };
-    }
-    return promptHTML(key);
-  };
-  /** On confirming a hero: keep their answer, if one was typed and not sent. */
-  U.savePilotAnswer = function (d) {
-    sendPrompt('draft' + d.heroIdx);
-    delete U.canonPrompts['draft' + d.heroIdx];
-  };
+  // The draft, the end of a mission and Make a pilot used to ask a question here; since 2.150 nothing waits on
+  // a question: the story box (src/ui/storybox.js) asks, on every screen, only when the player opts in.
 
-  /** The end of a mission: a question about the place it was played on. */
-  U.placeQuestion = function (m) {
-    const page = m && m.page && T.PAGE_BY[m.page];
-    if (!page || !U.canonAsks()) return '';
-    const key = 'place';
-    const subject = 'place:' + page.id;
-    if (!U.canonPrompts[key] || U.canonPrompts[key].subject !== subject) {
-      const run = U.run;
-      const p = T.canonPrompt(subject, {
-        answered: answered(),
-        turn: T.loadMeta().runs + ((run && run.history && run.history.length) || 0),
-      });
-      if (!p) return '';
-      U.canonPrompts[key] = {
-        p,
-        subject,
-        where: 'mission:end',
-        text: '',
-        head: `<div class="kick">While the dust settles · ${esc(page.name)}</div>`,
-      };
-    }
-    return promptHTML(key);
-  };
-
-  /**
-   * The end of a mission: if something happened to a painted pilot (down, rallied, a close call...), say what
-   * happened and ask what it meant to them. One moment per mission, the most dramatic.
-   */
-  U.momentQuestion = function (m) {
-    if (!m || !U.canonAsks() || !U.pilotOf) return '';
-    const key = 'moment';
-    const place = (m.page && T.PAGE_BY[m.page] && T.PAGE_BY[m.page].name) || m.title || 'the route';
-    const clade = (c) => String(c).replace(/_/g, ' ');
-    const nameOf = (h) => {
-      const a = h && U.pilotOf(h);
-      return a ? a.name : h ? h.name : 'the squad';
-    };
-    for (const mo of T.canonMoments(m)) {
-      const hero = m.heroes[mo.hero];
-      const a = U.pilotOf(hero);
-      if (!a) continue;
-      const subject = 'pilot:' + a.key;
-      const q = U.canonPrompts[key];
-      if (!q || q.subject !== subject || q.kind !== mo.kind) {
-        const other = m.heroes.length === 2 ? m.heroes[1 - mo.hero] : null;
-        const p = T.canonMomentPrompt(subject, mo, {
-          name: a.name,
-          other: nameOf(other),
-          place,
-          a: clade(a.clades[0]),
-        });
-        if (!p) continue;
-        U.canonPrompts[key] = {
-          p,
-          subject,
-          kind: mo.kind,
-          where: 'mission:moment',
-          text: '',
-          context: { hero: hero.name, moment: mo.kind, round: m.round, result: m.won ? 'won' : 'lost' },
-          head: `<div class="row">${U.portrait(hero, 'xs')}<span class="kick">A moment on ${esc(place)}</span></div>`,
-        };
-      }
-      return promptHTML(key);
-    }
-    return '';
-  };
-
-  /* ───────────── the list, from the title ───────────── */
-  let clearing = false;
   function listHTML() {
     const list = T.loadCanon();
     const asks = U.canonAsks();
@@ -26377,7 +26897,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       .join('');
     return `<div class="row"><h3>Canon from play</h3><span class="right small dim">${list.length} note${list.length === 1 ? '' : 's'} on this device</span></div>
       <p class="dim small">Answers and corrections you have written while playing. Each is a proposal until the lore lead approves it. Copy them to send them on.</p>
-      <div class="row"><button class="sm ${asks ? 'primary' : 'ghost'}" data-act="canonAsk">${asks ? 'Asking questions as I play: on' : 'Asking questions as I play: off'}</button><span class="small dim">The ✎ marks stay either way.</span></div>
+      <div class="row"><button class="sm ${asks ? 'primary' : 'ghost'}" data-act="canonAsk">${asks ? 'Story box questions: on' : 'Story box questions: off'}</button><span class="small dim">The ✎ marks stay either way.</span></div>
       ${U.canonListExtra ? U.canonListExtra() : ''}
       <div class="canon-list">${rows || '<p class="dim small">Nothing yet. Look for ✎ beside field notes, pilots, foes and events.</p>'}</div>
       <textarea class="pt-report canon-out" id="canonOut" readonly spellcheck="false">${esc(T.canonLines(list))}</textarea>
@@ -26532,9 +27052,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         U.openModal(listHTML());
         return true;
       case 'canonAsk': {
-        const meta = T.loadMeta();
-        meta.askCanon = meta.askCanon === false;
-        T.saveMeta(meta);
+        if (U.storySetAsk) U.storySetAsk(!U.canonAsks());
         if (U.screen === 'canon' && !U.modal) U.render();
         else U.openModal(listHTML());
         return true;
@@ -26562,6 +27080,251 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     }
     return false;
   };
+})(typeof window !== 'undefined' ? (window.T = window.T || {}) : (global.T = global.T || {}));
+
+
+/* ───── ui/storybox.js ───── */
+/* ============================================================================
+   TUMULT — THE STORY BOX (browser only)
+   Garrett, 2026-12-12: "remove all times where the game gates you behind
+   superfluous story questions. still accept them all the time with a static
+   story box for adding story. and have that box ask a question if players opt
+   in." No screen waits on a question any more (the draft, the end of a mission
+   and Make a pilot used to ask). Instead this box sits in the corner of every
+   screen: type into it whenever you like, switch on "Ask me questions" to be
+   asked one, or leave it folded and never look at it.
+
+   It notices what happens in play (src/engine/storybox.js: a pilot on the
+   brink, a fall, a play the world added to, an elite brought down…) and keeps
+   what players write, on this device (localStorage tumult_v2_story). When a
+   player asks for a question it picks the most interesting and most personal
+   one from what happened since and from their earlier answers, so the more they
+   answer, the more their answers shape what comes next. What is kept also goes
+   to the canon notes (src/ui/canon.js) as before, and in a mission to the round's
+   line of story (T.addNote), so the chronicle keeps telling it.
+   Nothing here reads or writes a rule.
+   ========================================================================== */
+(function (T) {
+  const U = (T.UI = T.UI || {});
+  const esc = (s) => U.esc(s);
+  const KEY = 'tumult_v2_story';
+
+  /** The journal and the box's own state: { journal, ask, open, q, draft }. */
+  const S = (U.story = (() => {
+    let saved = {};
+    try {
+      saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {};
+    } catch {
+      saved = {};
+    }
+    return { journal: T.storyJournal(saved.journal), ask: saved.ask === true, open: saved.open === true, q: null };
+  })());
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify({ journal: S.journal, ask: S.ask, open: S.open }));
+    } catch {
+      /* no storage: the story lasts for this page */
+    }
+  }
+
+  /* ───────────── what the box is about now ───────────── */
+  const mission = () => (U.screen === 'mission' && U.run && U.run.mission) || null;
+  const squadNames = () => ((U.run && U.run.heroes) || []).filter(Boolean).map((h) => h.name);
+  function placeName() {
+    const m = U.run && U.run.mission;
+    if (m && m.page && T.PAGE_BY && T.PAGE_BY[m.page]) return T.PAGE_BY[m.page].name;
+    return (m && m.title) || '';
+  }
+  /** The pilot the player is looking at: the selected one in a mission, else the first of the squad. */
+  function focusHero() {
+    const m = mission();
+    if (m && U.ms) {
+      // as the player's own pilot: the selected one, or their first when they look at someone else's
+      const own = (j) => !U.run || T.mayActFor(U.run, U.seats, j);
+      const i = m.heroes[U.ms.heroIdx] && own(U.ms.heroIdx) ? U.ms.heroIdx : m.heroes.findIndex((x, j) => x && own(j));
+      if (i >= 0) return { h: m.heroes[i], i };
+    }
+    const h = ((U.run && U.run.heroes) || []).find(Boolean);
+    return h ? { h, i: U.run.heroes.indexOf(h) } : null;
+  }
+  /** The canon subject for a pilot of the squad by name, or the world. */
+  function subjectOf(name) {
+    const h = ((U.run && U.run.heroes) || []).find((x) => x && x.name === name);
+    const a = h && U.pilotOf ? U.pilotOf(h) : null;
+    if (a && a.key && T.isCanonSubject('pilot:' + a.key)) return 'pilot:' + a.key;
+    if (h && h.id && T.isCanonSubject('hero:' + h.id)) return 'hero:' + h.id;
+    return 'world';
+  }
+
+  /* ───────────── noticing ───────────── */
+  let snap = null;
+  /** Look at the mission again: keep the moments since the last look. */
+  U.storyTick = function () {
+    const m = U.run && U.run.mission;
+    if (!m) {
+      snap = null;
+      return;
+    }
+    const now = T.storySnap(m);
+    if (snap && snap.id === now.id) {
+      const beats = T.storyBeats(snap, m, U.ms ? U.ms.heroIdx : null);
+      if (beats.length) {
+        S.journal = T.storyKeepBeats(S.journal, beats, {
+          names: m.heroes.map((h) => (h ? h.name : '')),
+          place: placeName(),
+          at: new Date().toISOString(),
+        });
+        save();
+        if (S.ask && !S.q) refresh();
+        else paintCount();
+      }
+    }
+    snap = now;
+  };
+  // the mission screen redraws after every play: look then
+  const upd = U.updateMission;
+  if (upd)
+    U.updateMission = function () {
+      const r = upd.apply(this, arguments);
+      U.storyTick();
+      return r;
+    };
+
+  /* ───────────── the box ───────────── */
+  function dock() {
+    let el = document.getElementById('storydock');
+    if (el) return el;
+    el = document.createElement('aside');
+    el.id = 'storydock';
+    el.className = 'sdock';
+    el.setAttribute('aria-label', 'Story');
+    el.innerHTML = `<div class="sd-bar"><button class="sd-pill" data-act="storyOpen" aria-expanded="false"><span class="sd-ic" aria-hidden="true">✎</span><span class="sd-lab">Add to the story</span><span class="sd-n"></span></button></div>
+      <div class="sd-panel" hidden>
+        <div class="sd-head"><b>Story</b><span class="sd-about dim small"></span><label class="sd-ask small"><input type="checkbox" data-act="storyAsk"> Ask me questions</label><button class="ghost sm sd-x" data-act="storyClose" aria-label="Fold the story box">▾</button></div>
+        <div class="sd-q" hidden><p class="sd-qt"></p><button class="linkish small" data-act="storyAnother">Another question</button></div>
+        <textarea id="storyText" class="sd-text" rows="3" maxlength="${T.STORY_TEXT_MAX}" placeholder="Anything about your pilots, this place, what just happened… (optional)"></textarea>
+        <div class="sd-foot"><span class="dim small sd-kept"></span><button class="primary sm" data-act="storyKeep">Keep</button></div>
+      </div>`;
+    document.body.appendChild(el);
+    return el;
+  }
+  function paintCount() {
+    const el = document.getElementById('storydock');
+    if (!el) return;
+    const waiting = S.journal.beats.filter((b) => !b.used).length;
+    const n = el.querySelector('.sd-n');
+    n.textContent = S.ask && waiting ? String(waiting) : '';
+    n.title = waiting ? `${waiting} moment${waiting === 1 ? '' : 's'} to ask about` : '';
+    el.querySelector('.sd-kept').textContent = S.journal.answers.length
+      ? `${S.journal.answers.length} kept${waiting ? ` · ${waiting} moment${waiting === 1 ? '' : 's'} noticed` : ''}`
+      : waiting
+        ? `${waiting} moment${waiting === 1 ? '' : 's'} noticed`
+        : 'Nothing kept yet';
+  }
+  /** Draw the box as it stands (it is built once and kept, so what is typed survives every redraw). */
+  function refresh() {
+    if (typeof document === 'undefined') return;
+    const el = dock();
+    el.classList.toggle('open', S.open);
+    el.classList.toggle('in-mission', !!mission());
+    el.querySelector('.sd-panel').hidden = !S.open;
+    el.querySelector('.sd-pill').setAttribute('aria-expanded', String(S.open));
+    el.querySelector('[data-act="storyAsk"]').checked = S.ask;
+    if (S.ask && S.open && !S.q) S.q = T.storyQuestion(S.journal, { names: squadNames(), place: placeName() });
+    const qb = el.querySelector('.sd-q');
+    qb.hidden = !(S.ask && S.q);
+    el.querySelector('.sd-qt').textContent = S.ask && S.q ? S.q.text : '';
+    const f = focusHero();
+    el.querySelector('.sd-about').textContent = f ? `about ${f.h.name}` : '';
+    paintCount();
+  }
+  U.storyRefresh = refresh;
+  /** Switch the questions on or off (the box's own switch, Settings and the Canon page all use this). */
+  U.storySetAsk = function (on) {
+    S.ask = !!on;
+    S.q = null;
+    save();
+    refresh();
+  };
+
+  /** Keep what is typed: an answer to the question shown, or a note of its own. */
+  function keep() {
+    const box = document.getElementById('storyText');
+    const text = box ? box.value.trim() : '';
+    if (!text) return U.toast && U.toast('Write something first, or leave it.');
+    const q = S.ask ? S.q : null;
+    const f = focusHero();
+    const about = (q && q.about) || (f && f.h.name) || '';
+    S.journal = T.storyAnswer(S.journal, q, { text, about, at: new Date().toISOString(), place: placeName() });
+    // the canon notes, as the questions used to send them
+    if (U.canonKeep)
+      U.canonKeep({
+        subject: subjectOf(about),
+        kind: q ? 'answer' : 'detail',
+        claim: text,
+        shown: q ? q.text : '',
+        where: 'story:box',
+        prompt: q ? String(q.id).slice(0, 40) : '',
+        context: { about },
+      });
+    // in a mission, the round's line of story too, so the chronicle tells it
+    const m = mission();
+    if (m && !m.over && f && U.exec && (!U.run || T.mayActFor(U.run, U.seats, f.i)))
+      U.exec({ op: 'note', hero: f.i, text: text.slice(0, T.NOTE_MAX) });
+    box.value = '';
+    S.q = null;
+    save();
+    refresh();
+    if (U.toast) U.toast('Kept in the story.');
+  }
+
+  (U.ACTS = U.ACTS || []).push(function storyAct(act) {
+    switch (act) {
+      case 'storyOpen':
+        S.open = !S.open;
+        save();
+        refresh();
+        if (S.open) {
+          const box = document.getElementById('storyText');
+          if (box) box.focus();
+        }
+        return true;
+      case 'storyClose':
+        S.open = false;
+        save();
+        refresh();
+        return true;
+      case 'storyAsk':
+        U.storySetAsk(!S.ask);
+        return true;
+      case 'storyAnother':
+        if (S.q) S.journal = T.storySkip(S.journal, S.q);
+        S.q = null;
+        save();
+        refresh();
+        return true;
+      case 'storyKeep':
+        keep();
+        return true;
+    }
+    return false;
+  });
+  if (typeof document !== 'undefined')
+    document.addEventListener('keydown', (e) => {
+      if (e.target && e.target.id === 'storyText' && e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
+        e.preventDefault();
+        keep();
+      }
+    });
+
+  // every screen draws the box (it lives outside the screen, so it is never redrawn away)
+  const render = U.render;
+  if (render)
+    U.render = function () {
+      const r = render.apply(this, arguments);
+      refresh();
+      return r;
+    };
 })(typeof window !== 'undefined' ? (window.T = window.T || {}) : (global.T = global.T || {}));
 
 
@@ -27378,12 +28141,12 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   U.privacyLine = function () {
     if (!(T.Backend && T.Backend.available('analytics'))) return '';
     if (browserSaysNo())
-      return `<p class="dim small privacy-line">Your browser asks sites not to track, so Tumult sends no play data.</p>`;
+      return `<p class="dim small privacy-line">Your browser asks sites not to track, so Windrift sends no play data.</p>`;
     const off = load().off;
     return `<p class="dim small privacy-line">${
       off
         ? 'Anonymous play data is off.'
-        : 'Tumult sends anonymous play data (missions, rounds, cards played) to Froglet, to make the game better. No names, no account.'
+        : 'Windrift sends anonymous play data (missions, rounds, cards played) to Froglet, to make the game better. No names, no account.'
     } <button class="link sm ghost" data-act="analyticsToggle">${off ? 'Turn it on' : 'Turn it off'}</button></p>`;
   };
   const prevExtra = U.extraAct;
@@ -27686,7 +28449,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     const ben = (t) => `<div class="si-chk"><i aria-hidden="true">✓</i><span>${t}</span></div>`;
     const head = full
       ? `<span class="si-eye">Your account</span><h2 class="si-title">${esc(u.name)}</h2><p class="si-lede">Signed in with ${esc(linksText(u))}. Your pilots and saves follow this account to any device.</p>`
-      : `<span class="si-eye">Sign in to Tumult</span><h2 class="si-title">Put your name<br>on the route</h2>${ui.reason ? `<p class="si-reason">${esc(ui.reason)}</p>` : ''}<div class="si-bens">${ben('Your pilots and saves on any device')}${ben('Host tables others can find')}${ben('Friends, invites and your canon notes, credited to you')}</div>`;
+      : `<span class="si-eye">Sign in to Windrift</span><h2 class="si-title">Put your name<br>on the route</h2>${ui.reason ? `<p class="si-reason">${esc(ui.reason)}</p>` : ''}<div class="si-bens">${ben('Your pilots and saves on any device')}${ben('Host tables others can find')}${ben('Friends, invites and your canon notes, credited to you')}</div>`;
     const ICON = {
       google:
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></svg>',
@@ -27886,7 +28649,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       return `<button class="sh-tab${t.id === tab ? ' on' : ''}" data-act="tab" data-arg="${t.id}"${t.id === tab ? ' aria-current="page"' : ''}${off ? ' data-tip="No expedition on its route yet. Start one from Play."' : ''}>${esc(t.name)}</button>`;
     }).join('');
     const right = U.shellRight ? U.shellRight() : '';
-    return `<header class="sh-top" role="navigation" aria-label="Main"><button class="sh-logo" data-act="tab" data-arg="play" aria-label="Tumult: home">TUMULT</button><nav class="sh-tabs">${tabs}</nav><span class="sh-right">${right}${U.musicBtnHTML ? U.musicBtnHTML() : ''}<button class="sh-gear${U.screen === 'settings' ? ' on' : ''}" data-act="settings" aria-label="Settings" data-tip="Settings">⚙</button></span></header>`;
+    return `<header class="sh-top" role="navigation" aria-label="Main"><button class="sh-logo" data-act="tab" data-arg="play" aria-label="Windrift: home">WINDRIFT</button><nav class="sh-tabs">${tabs}</nav><span class="sh-right">${right}${U.musicBtnHTML ? U.musicBtnHTML() : ''}<button class="sh-gear${U.screen === 'settings' ? ' on' : ''}" data-act="settings" aria-label="Settings" data-tip="Settings">⚙</button></span></header>`;
   }
   function phoneBar(tab) {
     const four = U.SHELL_TABS.filter((t) => t.phone);
@@ -28435,7 +29198,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         ],
         'Hints',
       )}</div>${toggle('prefConfirm', U.prefs.confirmEnd, 'Confirm End Round', 'Only when a pilot still has 4 or more AP banked')}</section>
-        <section class="st-card"><span class="lab gold">Story</span>${toggle('canonAsk', meta.askCanon !== false, 'Ask canon questions', 'A question when you draft a pilot or reach a place; you can always skip it')}</section>`;
+        <section class="st-card"><span class="lab gold">Story</span>${toggle('canonAsk', U.canonAsks(), 'Ask me story questions', 'In the story box, only when you open it: a question picked from what has happened and what you have answered. Nothing waits on it.')}</section>`;
     }
     if (tab === 'access')
       return `<section class="st-card"><span class="lab gold">Text size</span>${seg(
@@ -28496,7 +29259,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       <span class="lab">Theme</span><div class="qk-themes"><button class="qk-sw auto${cur === 'auto' ? ' on' : ''}" data-act="lookTheme" data-arg="auto" aria-label="Follow the route" aria-pressed="${cur === 'auto'}" data-tip="Follow the route"></button>${sw}</div>
       ${U.audioLevelsHTML ? `<span class="lab">Sound</span>${U.audioNowHTML(true)}${U.audioLevelsHTML(true)}<button class="linkish small" data-act="settings" data-arg="audio">Open the Audio studio</button>` : toggle('toggleSound', !!U.sound, 'Sound', U.sound ? 'On' : 'Off') + fxSlider()}
       ${toggle('prefHintsQuick', U.showHints(U.run), 'Hints on the map', 'The one-line help above the board')}
-      ${toggle('canonAsk', meta.askCanon !== false, 'Ask canon questions', 'A question when you draft a pilot (can be skipped)')}
+      ${toggle('canonAsk', U.canonAsks(), 'Ask me story questions', 'In the story box; nothing waits on it')}
       ${toggle('prefConfirm', U.prefs.confirmEnd, 'Confirm End Round', 'Only when a pilot still has AP')}
       ${toggle('lookMotion', U.motion() !== 'full', 'Reduce motion', '', U.motion() !== 'full' ? 'full' : 'reduced')}
       <div class="qk-out">${inRun ? '<button class="ghost" data-act="help">? How to play</button>' : ''}${U.extraReport ? '<button class="ghost" data-act="ptReport">⚑ Report a problem</button>' : ''}<button class="ghost" data-act="settings">All settings</button>${inRun ? U.titleBtn().replace('ghost sm', 'ghost danger') : ''}</div></div>`;
@@ -28571,9 +29334,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         }
         if (act === 'toggleSound') U.sound = !U.sound;
         else if (act === 'canonAsk') {
-          const meta = T.loadMeta();
-          meta.askCanon = meta.askCanon === false;
-          T.saveMeta(meta);
+          if (U.storySetAsk) U.storySetAsk(!U.canonAsks());
         } else return false;
         redraw();
         return true;
@@ -28868,11 +29629,11 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       q: '',
     };
   }
-  const STEPS = ['Clades', 'Name', 'Story', 'Reveal'];
+  const STEPS = ['Clades', 'Name', 'Reveal'];
   function steps(m) {
     return `<ol class="mk-steps">${STEPS.map((s, i) => `<li class="${m.step === i + 1 ? 'on' : m.step > i + 1 ? 'done' : ''}"><button data-act="makerStep" data-arg="${i + 1}" ${i + 1 > maxStep(m) ? 'disabled' : ''}>${i + 1} ${esc(s)}</button></li>`).join('')}</ol>`;
   }
-  const maxStep = (m) => (m.clades.length < 2 ? 1 : !m.name.trim() ? 2 : 4);
+  const maxStep = (m) => (m.clades.length < 2 ? 1 : !m.name.trim() ? 2 : 3);
   /** The made pilot as a crew member would be: the recipe the reveal shows, before it has a kit. */
   const probeOf = (m) => ({ id: 'maker', name: m.name.trim() || 'Your pilot', species: ['human'].concat(m.clades) });
   function preview(m) {
@@ -28945,16 +29706,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       <label class="lab" for="mkName">Name</label><input id="mkName" class="mk-name" maxlength="24" value="${esc(m.name)}" data-input="makerName" autocomplete="off"><button class="linkish small" data-act="makerSuggest">↻ suggest another</button>
       <span class="lab">Callsign</span><div class="chips">${calls}<input class="mk-own" maxlength="12" placeholder="+ your own" value="${esc(m.own)}" data-input="makerOwn" aria-label="Your own callsign"></div>
       <span class="lab">Domain</span><div class="mk-doms">${doms}</div><p class="dim small">A domain is a colour and a home, not a side.</p>
-      <button class="cta" data-act="makerStep" data-arg="3" ${m.name.trim() ? '' : 'disabled'}>Next: story ▶</button></section>${pilotCardBig(m)}</div>`;
-  }
-  function stepStory(m) {
-    const face = U.portraitSrc(U.artForPair(m.clades));
-    return `<div class="mk-paper"><section><span class="mk-paper-kick">${esc(m.name)} · three questions</span>${QUESTIONS.map(
-      (q, i) =>
-        `<label class="mk-qa"><span>${esc(q.replace('{name}', m.name.split(' ')[0]))}</span><textarea rows="2" maxlength="280" placeholder="Answer, or leave it for the table to find out" data-input="makerStory" data-arg="${i}">${esc(m.story[i])}</textarea></label>`,
-    ).join('')}
-      <div class="row"><button class="cta" data-act="makerStep" data-arg="4">Next: reveal ▶</button><button class="linkish" data-act="makerSkip">Skip all</button></div></section>
-      <aside>${face ? `<img class="mk-sketch" src="${face}" alt="">` : '<div class="mk-sketch"></div>'}<p class="small">Answers are yours. Send them as canon if you want them to shape the world.</p><label class="mk-tog"><input type="checkbox" data-act="makerCanon" ${m.canon ? 'checked' : ''}> Send as canon notes</label></aside></div>`;
+      <button class="cta" data-act="makerStep" data-arg="3" ${m.name.trim() ? '' : 'disabled'}>Next: reveal ▶</button></section>${pilotCardBig(m)}</div>`;
   }
   function stepReveal(m) {
     const a = m.story.find((s) => s.trim());
@@ -28962,8 +29714,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   }
   U.renderMaker = function () {
     const m = (U.maker = U.maker || newMaker());
-    const body =
-      m.step === 1 ? stepClades(m) : m.step === 2 ? stepName(m) : m.step === 3 ? stepStory(m) : stepReveal(m);
+    const body = m.step === 1 ? stepClades(m) : m.step === 2 ? stepName(m) : stepReveal(m);
     return U.shell('pilots', `<div class="page maker step-${m.step}">${steps(m)}${body}</div>`);
   };
 
@@ -29180,7 +29931,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         break;
       case 'makerSkip':
         U.maker.story = ['', '', ''];
-        U.maker.step = 4;
+        U.maker.step = 3;
         break;
       case 'makerCanon':
         U.maker.canon = !!(t && t.checked);
@@ -29592,7 +30343,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       ([, l], i) => `<li class="${i === at ? 'on' : i < at ? 'done' : ''}"><i>${i + 1}</i><span>${l}</span></li>`,
     ).join('');
     const pp = STEPS.map((s, i) => `<li class="${i === at ? 'on' : i < at ? 'done' : ''}"></li>`).join('');
-    return `<header class="dr-top"><span class="dr-brand">TUMULT</span><span class="dr-brand2">THE DRAFT</span><nav class="dr-seats" aria-label="Squad">${seats.join('')}</nav><ol class="dr-prog">${prog}</ol><ol class="dr-pprog" aria-hidden="true">${pp}</ol><span class="dr-tools"><button class="dr-ib" data-act="toggleSound" aria-label="Sound">${U.sound ? '🔊' : '🔇'}</button><button class="dr-ib" data-act="help" aria-label="Help">?</button></span></header>`;
+    return `<header class="dr-top"><span class="dr-brand">WINDRIFT</span><span class="dr-brand2">THE DRAFT</span><nav class="dr-seats" aria-label="Squad">${seats.join('')}</nav><ol class="dr-prog">${prog}</ol><ol class="dr-pprog" aria-hidden="true">${pp}</ol><span class="dr-tools"><button class="dr-ib" data-act="toggleSound" aria-label="Sound">${U.sound ? '🔊' : '🔇'}</button><button class="dr-ib" data-act="help" aria-label="Help">?</button></span></header>`;
   }
 
   /* ── step 1: how to build this pilot ── */
@@ -29756,12 +30507,10 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
       )
       .join('');
     const rules = `<span class="dr-rb" tabindex="0">${ico('info')}<span>How P and E work</span><span class="dr-rtip"><b class="cy">P</b> deepens the physical face’s numbers, reliable and paid in AP. <b style="color:#f2c14e">E</b> awakens the ethereal face (it can’t be played until its card has E ${T.RULES.ETHEREAL_MIN_E}) and scales its capability, something P can never buy. Every pilot sets out with at least ${T.RULES.START_AWAKE} cards awake. Caps: P 3, E 3 per card.</span></span>`;
-    const q = U.pilotQuestion ? U.pilotQuestion(h, d) : '';
     return `<div class="dr-hdr rise dr-hdr-up"><div><h1 class="dr-h1">Spend ${esc(h.name)}’s Upgrade Points</h1><p class="dr-lede">Tap a bar to set a level. Tap the art to see what the next point buys.</p></div></div>
       <div class="dr-up">${cards}</div>
       <aside class="dr-side rise"><div class="dr-row">${upBlock(h)}<span class="dr-tools2"><button class="dr-tb" data-act="autoUp">${ico('auto')}<span>Auto</span></button><button class="dr-tb" data-act="resetUp">${ico('undo')}<span>Reset</span></button></span></div>
-        <div class="dr-row"><span class="dr-rdy${awakeN(h) >= T.RULES.START_AWAKE ? '' : ' warn'}">${ico('check', 15)}${awakeN(h)} of ${h.cards.length} awake</span>${rules}</div>
-        ${q ? `<div class="dr-q">${q}</div>` : ''}</aside>
+        <div class="dr-row"><span class="dr-rdy${awakeN(h) >= T.RULES.START_AWAKE ? '' : ' warn'}">${ico('check', 15)}${awakeN(h)} of ${h.cards.length} awake</span>${rules}</div></aside>
       <div class="dr-foot">${backb('Back', 'draftBack', null, 'Build this pilot another way: a different pre-made pilot, or a fresh draft.')}<span class="dr-sp"></span>${confirmLabel(d)}</div>`;
   }
 
@@ -30547,7 +31296,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
   /** A screen in the app's frame: the shared top bar and phone tabs when src/ui/shell.js is here, else a bar of our own. */
   function framed(tab, inner, cls) {
     if (U.shell) return U.shell(tab, `<div class="home ${cls || ''}">${inner}</div>`);
-    return `<div class="home ${cls || ''}"><header class="hm-bar"><span class="hm-brand">TUMULT</span><nav class="hm-nav"><button class="hm-link" data-act="help">How to play</button><button class="hm-link" data-act="atlas">Atlas</button><button class="hm-link" data-act="codex">Codex</button><button class="hm-link" data-act="canonList">Canon</button><button class="hm-link" data-act="look" aria-label="Look: the sea, its accent and motion">Look</button><button class="hm-link" data-act="toggleSound" aria-label="Sound">${U.sound ? '🔊' : '🔇'}</button></nav><span class="hm-right">${rightSide()}</span></header>${inner}</div>`;
+    return `<div class="home ${cls || ''}"><header class="hm-bar"><span class="hm-brand">WINDRIFT</span><nav class="hm-nav"><button class="hm-link" data-act="help">How to play</button><button class="hm-link" data-act="atlas">Atlas</button><button class="hm-link" data-act="codex">Codex</button><button class="hm-link" data-act="canonList">Canon</button><button class="hm-link" data-act="look" aria-label="Look: the sea, its accent and motion">Look</button><button class="hm-link" data-act="toggleSound" aria-label="Sound">${U.sound ? '🔊' : '🔇'}</button></nav><span class="hm-right">${rightSide()}</span></header>${inner}</div>`;
   }
 
   /* ───────────── the scene behind Home (Home 4, "Fog prow") ───────────── */
@@ -30676,7 +31425,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         <p class="hm-fine">No account needed to play.${acct() ? ' Sign in later to keep your squad.' : ''}</p>${U.privacyLine ? U.privacyLine() : ''}
         ${rejoinTile()}${setupPanel(meta, false)}${U.titleExtra ? U.titleExtra() : ''}
       </section>
-      <aside class="hm-tiles" aria-label="What Tumult is">
+      <aside class="hm-tiles" aria-label="What Windrift is">
         <div class="hm-tile"><b>◆ Cards with two faces</b><span>Physical and Ethereal, and they grow as you play</span></div>
         <div class="hm-tile"><b>⛵ A route to the Heart</b><span>Every board is different</span></div>
         <div class="hm-tile"><b>✎ Write the world</b><span>Your notes can become canon</span></div>
@@ -30773,7 +31522,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     const games = liveGames();
     const hero = w
       ? `<div class="hm-panel"><span class="hm-eyebrow">${esc(w.kick)}</span><h1 class="hm-display hm-place">${esc(w.title)}</h1>${pips(w)}${w.line ? `<p class="hm-lede">${esc(w.line)}</p>` : ''}<div class="hm-ctas"><button class="primary hm-cta" data-act="continueRun">Continue ▶</button></div>${keepNudge()}</div>`
-      : `<div class="hm-panel"><span class="hm-eyebrow">An expedition on Tumult</span><h1 class="hm-display">Tumult</h1><p class="hm-lede">Draft a squad of pilots from Tumult's bloodlines and lead them down from the Ark, across Tumult by land, sea and air, to the Heart at the end of the route. Every turn is a puzzle: four dice, a six-column track, and enemies that tell you what they'll do.</p></div>`;
+      : `<div class="hm-panel"><span class="hm-eyebrow">An expedition on Tumult</span><h1 class="hm-display">Windrift</h1><p class="hm-lede">Draft a squad of pilots from Tumult's bloodlines and lead them down from the Ark, across Tumult by land, sea and air, to the Heart at the end of the route. Every turn is a puzzle: four dice, a six-column track, and enemies that tell you what they'll do.</p></div>`;
     const tiles = [];
     if (online()) {
       tiles.push(
@@ -31677,7 +32426,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
         <span class="pf-eye">Your profile</span>
         <div class="pf-ring">${U.avatarHTML(draft, 'pf-big', card)}</div>
         <h1 class="pf-name" data-pf-name>${esc(draft.name)}</h1>
-        <p class="pf-sub"><i class="pf-dot" aria-hidden="true"></i> Signed in with ${esc(links.map((l) => LABEL[l] || l).join(', ') || 'Tumult')}</p>
+        <p class="pf-sub"><i class="pf-dot" aria-hidden="true"></i> Signed in with ${esc(links.map((l) => LABEL[l] || l).join(', ') || 'Windrift')}</p>
         ${stats()}
         <div class="pf-lab">How others see you</div>
         <div class="pf-preview">${U.avatarHTML(draft, 'pf-small', card)}<span><b data-pf-name>${esc(draft.name)}</b><span>On Home</span></span><span class="pf-tag">+ Add</span></div>
@@ -32491,7 +33240,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
   };
   const LEVELS = [
-    ['master', 'Master', 'Everything Tumult plays', 'sound'],
+    ['master', 'Master', 'Everything Windrift plays', 'sound'],
     ['music', 'Music', "Cosmic Shore's soundtrack", 'muteMusic'],
     ['fx', 'Effects', 'Cards, blows, menus and the dice', 'muteFx'],
   ];
@@ -32567,7 +33316,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     return `<div class="au-studio"><div class="au-side"><section class="st-card au-card"><span class="lab gold">Mixer</span>${U.audioLevelsHTML(false)}</section>
       <section class="st-card au-card"><span class="lab gold">Player</span>${nowHTML(false)}</section></div>
       <section class="st-card au-card au-sound"><span class="lab gold">Soundtrack</span>${tracksHTML()}<small class="dim">Follow the game plays what suits the screen: calm in the menus, the draft and on the route, harder in a mission, the outro after a win. Untick a track to leave it out.</small></section>
-      <section class="st-card au-card au-fx"><span class="lab gold">Effects</span><small class="dim">Press one to hear it. Every one is Cosmic Shore's, played where it fits in Tumult.</small>${sfxHTML()}</section></div>`;
+      <section class="st-card au-card au-fx"><span class="lab gold">Effects</span><small class="dim">Press one to hear it. Every one is Cosmic Shore's, played where it fits in Windrift.</small>${sfxHTML()}</section></div>`;
   };
 
   /** Keep the player's clock and bar moving while it is on screen, without redrawing the page. */
@@ -34156,7 +34905,7 @@ window.T.AUDIO = {"sfx/ally-charge":"assets/audio/sfx/ally-charge.22278fbb7a.mp3
     N.stalled = now - pending[0].at >= STALL_MS;
     if (N.stalled && now - stallSaid > 15000) {
       stallSaid = now;
-      U.toast(`Waiting for ${esc(N.names[0] || 'the host')}'s screen… Tumult must stay open there.`, 4000);
+      U.toast(`Waiting for ${esc(N.names[0] || 'the host')}'s screen… Windrift must stay open there.`, 4000);
     }
   };
   const watchGame = () => {

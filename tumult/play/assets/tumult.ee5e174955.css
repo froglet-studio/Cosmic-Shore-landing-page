@@ -1816,6 +1816,18 @@ button:disabled .acost {
   color: #aab;
   font-size: 12px;
 }
+/* a pilot's instincts beside its name (2.150) */
+.nm .inst {
+  color: #ffd98a;
+  font-weight: 400;
+  font-size: 11px;
+}
+/* an instinct acting (2.150) */
+.floater.instinct {
+  color: #ffd98a;
+  font-size: 13px;
+  white-space: nowrap;
+}
 @keyframes float {
   0% {
     opacity: 0;
@@ -3368,6 +3380,36 @@ html.calm .combo-mark {
   }
 }
 
+/* the actions by clade (2.150): Human's basics, then each other clade's own action and passive */
+.act-sec + .act-sec {
+  margin-top: 6px;
+}
+.act-sec .act-h {
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--mute, #9aa);
+  margin: 0 0 3px;
+}
+.clade-sec .clade-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+.clade-act.off {
+  font-size: 12px;
+  opacity: 0.55;
+  padding: 2px 6px;
+}
+.clade-act.off i {
+  font-size: 10.5px;
+}
+.pill.inst-pill {
+  color: #ffd98a;
+  border-color: rgba(255, 217, 138, 0.45);
+}
+
 
 /* ───── ui/theme.css ───── */
 /* ============================================================================
@@ -4217,6 +4259,127 @@ button.linkish {
 .canon-ask .row .ghost {
   white-space: normal;
   text-align: left;
+}
+
+/* ───── the story box (src/ui/storybox.js): folded to a pill in the corner of every screen ───── */
+.sdock {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 40;
+  max-width: min(360px, calc(100vw - 24px));
+  font-size: 13px;
+}
+.sdock .sd-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  min-height: 0;
+  border-radius: 999px;
+  background: var(--panel2, rgba(10, 18, 33, 0.9));
+  border: 1px solid var(--line2, #2a4266);
+  color: var(--txt, #e6ecf5);
+  opacity: 0.78;
+  cursor: pointer;
+}
+.sdock .sd-pill:hover,
+.sdock .sd-pill:focus-visible,
+.sdock.open .sd-pill {
+  opacity: 1;
+  border-color: var(--glow, #7fe3f0);
+}
+.sdock .sd-n:not(:empty) {
+  min-width: 16px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--gold, #f0c35a);
+  color: #1a1200;
+  font-weight: 700;
+  font-size: 11px;
+  text-align: center;
+}
+.sdock.open .sd-bar {
+  display: none;
+}
+.sdock .sd-panel {
+  width: min(360px, calc(100vw - 24px));
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--panel2, rgba(10, 18, 33, 0.95));
+  border: 1px solid var(--line2, #2a4266);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+.sdock .sd-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.sdock .sd-head b {
+  font-family: var(--serif);
+  color: var(--gold, #f0c35a);
+}
+.sdock .sd-ask {
+  margin-left: auto;
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  cursor: pointer;
+}
+.sdock .sd-x {
+  min-height: 0;
+  padding: 0 6px;
+}
+.sdock .sd-q {
+  margin: 4px 0 8px;
+  padding: 6px 10px;
+  border-left: 3px solid var(--gold, #f0c35a);
+  background: rgba(240, 195, 90, 0.06);
+}
+.sdock .sd-qt {
+  margin: 0 0 4px;
+  font-family: var(--flavor);
+  font-style: italic;
+}
+.sdock .sd-text {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  background: #0b1222;
+  border: 1px solid var(--line2, #2a4266);
+  color: var(--txt, #e6ecf5);
+  padding: 6px 8px;
+  border-radius: 6px;
+  font: inherit;
+}
+.sdock .sd-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 6px;
+}
+/* in a mission the hand tray owns the bottom edge and the objective the top left: the box sits under End Round */
+.sdock.in-mission {
+  bottom: auto;
+  left: auto;
+  right: 16px;
+  top: 56px;
+  text-align: right;
+}
+.sdock.in-mission .sd-panel {
+  text-align: left;
+}
+@media (max-width: 720px) {
+  .sdock {
+    bottom: calc(70px + env(safe-area-inset-bottom, 0px));
+  }
+  .sdock.in-mission {
+    top: auto;
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  }
 }
 
 
