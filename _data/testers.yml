@@ -2,13 +2,21 @@
 # them: _data/forms.yml.
 
 # What each card offers a test of. The key is what the form sends; the label is what people read.
+# hint: shown under the email box for that platform. approved: the form's last screen when the request is
+# approved as it arrives (AUTO_APPROVE in tools/site-forms/README.md).
 platforms:
   - key: windows
     label: Windows PC
+    hint: ""
+    approved: "Check your email: the Windows test instructions are on their way."
   - key: ios
     label: iPhone & iPad
+    hint: "Apple sends the TestFlight invitation to this address."
+    approved: "Check your email on your iPhone or iPad: Apple is sending your TestFlight invitation, and we sent the steps."
   - key: android
     label: Android
+    hint: "Use the Google account you sign in to Google Play with on your phone."
+    approved: "Check your email: we sent the link that adds Cosmic Shore to your Google Play. Open it on your phone."
 
 # "How did you hear about us?" choices. "Other" opens a text box.
 heard:
