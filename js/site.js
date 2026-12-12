@@ -280,12 +280,21 @@
   function track(event, extra) {
     try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: event }, extra || {})); } catch (e) {}
   }
+  var hintEl = form.querySelector('[data-tester-hint]');
+  function chosen() { return form.querySelector('input[name="platform"]:checked'); }
+  function showHint() {
+    var text = (chosen() || { getAttribute: function () { return ''; } }).getAttribute('data-hint') || '';
+    hintEl.textContent = text; hintEl.hidden = !text;
+  }
+  form.querySelectorAll('input[name="platform"]').forEach(function (r) { r.addEventListener('change', showHint); });
+  showHint();
 
   document.addEventListener('click', function (e) {
     var opener = e.target.closest('[data-tester-platform]');
     if (!opener) return;
     var radio = form.querySelector('input[name="platform"][value="' + opener.getAttribute('data-tester-platform') + '"]');
     if (radio) radio.checked = true;
+    showHint();
     step('form'); showError('');
     dialog.showModal();
     var email = form.querySelector('input[name="email"]');
@@ -312,7 +321,7 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) { showError('Please enter a valid email address.'); form.email.focus(); return; }
     if (!data.heard) { showError('Please tell us how you heard about us.'); form.heard.focus(); return; }
     showError('');
-    var label = (form.querySelector('input[name="platform"]:checked + span') || {}).textContent || data.platform;
+    var approvedText = (chosen() && chosen().getAttribute('data-approved')) || '';
 
     if (!endpoint) { showError('Sorry, test sign-ups aren\u2019t open yet. Please try again soon.'); return; }
 
@@ -321,11 +330,16 @@
       .then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
       .then(function (res) {
         if (!res || !res.ok) throw new Error(res && res.error === 'email' ? 'email' : 'failed');
-        form.querySelector('[data-tester-email]').textContent = data.email;
-        step('done');
-        track('tester_signup_submit', { tester_platform: data.platform, tester_heard: data.heard, tester_via: 'form' });
+        form.querySelectorAll('[data-tester-email]').forEach(function (el) { el.textContent = data.email; });
+        // Approved on arrival (AUTO_APPROVE): the store invite is already on its way.
+        var approved = res.approved === true && approvedText;
+        if (approved) form.querySelector('[data-tester-approved]').textContent = approvedText;
+        step(approved ? 'approved' : 'done');
+        track('tester_signup_submit', { tester_platform: data.platform, tester_heard: data.heard, tester_via: 'form',
+                                        tester_auto_approved: !!approved });
         form.reset();
         otherWrap.hidden = true;
+        showHint();
       })
       .catch(function (err) {
         showError(err.message === 'email' ? 'Please enter a valid email address.'
