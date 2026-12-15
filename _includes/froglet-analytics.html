@@ -1,0 +1,4 @@
+{%- comment -%} Froglet's own visit counter (js/traffic.js): where visitors come from, sent to Froglet Analytics.
+  Off for a browser with Global Privacy Control or Do Not Track and after Reject (privacy.html#website). {%- endcomment -%}
+<script>window.FG_ANALYTICS = { url: {{ site.data.froglet_analytics.url | jsonify }}, key: {{ site.data.froglet_analytics.key | jsonify }}, version: {{ site.time | date: "%Y%m%d" | jsonify }} };</script>
+<script src="/js/traffic.js?v={{ site.time | date: "%s" }}" defer></script>

@@ -9,5 +9,6 @@ sitemap: false
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://www.froglet.games/#play">
 <meta http-equiv="refresh" content="0; url=/#play">
-<script>location.replace('/' + location.search + '#play');</script>
+<script>try { if (document.referrer) sessionStorage.setItem('fg_ref', document.referrer); } catch (e) {} /* js/traffic.js: keep the real source */
+location.replace('/' + location.search + '#play');</script>
 </head><body><a href="/#play">The Toybox is on the home page</a>.</body></html>
