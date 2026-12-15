@@ -1,13 +1,7 @@
-# Froglet Hub, the studio's Windows desktop app (source: froglet-studio/froglet-tools, hub/), shown at /hub/ and linked
-# from the footer. Like the screensaver, the installer is never kept in the site's files: froglet-tools' Hub build
-# replaces Froglet-Hub-Setup.exe on this repo's "hub-latest" release after every build of its main branch, so the
-# address below never changes (froglet-tools hub/README.md). Update version and size here when convenient.
-#
-# If windows_exe is empty the page shows "coming soon" and the footer link still leads to the page.
+# Froglet Hub, the studio's desktop app (repo froglet-studio/froglet-tools, hub/), shown at /hub/.
+# The installer is on a GitHub release, never in this site: the release "hub-latest" on Cosmic-Shore, which the
+# Hub's own release workflow replaces each time. The address below therefore never changes, and an installed Hub
+# updates itself from the same release, so nobody needs this page twice.
 
-version: "0.1.0"
-windows_exe: "https://github.com/froglet-studio/Cosmic-Shore-landing-page/releases/download/hub-latest/Froglet-Hub-Setup.exe"
-# The page asks this address whether the release exists yet, and shows "coming soon" until it does.
-release_api: "https://api.github.com/repos/froglet-studio/Cosmic-Shore-landing-page/releases/tags/hub-latest"
-windows_size_mb: "2.6"
-signed: false   # true once the installer is code-signed; the SmartScreen note hides then
+windows_exe: "https://github.com/froglet-studio/Cosmic-Shore/releases/download/hub-latest/Froglet-Hub-Setup.exe"
+releases: "https://github.com/froglet-studio/Cosmic-Shore/releases/tag/hub-latest"

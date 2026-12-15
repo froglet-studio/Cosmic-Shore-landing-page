@@ -1,0 +1,62 @@
+---
+title: Froglet Hub — Froglet Games
+description: Froglet Hub is the Froglet team's desktop app for Windows. Download it here; it keeps itself up to date.
+image: /assets/hypersea/scenes/029_0001.webp
+permalink: /hub/
+robots: noindex
+sitemap: false
+og_site_name: Froglet Games
+---
+{%- assign hub = site.data.hub -%}
+{% include page-hero.html image=page.image label="Froglet Games" title='Froglet <span class="gradient-text">Hub</span>' lede="The Froglet team&rsquo;s desktop app: our games, their engines and the studio&rsquo;s map of them in one window. It is for the team, so it asks for a Froglet sign-in." %}
+
+<section class="page-section" id="download">
+  <span class="section-label">Download</span>
+  <h2>Get the <span class="gradient-text">Hub</span></h2>
+  <div class="card-grid two">
+    <article class="glass-card">
+      <h3>Windows</h3>
+      <p>For Windows 10 and 11 (64-bit). One installer, no administrator rights needed.</p>
+      <div class="card-actions">
+        <div class="btn-glow-wrap"><a href="{{ hub.windows_exe }}">Download for Windows</a></div>
+        <a href="#install">How to install &rarr;</a>
+      </div>
+    </article>
+    <article class="glass-card">
+      <h3>Always the Newest</h3>
+      <p>You download the Hub once. After that it checks for a newer version when it starts and installs it by itself.</p>
+      <div class="card-actions">
+        <a href="{{ hub.releases }}" target="_blank" rel="noopener noreferrer">Release notes &rarr;</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="page-section" id="install">
+  <span class="section-label">Windows</span>
+  <h2>Install in <span class="gradient-text">Three Steps</span></h2>
+  <ol class="steps">
+    <li><div><strong>Run the installer</strong>Open <code>Froglet-Hub-Setup.exe</code> from your Downloads folder and follow it through.</div></li>
+    <li><div><strong>Sign in</strong>Use your Froglet account. The Hub opens on what your role may see.</div></li>
+    <li><div><strong>Let Setup finish</strong>On its first start the Hub&rsquo;s Setup page installs what the games need. Leave it open until every row is done.</div></li>
+  </ol>
+  <div class="glass-card">
+    <h3>&ldquo;Windows protected your PC&rdquo;</h3>
+    <p>The Hub is not code-signed yet, so Windows shows a blue warning the first time it runs. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+  </div>
+</section>
+
+<section class="page-section">
+  <span class="section-label">Quick Answers</span>
+  <h2>Good to <span class="gradient-text">Know</span></h2>
+  <div class="faq">
+    <details>
+      <summary>Who is it for?</summary>
+      <p>The Froglet team and the people we invite. Players do not need it: the games are on <a href="/">the home page</a>.</p>
+    </details>
+    <details>
+      <summary>Something went wrong.</summary>
+      <p>Tell us on the <a href="/support#bug">Support</a> page. Please include your Windows version and what you saw.</p>
+    </details>
+  </div>
+</section>
