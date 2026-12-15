@@ -1,0 +1,62 @@
+---
+title: Froglet Hub — Froglet Games
+description: Froglet Hub, the Froglet Games desktop app for Windows. Our games, engines and the Froglet Atlas in one place.
+image: /assets/images/Image%20Sequence_029_0001.jpg
+permalink: /hub/
+---
+{%- assign hub = site.data.hub -%}
+{% include page-hero.html image=page.image label="Froglet Hub" title='Froglet Hub, <span class="gradient-text">For Windows</span>' lede="Our desktop app: the Froglet games, engines and the Froglet Atlas in one place. It installs for your user only, with no administrator prompt." %}
+
+<section class="page-section" id="download">
+  <span class="section-label">Download</span>
+  <h2>Get the <span class="gradient-text">Hub</span></h2>
+  <div class="card-grid">
+    <article class="glass-card">
+      <h3>Windows</h3>
+      <p>For Windows 10 and 11 (64-bit). A {{ hub.windows_size_mb }}&nbsp;MB installer.</p>
+      {%- if hub.windows_exe != "" %}
+      <p class="ss-version">Version {{ hub.version }}{% unless hub.signed %} &middot; early build, not code-signed yet{% endunless %}</p>
+      <div class="card-actions" id="hubWinActions" data-release="{{ hub.release_api }}">
+        <div class="btn-glow-wrap"><a href="{{ hub.windows_exe }}" id="hubWinDownload">Download for Windows</a></div>
+        {%- unless hub.signed %}
+        <a href="#smartscreen">Installing it &rarr;</a>
+        {%- endunless %}
+      </div>
+      {%- else %}
+      <div class="card-actions"><span class="ss-soon">Coming soon</span></div>
+      {%- endif %}
+    </article>
+    <article class="glass-card">
+      <h3>macOS and Linux</h3>
+      <p>The Hub is Windows only for now. Our games play in the browser meanwhile: try <a href="/play">Cosmic Shore</a> or <a href="/tumult/">Tumult</a>.</p>
+    </article>
+  </div>
+</section>
+{%- unless hub.signed %}
+
+<section class="page-section" id="smartscreen">
+  <div class="glass-card ss-callout">
+    <h3>&ldquo;Windows protected your PC&rdquo;</h3>
+    <p>This early build is not code-signed yet, so Windows shows a blue warning the first time it runs. Click <strong>More info</strong>, then <strong>Run anyway</strong>. A signed build comes later, and the warning goes away with it. Trouble? Tell us on the <a href="/support#bug">Support</a> page or in the <a href="{{ site.data.stores.discord }}" target="_blank" rel="noopener noreferrer">Discord</a>.</p>
+  </div>
+</section>
+{%- endunless %}
+
+<script>
+(() => {
+  // Until froglet-tools' first public build reaches the hub-latest release, the download would 404: ask GitHub, and
+  // show "Coming soon" only when it answers that the release is not there. Any other answer keeps the button.
+  const box = document.getElementById('hubWinActions');
+  if (!box || !box.dataset.release) return;
+  fetch(box.dataset.release, { headers: { Accept: 'application/vnd.github+json' } })
+    .then((r) => {
+      if (r.status === 404) return { missing: true };
+      return r.ok ? r.json() : null;
+    })
+    .then((rel) => {
+      const has = rel && !rel.missing && (rel.assets || []).some((a) => a.name === 'Froglet-Hub-Setup.exe');
+      if (rel && (rel.missing || !has)) box.innerHTML = '<span class="ss-soon">Coming soon</span>';
+    })
+    .catch(() => {});
+})();
+</script>
