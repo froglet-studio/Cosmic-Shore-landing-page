@@ -7,5 +7,7 @@
 
 version: "0.1.0"
 windows_exe: "https://github.com/froglet-studio/Cosmic-Shore-landing-page/releases/download/hub-latest/Froglet-Hub-Setup.exe"
+# The page asks this address whether the release exists yet, and shows "coming soon" until it does.
+release_api: "https://api.github.com/repos/froglet-studio/Cosmic-Shore-landing-page/releases/tags/hub-latest"
 windows_size_mb: "2.6"
 signed: false   # true once the installer is code-signed; the SmartScreen note hides then
