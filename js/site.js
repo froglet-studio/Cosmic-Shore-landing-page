@@ -114,6 +114,7 @@
       btn.addEventListener('click', () => {
         const c = btn.getAttribute('data-consent');
         try { localStorage.setItem('fg_consent', c); } catch (e) { /* choice applies to this page view only */ }
+        document.dispatchEvent(new CustomEvent('fg-consent', { detail: c }));   // js/traffic.js listens
         if (typeof window.gtag === 'function') {
           window.gtag('consent', 'update', { ad_storage: c, ad_user_data: c, ad_personalization: c, analytics_storage: c });
         }

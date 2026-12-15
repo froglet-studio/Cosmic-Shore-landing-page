@@ -1,0 +1,8 @@
+# Froglet Analytics: where this site counts its own visits and their sources (js/traffic.js, _analytics/).
+# The server is the one the game sends to (Cosmic Shore: Tools/Analytics/server); the site is its own "game" there,
+# "website", so its visits never mix with players. When the server moves to a froglet.games name, change url here
+# and serverUrl in the game's FrogletAnalyticsConfig.asset.
+url: https://analytics.130-210-34-146.sslip.io
+# Public and write-only by design: it can only add events, never read them. Must equal _analytics/ingest_key.public
+# (the server reads that file); tools/check_analytics.py fails when they differ.
+key: fa_in_public_website_LkwWYDJyWi7dg0pNIMJj60nsibBzRxvn
