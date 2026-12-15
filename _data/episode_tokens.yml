@@ -1,0 +1,27 @@
+# Episode Tokens: the /episode-tokens/ page and its terms (/episode-tokens/terms/).
+# Nothing here takes money until checkout_url is filled. While it is empty the page says sales open soon,
+# the Buy button is off, the page asks search engines not to index it, and the footer does not link it.
+# An empty value on the page renders as a pink placeholder, so nothing is ever invented (as in legal.yml).
+
+price: "$5"                 # shown on the page; the checkout itself charges what the payment provider is set to
+price_value: 5              # number sent with the analytics event (GA4 begin_checkout value)
+currency: "USD"
+
+# The hosted checkout (the payment provider's page or payment link). Filling this opens sales.
+# The page forwards the visitor's utm_* and click ids (gclid, fbclid, ttclid, li_fat_id) to it.
+checkout_url: ""
+provider: ""                # merchant of record named in the terms, e.g. "Xsolla" or "Tebex"
+
+# The promise, in the page's words.
+voyage_status: "in development"
+expected_release: ""        # when the voyage a token unlocks is expected, e.g. "spring 2027"; empty shows a placeholder
+refund_before_release: true # full refund on request any time before the voyage opens (recommended for a pre-sale)
+refund_after_release_days: 14   # after the voyage opens: refund window for an unredeemed token, in days
+
+# How the buyer gets the token. Fulfilment is not built yet: the game needs a "redeem a code" step and a
+# backend that checks the code (Cosmic-Shore Docs/ECONOMY_AND_PRICING.md §4, EpisodeTokenService).
+delivery: "an email with your token code"
+redeem_where: "in Cosmic Shore, signed in to your account"
+
+minimum_age: ""             # e.g. "18, or 13 with a parent's or guardian's permission"; counsel decides
+terms_updated: ""           # date the terms were last updated, e.g. "January 5, 2027"

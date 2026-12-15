@@ -16,6 +16,8 @@
 <meta name="theme-color" content="#00041F">
 {%- if page.robots %}
 <meta name="robots" content="{{ page.robots }}">
+{%- elsif page.sales_page and site.data.episode_tokens.checkout_url == "" %}
+<meta name="robots" content="noindex">
 {%- elsif page.needs_toybox and site.data.toybox.build_root == "" %}
 <meta name="robots" content="noindex">
 {%- endif %}
