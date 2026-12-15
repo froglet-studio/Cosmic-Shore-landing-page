@@ -1,0 +1,10 @@
+# Froglet Hub, the studio's Windows desktop app (source: froglet-studio/froglet-tools, hub/), shown at /hub/ and linked
+# from the footer. Like the screensaver, the installer is never kept in this site: windows_exe points at a public
+# download (a GitHub release on a public repo, or the Atlas Worker once it serves /hub/).
+#
+# While windows_exe is empty the page shows "coming soon" and the footer link still leads to the page.
+
+version: "0.1.0"
+windows_exe: ""
+windows_size_mb: "2.6"
+signed: false   # true once the installer is code-signed; the SmartScreen note hides then
