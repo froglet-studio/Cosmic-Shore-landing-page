@@ -1001,3 +1001,19 @@ html.th-nacre .cx-row .st.ok { border-color: var(--ctaink); color: var(--ctaink)
   .hs-pv .sl .im { top: 70px; bottom: auto; height: 46vh; object-fit: cover; object-position: 60% 50%; }
   .hs-pv figcaption { left: 16px; right: 16px; max-width: none; bottom: 88px; }
 }
+
+/* Episode Tokens (/episode-tokens/): the buy card and the pre-sale note */
+.et-buy { display: grid; grid-template-columns: minmax(180px, 240px) minmax(0, 1fr) minmax(220px, 300px); gap: 32px; align-items: center; padding: 30px 32px; background: color-mix(in srgb, var(--sf) 88%, transparent); border-left: 3px solid var(--a1); }
+.et-price b { display: block; margin-top: 6px; font: italic 700 64px/1 var(--disp); color: var(--tx); }
+.et-price small { display: block; margin-top: 8px; font-size: 12px; line-height: 1.5; color: var(--tx2); }
+.et-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 14px; line-height: 1.55; color: var(--tx2); }
+.et-list b { color: var(--tx); }
+.et-act .hs-note { margin-top: 14px; }
+.et-off { opacity: .55; cursor: not-allowed; }
+.et-off:hover { transform: skewX(-12deg); box-shadow: none; }
+.et-warn { max-width: 860px; margin-top: 26px; padding: 22px 26px; border-left: 3px solid var(--a3); background: color-mix(in srgb, var(--a3) 9%, var(--sf)); font-size: 15px; line-height: 1.6; color: var(--tx2); }
+.et-warn p { margin: 0 0 10px; }
+.et-warn ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.et-warn b { color: var(--tx); }
+@media (max-width: 900px) { .et-buy { grid-template-columns: 1fr; gap: 22px; padding: 24px 22px; } }
+.et-faq { max-width: 860px; margin-top: 26px; }

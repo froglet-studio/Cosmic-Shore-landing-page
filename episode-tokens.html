@@ -1,0 +1,122 @@
+---
+title: Episode Tokens — a whole voyage in Cosmic Shore
+description: "One Episode Token, $5, unlocks a whole voyage in Cosmic Shore and the experiences that come with it. Voyages are still in development: read what you get, when, and how refunds work before you buy."
+image: /assets/hypersea/galaxy.webp
+permalink: /episode-tokens/
+nav: voyages
+sales_page: true
+---
+{%- assign et = site.data.episode_tokens -%}
+{%- assign open = false -%}{%- if et.checkout_url and et.checkout_url != "" -%}{%- assign open = true -%}{%- endif -%}
+{%- capture when -%}{% include ph.html value=et.expected_release label="EXPECTED RELEASE" %}{%- endcapture -%}
+{%- capture extra -%}<span class="hs-tagb"><span>Pre-sale &middot; voyage in development</span></span>{%- endcapture -%}
+{% include page-hero.html cls="gal" image=page.image label="Episode Tokens" title='One token, <span class="gradient-text">one whole voyage</span>' lede="An Episode Token unlocks a full voyage in Cosmic Shore: your squad of three, the Ark, and every place and meeting along the way. Bought here, kept on your account, played in the game." stats="1|Token;1|Whole voyage;$5|One price" extra=extra %}
+
+<section class="hs-sec first" id="buy">
+  <div class="et-buy rv">
+    <div class="et-price">
+      <span class="hs-lab">Episode Token</span>
+      <b>{{ et.price }}</b>
+      <small>{{ et.currency }}, one time. Tax is added at checkout where it applies.</small>
+    </div>
+    <ul class="et-list">
+      <li><b>A whole voyage.</b> One token unlocks one voyage, start to finish, on your Cosmic Shore account.</li>
+      <li><b>Yours on every device.</b> Sign in on another device and the voyage is there too.</li>
+      <li><b>Never expires.</b> An unspent token waits on your account until you choose a voyage.</li>
+      <li><b>In-game only.</b> A token is used inside Cosmic Shore. It has no cash value and cannot be traded.</li>
+    </ul>
+    <div class="et-act">
+      {%- if open %}
+      <a class="hs-cta" id="et-checkout" href="{{ et.checkout_url }}" rel="noopener"><span>Buy a token &middot; {{ et.price }}</span></a>
+      <p class="hs-note">You check out with {% include ph.html value=et.provider label="PAYMENT PROVIDER" %}, who handles the payment and the receipt. By buying you agree to the <a href="/episode-tokens/terms/">Episode Token terms</a>.</p>
+      {%- else %}
+      <span class="hs-cta et-off" aria-disabled="true"><span>Sales open soon</span></span>
+      <p class="hs-note">Not on sale yet. Hear first on <a href="{{ site.data.stores.discord }}" target="_blank" rel="noopener noreferrer">our Discord</a>, and read the <a href="/episode-tokens/terms/">draft terms</a> meanwhile.</p>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+<section class="hs-sec" id="before-you-buy">
+  <div class="hs-k rv"><i></i>Before you buy</div>
+  <h2 class="hs-h2 rv">This is a <em>pre-sale</em></h2>
+  <div class="et-warn rv" role="note">
+    <p><b>Voyages are still {{ et.voyage_status }}.</b> A token bought today cannot be used until the first voyage opens, expected {{ when }}. That date can move. Here is what we promise while you wait:</p>
+    <ul>
+      {%- if et.refund_before_release %}
+      <li><b>Changed your mind?</b> Ask for a full refund any time before the voyage opens. No reason needed.</li>
+      {%- endif %}
+      <li><b>If the date slips,</b> we tell you by email, and you can keep the token or take a full refund.</li>
+      <li><b>If the voyage never ships,</b> every token is refunded in full.</li>
+      <li><b>Once the voyage opens,</b> an unused token can be refunded within {{ et.refund_after_release_days }} days. A token spent on a voyage is used up and is not refundable, except where your local law says otherwise.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="hs-sec" id="how">
+  <div class="hs-k rv"><i></i>How it works</div>
+  <h2 class="hs-h2 rv">From checkout <em>to the Ark</em></h2>
+  <div class="hs-steps num">
+    <div class="hs-step rv"><b>Buy</b><span>Check out here. Payment and the receipt are handled by our payment provider; Froglet never sees your card.</span></div>
+    <div class="hs-step rv"><b>Get your code</b><span>You get {{ et.delivery }}. Keep it: it is your token until you use it.</span></div>
+    <div class="hs-step rv"><b>Set sail</b><span>When the voyage opens, redeem the code {{ et.redeem_where }}. The voyage is yours from then on.</span></div>
+  </div>
+</section>
+
+<section class="hs-sec" id="voyage">
+  <div class="hs-k rv"><i></i>What a voyage is</div>
+  <h2 class="hs-h2 rv">Sail the <em>HyperSea</em></h2>
+  <p class="hs-lead rv">Your squad of three sets sail from its home port onto one shared HyperSea, takes jobs, meets other squads, and keeps whatever the Ark brings home. <b>Voyages are the fourth place to play, after the Toybox, the Arcade and the Arena.</b></p>
+  <div class="hs-acts rv"><a class="hs-gh" href="/voyages/"><span>See Voyages &rarr;</span></a></div>
+</section>
+
+<section class="hs-sec" id="faq">
+  <div class="hs-k rv"><i></i>Questions</div>
+  <h2 class="hs-h2 rv">Before you <em>check out</em></h2>
+  <div class="faq et-faq">
+    <details>
+      <summary>Can I buy tokens inside the game instead?</summary>
+      <p>Not yet. When the game sells tokens too, a token bought in the game goes through that platform&rsquo;s store (Steam, the App Store or Google Play), and a token bought here unlocks exactly the same voyage.</p>
+    </details>
+    <details>
+      <summary>Do I need a Cosmic Shore account?</summary>
+      <p>Yes. You redeem the token on your account, and the voyage stays on that account. Deleting the account deletes its tokens and voyages too.</p>
+    </details>
+    <details>
+      <summary>Can I give a token to a friend?</summary>
+      <p>An unused code can be redeemed by whoever holds it, so you can pass it on before you redeem it. Once redeemed, it belongs to that account.</p>
+    </details>
+    <details>
+      <summary>I paid and got no email.</summary>
+      <p>Check your spam folder first. Still nothing? Write to us with your receipt or order number and we will sort it out.</p>
+      {% include support-email.html topic="support" label="Contact support" only_button=true %}
+    </details>
+    <details>
+      <summary>Who am I buying from?</summary>
+      <p>Tokens are sold by {% include ph.html value=et.provider label="PAYMENT PROVIDER" %} as the seller of record, on behalf of {% include ph.html value=site.data.legal.entity label="LEGAL ENTITY NAME" %}. The full terms are on the <a href="/episode-tokens/terms/">Episode Token terms</a> page.</p>
+    </details>
+  </div>
+</section>
+
+{%- if open %}
+<script>
+  // Forward where the visitor came from to the checkout, and count the click (GA4 begin_checkout; consent mode decides
+  // what Google may store).
+  (function () {
+    var a = document.getElementById('et-checkout');
+    if (!a) return;
+    try {
+      var here = new URLSearchParams(location.search), out = new URL(a.href);
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid', 'ttclid', 'li_fat_id'].forEach(function (k) {
+        if (here.get(k) && !out.searchParams.get(k)) out.searchParams.set(k, here.get(k));
+      });
+      a.href = out.toString();
+    } catch (e) {}
+    a.addEventListener('click', function () {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'begin_checkout', { currency: '{{ et.currency }}', value: {{ et.price_value }}, items: [{ item_id: 'episode_token', item_name: 'Episode Token', price: {{ et.price_value }}, quantity: 1 }] });
+      }
+    });
+  })();
+</script>
+{%- endif %}

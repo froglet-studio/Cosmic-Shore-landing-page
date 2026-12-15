@@ -1,0 +1,113 @@
+---
+title: Episode Token Terms — Cosmic Shore
+description: The terms for buying and using Episode Tokens for Cosmic Shore on froglet.games.
+image: /assets/hypersea/galaxy.webp
+permalink: /episode-tokens/terms/
+sales_page: true
+---
+{%- comment -%}
+  Draft for counsel, from Cosmic-Shore Docs/Legal/TERMS_OF_SALE_TEMPLATE.md, adapted to a web pre-sale.
+  Every empty value in _data/episode_tokens.yml or _data/legal.yml shows as a pink placeholder.
+{%- endcomment -%}
+{%- assign et = site.data.episode_tokens -%}
+{%- assign legal = site.data.legal -%}
+{%- capture entity -%}{% include ph.html value=legal.entity label="LEGAL ENTITY NAME" %}{%- endcapture -%}
+{%- capture provider -%}{% include ph.html value=et.provider label="PAYMENT PROVIDER" %}{%- endcapture -%}
+{%- capture when -%}{% include ph.html value=et.expected_release label="EXPECTED RELEASE" %}{%- endcapture -%}
+{%- capture meta -%}
+<span>Last updated {% include ph.html value=et.terms_updated label="DATE" %}</span>
+<span>Episode Tokens bought on froglet.games</span>
+{%- endcapture -%}
+{% include page-hero.html image=page.image label="Legal" title='Episode Token <span class="gradient-text">Terms</span>' lede="What you buy when you buy an Episode Token here, what we promise while voyages are in development, and how refunds work." meta=meta %}
+
+<div class="doc">
+  <nav class="doc-toc" aria-label="On this page">
+    <span class="doc-toc-title">On this page</span>
+    <a href="#who">Who sells it</a>
+    <a href="#token">What a token is</a>
+    <a href="#presale">Pre-sale</a>
+    <a href="#voyages">Voyages</a>
+    <a href="#refunds">Refunds</a>
+    <a href="#account">Your account</a>
+    <a href="#age">Age</a>
+    <a href="#changes">Changes</a>
+    <a href="#law">Governing law</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="doc-body">
+    <section id="who">
+      <h2>Who sells it</h2>
+      <p>Cosmic Shore is made by {{ entity }} (&ldquo;Froglet&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), {% include ph.html value=legal.address label="POSTAL ADDRESS" %}. Episode Tokens bought on this website are sold by {{ provider }}, our payment provider and seller of record, who takes the payment, collects any sales tax or VAT and issues your receipt. Their checkout terms also apply to the payment; these terms cover the token and what it unlocks.</p>
+    </section>
+
+    <section id="token">
+      <h2>What a token is</h2>
+      <p>An Episode Token is a limited, personal licence to unlock one voyage in Cosmic Shore. It costs {{ et.price }} {{ et.currency }} plus any tax shown at checkout. The price at checkout is the price that applies.</p>
+      <ul>
+        <li>It is <b>not money</b>, a gift card or stored value, and has <b>no cash value</b>.</li>
+        <li>It is used <b>only inside Cosmic Shore</b>. It cannot be sold, or exchanged for money or anything else of value.</li>
+        <li>You get it as {{ et.delivery }}. An unredeemed code may be given to someone else; once redeemed, it belongs to that account.</li>
+        <li>It <b>does not expire</b>. An unredeemed or unspent token stays valid for as long as Cosmic Shore operates.</li>
+        <li>Crystals and other in-game currencies can never be turned into tokens.</li>
+      </ul>
+    </section>
+
+    <section id="presale">
+      <h2>Pre-sale</h2>
+      <p>Voyages are {{ et.voyage_status }}. A token bought now can be redeemed only once the first voyage opens, expected {{ when }}. We may change that date. While you wait:</p>
+      <ul>
+        {%- if et.refund_before_release %}
+        <li>You can ask for a <b>full refund at any time before the voyage opens</b>, for any reason.</li>
+        {%- endif %}
+        <li>If the expected date moves, we will email you, and you may keep the token or take a full refund.</li>
+        <li>If we stop developing voyages before one opens, we will refund every token in full.</li>
+      </ul>
+    </section>
+
+    <section id="voyages">
+      <h2>Voyages</h2>
+      <p>One token unlocks one voyage on your Cosmic Shore account, permanently, on every device where you sign in to that account. An unlocked voyage is a licence to play that content in Cosmic Shore; no ownership of the content or any intellectual property passes to you.</p>
+      <p>We keep improving voyages after release, which can change what is in them. If we ever retire a voyage you unlocked, we will give at least <span class="ph">NOTICE PERIOD</span> notice and offer a replacement voyage or a token.</p>
+    </section>
+
+    <section id="refunds">
+      <h2>Refunds</h2>
+      <ul>
+        {%- if et.refund_before_release %}
+        <li><b>Before the voyage opens:</b> a full refund, on request.</li>
+        {%- endif %}
+        <li><b>After it opens:</b> an unredeemed token can be refunded within {{ et.refund_after_release_days }} days of the voyage opening or of your purchase, whichever is later.</li>
+        <li><b>A redeemed token spent on a voyage</b> is used up and is not refundable, except where the law where you live gives you a right to one. <span class="ph">COUNSEL: EU/UK withdrawal-right waiver wording at checkout</span></li>
+        <li>To ask for a refund, contact us (below) with your order number. Refunds go back to the original payment method through {{ provider }}.</li>
+      </ul>
+    </section>
+
+    <section id="account">
+      <h2>Your account</h2>
+      <p>Redeemed tokens and unlocked voyages belong to the Cosmic Shore account you redeem them on. If that account is deleted at your request, or closed for a serious breach of the game&rsquo;s rules, its tokens and voyages are lost and are not refunded.</p>
+    </section>
+
+    <section id="age">
+      <h2>Age</h2>
+      <p>You must be at least {% include ph.html value=et.minimum_age label="MINIMUM AGE" %} to buy a token.</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes</h2>
+      <p>We may change the price or stop selling tokens at any time; that never affects tokens already bought. We may update these terms; material changes will be posted here with a new date, and never apply to a purchase already made.</p>
+    </section>
+
+    <section id="law">
+      <h2>Governing law</h2>
+      <p><span class="ph">COUNSEL: GOVERNING LAW, DISPUTES, CONSUMER CARVE-OUTS</span> Nothing in these terms takes away rights you have under the consumer law where you live.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Questions about a purchase, a missing code or a refund:</p>
+      {% include support-email.html %}
+      {% include support-email.html topic="support" label="Contact support" only_button=true %}
+    </section>
+  </div>
+</div>
