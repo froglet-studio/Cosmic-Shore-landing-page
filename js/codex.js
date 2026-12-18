@@ -60,6 +60,16 @@
     v.cards.forEach(function (c) { var els = c.elements || []; if (els.length && isArcade(c) && by[els[0]]) by[els[0]].push(c); });
     return by;
   }
+  // The core games (Yash's rule, 2026-12-02, game repo Docs/ArcadeRestructure/PLAN.md): one Time, one Charge and ONE
+  // Mass-Space game, then Party. A Mass card and a Space card fill the one Mass-Space slot.
+  var SLOTS = [['Time', ['Time']], ['Charge', ['Charge']], ['Mass-Space', ['Mass', 'Space']]];
+  function slotGames(by, els) { var out = []; els.forEach(function (el) { (by[el] || []).forEach(function (c) { if (out.indexOf(c) < 0) out.push(c); }); }); return out; }
+  function partyGames(v) { return v.cards.filter(function (c) { return c.party && isArcade(c); }); }
+  function inFilter(c, f) {
+    var els = c.elements || [];
+    return f === 'All' || (f === 'Arcade' && isArcade(c)) || (f === 'Arena' && !isArcade(c)) || (f === 'Party' && c.party) ||
+      (f === 'Mass-Space' && (els.indexOf('Mass') >= 0 || els.indexOf('Space') >= 0)) || els.indexOf(f) >= 0;
+  }
   function matches(v) {
     if (!query) return true;
     var hay = [v.name, crewName(v), v.key, v.description].concat(
@@ -207,12 +217,9 @@
       return h;
     }
     if (tab === 'missions') {
-      var shown = v.cards.filter(function (c) {
-        var els = c.elements || [];
-        return filt === 'All' || (filt === 'Arcade' && isArcade(c)) || (filt === 'Arena' && !isArcade(c)) || els.indexOf(filt) >= 0;
-      });
+      var shown = v.cards.filter(function (c) { return inFilter(c, filt); });
       shown.sort(function (a, b) { return (isArcade(b) - isArcade(a)) || D.elements.indexOf((a.elements || [])[0]) - D.elements.indexOf((b.elements || [])[0]); });
-      return '<div class="cx-chips" role="group" aria-label="Filter the games">' + ['All'].concat(D.elements, ['Arcade', 'Arena']).map(function (x) {
+      return '<div class="cx-chips" role="group" aria-label="Filter the games">' + ['All', 'Time', 'Charge', 'Mass-Space', 'Party', 'Arcade', 'Arena'].map(function (x) {
         return '<button type="button" data-filt="' + x + '" aria-pressed="' + (x === filt) + '">' + (D.ui['petal/' + x] ? flower(x, 5) : '') + '<span>' + x + '</span></button>';
       }).join('') + '</div>' +
         (shown.length ? '<div class="cx-games">' + shown.map(function (c) {
@@ -262,10 +269,14 @@
       '<div class="brief"><span class="hs-lab kick">' + tag + '</span><h3>' + esc(crewName(v)) + '</h3>' + (v.description ? '<p>' + esc(v.description) + '</p>' : '') +
       '<div class="cx-stats">' + stats.map(function (x) { return '<div><b>' + x[0] + '</b><small>' + x[1] + '</small></div>'; }).join('') + '</div>' +
       (v.certificate ? certBlock(v.certificate) : '') + '</div>' +
-      '<div class="egs"><span class="hs-lab">Its element games</span>' + D.elements.map(function (el) {
-        var cs = by[el];
-        return '<div class="eg' + (cs.length ? '' : ' none') + '">' + flower(el, cs.length ? 5 : 0) + '<span class="el">' + el + '</span><span class="gn">' + esc(cs.length ? cs.map(function (c) { return c.name; }).join(', ') : 'None yet') + '</span></div>';
-      }).join('') +
+      '<div class="egs"><span class="hs-lab">Its core games</span>' + SLOTS.map(function (sl) {
+        var cs = slotGames(by, sl[1]);
+        return '<div class="eg' + (cs.length ? '' : ' none') + '"><span class="fls">' + sl[1].map(function (el) { return flower(el, cs.length ? 5 : 0); }).join('') + '</span><span class="el">' + sl[0] + '</span><span class="gn">' +
+          esc(cs.length ? cs.map(function (c) { return c.name; }).join(', ') : 'None yet') + (cs.length > 1 ? '<small>' + cs.length + ' games in one slot: to merge</small>' : '') + '</span></div>';
+      }).join('') + (function () {
+        var ps = partyGames(v);
+        return '<div class="eg' + (ps.length ? '' : ' none') + '"><span class="fls"></span><span class="el">Party</span><span class="gn">' + esc(ps.length ? ps.map(function (c) { return c.name; }).join(', ') : 'None yet') + '</span></div>';
+      })() +
       (v.cards.length ? '<button type="button" class="hs-cta hs-shine" data-tab-go="missions"><span>Every game it plays</span></button>' : '') + '</div>';
     if (anim) { win.classList.remove('in'); void win.offsetWidth; win.classList.add('in'); }
 
