@@ -9,11 +9,64 @@ Deletion): the message is emailed to `CONTACT_TO` (default: Caleb and Shombith) 
 sender, so you answer from your inbox. Each message is also a row on the **Contact** sheet.
 
 **Test sign-ups** (the Windows, iPhone & iPad and Android cards: email, platform, how they heard about us):
-1. A request lands as a row on the **Requests** sheet (Status **Pending**), and Caleb and Shombith get an
-   email with **Approve** and **Decline** links.
+1. A request lands as a row on the **Requests** sheet (Status **Pending**). The tester gets a "we got your
+   request" email at once, and Caleb and Shombith get an email with **Approve** and **Decline** links.
 2. Approve opens a page with one button (so a mail scanner opening the link changes nothing). Pressing it
-   emails the tester their confirmation with that platform's instructions, and marks the row **Approved**.
+   **adds the tester in the store** (below), emails them their confirmation with that platform's steps, and
+   marks the row **Approved**. The **Store invite** column says what the store did.
 3. Or select rows on the sheet and use the **Testers** menu.
+4. Or skip the team: a platform listed in `AUTO_APPROVE` is approved the moment the request arrives, and the
+   website tells the visitor "You're in". If the store says no, the request falls back to the team's email.
+
+## Store invites: what Approve does in TestFlight and Google Play (`Invites.gs`)
+
+| Platform | What Approve does | Needs |
+|---|---|---|
+| iPhone & iPad | Adds the email to an external TestFlight group through the App Store Connect API; Apple emails the TestFlight invitation. An existing tester is added to the group and invited again. | `ASC_*` properties |
+| Android | Adds the email to a Google Group through the Cloud Identity Groups API. That group is the tester list of the Play closed test (the Play API can only list groups, not people); the confirmation email carries the Play opt-in link. | `PLAY_TESTER_GROUP`, the Cloud project below |
+| Windows | No store API: emails `INSTRUCTIONS_WINDOWS` (for example the Steam playtest link). | nothing new |
+
+A platform that is not set up behaves as before (the email with `INSTRUCTIONS_*`). If the store refuses, the
+tester is sent nothing, the row stays **Pending** with the reason under **Store invite**, and Approve can be
+pressed again once it is fixed. **Testers > Check store invite setup** tests both without inviting anyone.
+
+**TestFlight, once:**
+1. App Store Connect > **Users and Access > Integrations > App Store Connect API** > Team Keys > **+**.
+   Name it "Website tester invites", access **App Manager**. Download the `.p8` (only once!). Note the
+   **Key ID** and the **Issuer ID** at the top of the page.
+2. TestFlight > your app > make (or pick) an **external** group, e.g. "Website testers", and add a build
+   that passed Beta App Review. (Apple sends invitations only once the group has a reviewed build.)
+3. Script properties: `ASC_ISSUER_ID`, `ASC_KEY_ID`, `ASC_PRIVATE_KEY` (open the .p8 in a text editor and
+   paste all of it). Run **Testers > Check store invite setup**: it lists the groups with their ids. Copy
+   the external group's id into `ASC_BETA_GROUP_ID`.
+
+**Google Play, once:**
+1. Google Groups (groups.google.com, as a froglet.studio account): **Create group**, e.g.
+   `cosmicshore-testers@froglet.studio`. The account that deploys this script must be its **Owner** or
+   **Manager**. In the group's settings, allow **members outside your organisation** (and in the Admin
+   console, Apps > Google Workspace > Groups for Business, let owners allow external members: testers use
+   Gmail addresses).
+2. Play Console > Cosmic Shore > **Test and release > Testing > Closed testing** > your track > **Testers** >
+   **Google Groups**: add the group's email. Save. (Internal testing takes only email lists, so use a
+   closed track.)
+3. Cloud project, because the script calls the Cloud Identity Groups API: in console.cloud.google.com make a
+   project (or use Froglet's), **enable "Cloud Identity API"**, and set up the OAuth consent screen as
+   **Internal**. Copy the project **number**. In Apps Script: **Project Settings > Google Cloud Platform
+   project > Change project**, paste the number.
+4. In Apps Script, **Project Settings > Show "appsscript.json" manifest file in editor**, and replace it with
+   this folder's `appsscript.json` (it asks for the Groups permission).
+5. Script properties: `PLAY_TESTER_GROUP` = the group's email (and `PLAY_PACKAGE` only if it is not
+   `com.FrogletGames.CosmicShore`). Run **Testers > Check store invite setup**, authorise, and check it finds
+   the group.
+
+**Turning on auto-approve:** set `AUTO_APPROVE` to `ios,android` (or one of them). Leave it empty to keep
+deciding each request by hand. `ACK_EMAIL` = `off` stops the "we got your request" email.
+
+**After changing the script:** copy `Code.gs`, `Invites.gs` and `appsscript.json` into the Apps Script project,
+then **Deploy > Manage deployments > Edit > Version: New version** (the URL stays the same).
+
+**Tests:** `node tools/site-forms/test.js` runs both files against stand-ins for Google's services and fake
+store answers, and checks the App Store Connect token signature with Node's own crypto.
 
 Until it is set up, both forms show a "not open yet / didn't send" message: the site has nothing else that
 can send email.
@@ -21,7 +74,8 @@ can send email.
 ## Setup (about 10 minutes, once)
 
 1. In Google Drive (signed in to your froglet.studio account) create a Google Sheet, e.g. "Cosmic Shore testers".
-2. **Extensions > Apps Script**. Replace `Code.gs` with this folder's `Code.gs`. Save.
+2. **Extensions > Apps Script**. Replace `Code.gs` with this folder's `Code.gs`, add a script file named
+   `Invites` with `Invites.gs`, and replace the manifest with `appsscript.json` (step 4 of Google Play below). Save.
 3. **Project Settings (gear) > Script properties**, add:
    | Property | Value |
    |---|---|

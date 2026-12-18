@@ -10,9 +10,14 @@
  *
  * Test sign-ups (kind: "tester", the default):
  *   site form  --POST JSON-->  doPost  -> a row on the "Requests" sheet (Status: Pending)
+ *                                      -> "we got your request" to the tester
  *                                      -> an email to NOTIFY_TO with Approve / Decline links
  *   Approve link -> doGet (a confirm page; a link scanner opening it changes nothing)
- *                -> its button POSTs back -> doPost -> confirmation email to the tester, row Approved
+ *                -> its button POSTs back -> doPost -> decide_:
+ *                   the store invite (Invites.gs: TestFlight group, Play tester group), then the
+ *                   confirmation email to the tester, row Approved. If the store says no, the row stays
+ *                   Pending with the reason in "Store invite", and Approve can be pressed again.
+ *   A platform listed in AUTO_APPROVE skips the team: the request is approved as it arrives.
  *
  * The sheet's "Testers" menu approves or declines the selected rows too.
  *
@@ -21,14 +26,17 @@
  *   NOTIFY_TO            who reviews requests (default caleb@froglet.studio,shombith@froglet.studio).
  *   CONTACT_TO           who gets contact-form messages (default: NOTIFY_TO).
  *   REPLY_TO             the reply-to on the tester's confirmation email (default: the first NOTIFY_TO).
+ *   AUTO_APPROVE         platforms approved as soon as they ask, e.g. "ios,android" (default: none, the team decides).
+ *   ACK_EMAIL            "off" stops the "we got your request" email (default: on).
+ *   ASC_* / PLAY_*       the store invites: Invites.gs.
  *   INSTRUCTIONS_WINDOWS / INSTRUCTIONS_IOS / INSTRUCTIONS_ANDROID
  *                        what the approved tester is told for that platform (a link, a code, steps).
  *                        Plain text; blank lines become paragraphs. Empty: a "we'll send it shortly" line.
  */
 
 var SHEET = 'Requests';
-var HEADERS = ['Received', 'Email', 'Platform', 'Heard about us', 'Details', 'Status', 'Decided', 'Id'];
-var COL = { received: 1, email: 2, platform: 3, heard: 4, details: 5, status: 6, decided: 7, id: 8 };
+var HEADERS = ['Received', 'Email', 'Platform', 'Heard about us', 'Details', 'Status', 'Decided', 'Id', 'Store invite'];
+var COL = { received: 1, email: 2, platform: 3, heard: 4, details: 5, status: 6, decided: 7, id: 8, invite: 9 };
 var PLATFORMS = { windows: 'Windows PC', ios: 'iPhone & iPad', android: 'Android' };
 var DEFAULT_NOTIFY = 'caleb@froglet.studio,shombith@froglet.studio';
 var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -51,6 +59,8 @@ function sheet_(name, headers) {
     sh.appendRow(headers);
     sh.setFrozenRows(1);
     sh.getRange(1, 1, 1, headers.length).setFontWeight('bold');
+  } else if (sh.getLastColumn() < headers.length) {        // a sheet made before a column was added
+    sh.getRange(1, 1, 1, headers.length).setValues([headers]).setFontWeight('bold');
   }
   return sh;
 }
@@ -106,6 +116,9 @@ function doPost(e) {
   var key = 'rq:' + Utilities.base64EncodeWebSafe(email + '|' + platform);
   if (cache.get(key)) return json_({ ok: true });
 
+  var id = Utilities.getUuid();
+  var heard = cell_(data.heard);
+  var details = cell_(data.heard_other);
   var lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
@@ -121,16 +134,26 @@ function doPost(e) {
         }
       }
     }
-    var id = Utilities.getUuid();
-    var heard = cell_(data.heard);
-    var details = cell_(data.heard_other);
-    sh.appendRow([new Date(), cell_(email), PLATFORMS[platform], heard, details, 'Pending', '', id]);
+    sh.appendRow([new Date(), cell_(email), PLATFORMS[platform], heard, details, 'Pending', '', id, '']);
     cache.put(key, '1', 600);
-    notify_(id, email, platform, heard, details);
   } finally {
     lock.releaseLock();
   }
+
+  // Approved as it arrives: the store invite and the confirmation go out now, and the site says so.
+  if (autoApprove_(platform)) {
+    var result = decide_(id, 'approve');
+    if (result.title === 'Approved') return json_({ ok: true, approved: true, platform: platform });
+    notify_(id, email, platform, heard, details, result.message);  // the store said no: the team decides
+  } else {
+    notify_(id, email, platform, heard, details);
+  }
+  acknowledge_(email, platform);
   return json_({ ok: true });
+}
+
+function autoApprove_(platform) {
+  return prop_('AUTO_APPROVE').toLowerCase().split(/[\s,]+/).indexOf(platform) >= 0;
 }
 
 // ---------------------------------------------------------------- the contact form
@@ -181,7 +204,24 @@ function contact_(data) {
 
 // ---------------------------------------------------------------- test sign-ups
 
-function notify_(id, email, platform, heard, details) {
+/** "We got your request": the tester hears back at once, not only when someone gets to the inbox. */
+function acknowledge_(email, platform) {
+  if (prop_('ACK_EMAIL').toLowerCase() === 'off') return;
+  var label = PLATFORMS[platform];
+  MailApp.sendEmail({
+    to: email,
+    subject: 'We got your request to test Cosmic Shore',
+    htmlBody: '<p>Hi,</p><p>Thanks for asking to test Cosmic Shore on <b>' + esc_(label) + '</b>. Your request is in, ' +
+              'and we\'ll email you here as soon as you\'re approved, usually within a day or two.</p>' +
+              '<p>Questions? Just reply to this email.</p><p>See you in the HyperSea,<br>The Froglet team</p>',
+    body: 'Thanks for asking to test Cosmic Shore on ' + label + '. Your request is in, and we\'ll email you here as ' +
+          'soon as you\'re approved, usually within a day or two.\n\nQuestions? Just reply to this email.\n\nThe Froglet team',
+    replyTo: prop_('REPLY_TO', prop_('NOTIFY_TO', DEFAULT_NOTIFY).split(',')[0].trim()),
+    name: 'Cosmic Shore'
+  });
+}
+
+function notify_(id, email, platform, heard, details, autoFailed) {
   var url = ScriptApp.getService().getUrl();
   var link = function (action) {
     return url + '?action=' + action + '&id=' + encodeURIComponent(id) + '&sig=' + sign_(action, id);
@@ -189,9 +229,10 @@ function notify_(id, email, platform, heard, details) {
   var sheetUrl = SpreadsheetApp.getActiveSpreadsheet().getUrl();
   var label = PLATFORMS[platform];
   var html =
+    (autoFailed ? '<p style="color:#b00"><b>Auto-approve failed:</b> ' + autoFailed + '</p>' : '') +
     '<p><b>' + esc_(email) + '</b> asked to test Cosmic Shore on <b>' + esc_(label) + '</b>.</p>' +
     '<p>How they heard about us: ' + esc_(heard) + (details ? ' (' + esc_(details) + ')' : '') + '</p>' +
-    '<p><a href="' + link('approve') + '">Approve</a> (emails them the ' + esc_(label) + ' instructions)' +
+    '<p><a href="' + link('approve') + '">Approve</a> (' + esc_(approveDoes_(platform)) + ')' +
     ' &nbsp;&middot;&nbsp; <a href="' + link('decline') + '">Decline</a> (no email is sent)</p>' +
     '<p><a href="' + sheetUrl + '">All requests</a></p>';
   MailApp.sendEmail({
@@ -222,7 +263,7 @@ function doGet(e) {
   var verb = p.action === 'approve' ? 'Approve' : 'Decline';
   var body =
     '<p>' + verb + ' <b>' + esc_(email) + '</b> for <b>' + esc_(r[COL.platform - 1]) + '</b>?</p>' +
-    (p.action === 'approve' ? '<p>They will get the confirmation email with the test instructions.</p>'
+    (p.action === 'approve' ? '<p>This ' + esc_(approveDoes_(platformKey_(r[COL.platform - 1]))) + '.</p>'
                             : '<p>No email is sent to them.</p>') +
     '<form method="post" action="' + esc_(ScriptApp.getService().getUrl()) + '" target="_top">' +
     '<input type="hidden" name="action" value="' + p.action + '">' +
@@ -246,6 +287,17 @@ function page_(title, bodyHtml) {
 
 // ---------------------------------------------------------------- deciding
 
+function platformKey_(label) {
+  return Object.keys(PLATFORMS).filter(function (k) { return PLATFORMS[k] === label; })[0];
+}
+
+/** What pressing Approve does for this platform, as the team reads it. */
+function approveDoes_(platform) {
+  if (platform === 'ios' && ascConfigured_()) return 'adds them to the TestFlight group, so Apple emails the invite, and emails them the steps';
+  if (platform === 'android' && prop_('PLAY_TESTER_GROUP')) return 'adds them to the Play tester group and emails them the opt-in link';
+  return 'emails them the ' + PLATFORMS[platform] + ' instructions';
+}
+
 function decide_(id, action) {
   var lock = LockService.getScriptLock();
   lock.waitLock(10000);
@@ -258,26 +310,40 @@ function decide_(id, action) {
     var status = r[COL.status - 1];
     if (status !== 'Pending')
       return { title: 'Already ' + String(status).toLowerCase(), message: esc_(email) + ' was already ' + String(status).toLowerCase() + '.' };
+    var note = '';
     if (action === 'approve') {
-      var key = Object.keys(PLATFORMS).filter(function (k) { return PLATFORMS[k] === r[COL.platform - 1]; })[0];
-      sendConfirmation_(email, key);
+      var key = platformKey_(r[COL.platform - 1]);
+      var invite;
+      try {
+        invite = storeInvite_(email, key);
+      } catch (err) {
+        // The store said no: nothing goes to the tester, the row stays Pending, and Approve can be pressed again.
+        sh.getRange(row, COL.invite).setValue(cell_('Failed ' + new Date().toISOString().slice(0, 16) + ': ' + err.message, 500));
+        return { title: 'Store invite failed', message: esc_(email) + ' was not added: ' + esc_(err.message) +
+                 '<br>Nothing was sent to them and the request is still pending. Fix the setup (README.md, ' +
+                 '"Store invites"), then press Approve again.' };
+      }
+      sendConfirmation_(email, key, invite);
       sh.getRange(row, COL.status).setValue('Approved');
+      sh.getRange(row, COL.invite).setValue(invite.note);
+      note = invite.done ? ' ' + esc_(invite.note) + '.' : '';
     } else {
       sh.getRange(row, COL.status).setValue('Declined');
     }
     sh.getRange(row, COL.decided).setValue(new Date());
     return action === 'approve'
-      ? { title: 'Approved', message: 'The confirmation email went to ' + esc_(email) + '.' }
+      ? { title: 'Approved', message: 'The confirmation email went to ' + esc_(email) + '.' + note }
       : { title: 'Declined', message: esc_(email) + ' was declined. No email was sent.' };
   } finally {
     lock.releaseLock();
   }
 }
 
-function sendConfirmation_(email, platform) {
+function sendConfirmation_(email, platform, invite) {
   var label = PLATFORMS[platform];
-  var steps = prop_('INSTRUCTIONS_' + String(platform).toUpperCase()) ||
-              'We\'ll send your ' + label + ' build or invitation in a separate email shortly.';
+  var steps = [invite && invite.done ? inviteSteps_(platform) : '', prop_('INSTRUCTIONS_' + String(platform).toUpperCase())]
+    .filter(String).join('\n\n') ||
+    'We\'ll send your ' + label + ' build or invitation in a separate email shortly.';
   var paragraphs = steps.split(/\n\s*\n/).map(function (p) {
     return '<p>' + esc_(p).replace(/\n/g, '<br>').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1">$1</a>') + '</p>';
   }).join('');
@@ -300,6 +366,8 @@ function onOpen() {
   SpreadsheetApp.getUi().createMenu('Testers')
     .addItem('Approve selected rows (sends the confirmation email)', 'approveSelected')
     .addItem('Decline selected rows', 'declineSelected')
+    .addSeparator()
+    .addItem('Check store invite setup (TestFlight, Google Play)', 'checkInviteSetup')
     .addToUi();
 }
 
@@ -310,13 +378,17 @@ function decideSelected_(action) {
   var sh = SpreadsheetApp.getActiveSheet();
   if (sh.getName() !== SHEET) { SpreadsheetApp.getUi().alert('Select rows on the "' + SHEET + '" sheet.'); return; }
   var range = sh.getActiveRange();
-  var done = 0, skipped = 0;
+  var done = 0, skipped = 0, failed = [];
   for (var row = Math.max(2, range.getRow()); row <= range.getLastRow(); row++) {
     var id = String(sh.getRange(row, COL.id).getValue());
     if (!id) continue;
     var res = decide_(id, action);
-    if (res.title === 'Approved' || res.title === 'Declined') done++; else skipped++;
+    if (res.title === 'Approved' || res.title === 'Declined') done++;
+    else if (res.title === 'Store invite failed') failed.push(String(sh.getRange(row, COL.email).getValue()));
+    else skipped++;
   }
   SpreadsheetApp.getUi().alert((action === 'approve' ? 'Approved ' : 'Declined ') + done +
-                               (skipped ? '; ' + skipped + ' were already decided.' : '.'));
+                               (skipped ? '; ' + skipped + ' were already decided' : '') +
+                               (failed.length ? '; the store invite failed for ' + failed.join(', ') +
+                                ' (see the Store invite column; they are still pending)' : '') + '.');
 }

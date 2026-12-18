@@ -1,8 +1,8 @@
 {%- comment -%}
   The test sign-up form, opened by any [data-tester-platform] button (the launch-pad cards).
   It posts to _data/forms.yml's endpoint (a Google Apps Script web app, tools/site-forms/), which
-  records the request and emails the team; they approve it, and the script emails the tester a
-  confirmation.
+  records the request, tells the tester it arrived and emails the team; approving adds the tester in
+  TestFlight or Google Play and emails the steps. A platform set to auto-approve answers "approved" at once.
 {%- endcomment -%}
 {%- assign t = site.data.testers -%}
 <dialog class="tester-dialog" id="tester-dialog" aria-labelledby="tester-title"
@@ -17,14 +17,15 @@
       <fieldset class="tester-platforms">
         <legend>Platform</legend>
         {%- for p in t.platforms %}
-        <label class="tester-choice"><input type="radio" name="platform" value="{{ p.key }}" required{% if forloop.first %} checked{% endif %}><span>{{ p.label }}</span></label>
+        <label class="tester-choice"><input type="radio" name="platform" value="{{ p.key }}" data-hint="{{ p.hint | escape }}" data-approved="{{ p.approved | escape }}" required{% if forloop.first %} checked{% endif %}><span>{{ p.label }}</span></label>
         {%- endfor %}
       </fieldset>
 
       <label class="tester-field">
         <span>Email</span>
-        <input type="email" name="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+        <input type="email" name="email" autocomplete="email" required maxlength="254" placeholder="you@example.com" aria-describedby="tester-hint">
       </label>
+      <p class="tester-note tester-hint" id="tester-hint" data-tester-hint hidden></p>
 
       <label class="tester-field">
         <span>How did you hear about us?</span>
@@ -49,7 +50,15 @@
     <div class="tester-step" data-step="done" hidden>
       <span class="section-label">Request Sent</span>
       <h2>You&rsquo;re on the <span class="gradient-text">List</span></h2>
-      <p>Thanks! We&rsquo;ll review your request and email <strong data-tester-email></strong> when you&rsquo;re in.</p>
+      <p>Thanks! We emailed <strong data-tester-email></strong> to say it arrived, and we&rsquo;ll email again as soon as you&rsquo;re in.</p>
+      <div class="card-actions"><button type="button" class="btn-ghost" data-tester-close>Close</button></div>
+    </div>
+
+    <div class="tester-step" data-step="approved" hidden>
+      <span class="section-label">Approved</span>
+      <h2>You&rsquo;re <span class="gradient-text">In</span></h2>
+      <p data-tester-approved></p>
+      <p class="tester-note">Sent to <strong data-tester-email></strong>. Nothing there in ten minutes? Check spam, or write to us from <a href="/support">Support</a>.</p>
       <div class="card-actions"><button type="button" class="btn-ghost" data-tester-close>Close</button></div>
     </div>
   </form>
