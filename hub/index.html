@@ -13,9 +13,9 @@ permalink: /hub/
   <div class="card-grid">
     <article class="glass-card">
       <h3>Windows</h3>
-      <p>For Windows 10 and 11 (64-bit). A {{ hub.windows_size_mb }}&nbsp;MB installer.</p>
+      <p>For Windows 10 and 11 (64-bit). A <span id="hubWinSize">{{ hub.windows_size_mb }}</span>&nbsp;MB installer.</p>
       {%- if hub.windows_exe != "" %}
-      <p class="ss-version">Version {{ hub.version }}{% unless hub.signed %} &middot; early build, not code-signed yet{% endunless %}</p>
+      <p class="ss-version">Version <span id="hubWinVersion">{{ hub.version }}</span>{% unless hub.signed %} &middot; early build, not code-signed yet{% endunless %}</p>
       <div class="card-actions" id="hubWinActions" data-release="{{ hub.release_api }}">
         <div class="btn-glow-wrap"><a href="{{ hub.windows_exe }}" id="hubWinDownload">Download for Windows</a></div>
         {%- unless hub.signed %}
@@ -46,6 +46,8 @@ permalink: /hub/
 (() => {
   // Until froglet-tools' first public build reaches the hub-latest release, the download would 404: ask GitHub, and
   // show "Coming soon" only when it answers that the release is not there. Any other answer keeps the button.
+  // When the release is there, its title ("Froglet Hub 0.1.N", written by froglet-tools' Hub release on every run) and
+  // the installer's size replace the numbers in _data/hub.yml, so a new Hub needs no site edit.
   const box = document.getElementById('hubWinActions');
   if (!box || !box.dataset.release) return;
   fetch(box.dataset.release, { headers: { Accept: 'application/vnd.github+json' } })
@@ -54,8 +56,12 @@ permalink: /hub/
       return r.ok ? r.json() : null;
     })
     .then((rel) => {
-      const has = rel && !rel.missing && (rel.assets || []).some((a) => a.name === 'Froglet-Hub-Setup.exe');
-      if (rel && (rel.missing || !has)) box.innerHTML = '<span class="ss-soon">Coming soon</span>';
+      const exe = rel && !rel.missing && (rel.assets || []).find((a) => a.name === 'Froglet-Hub-Setup.exe');
+      if (rel && !exe) { box.innerHTML = '<span class="ss-soon">Coming soon</span>'; return; }
+      if (!exe) return;
+      const v = /\b(\d+\.\d+\.\d+)\b/.exec(String(rel.name || ''));
+      if (v) document.getElementById('hubWinVersion').textContent = v[1];
+      if (exe.size > 0) document.getElementById('hubWinSize').textContent = (exe.size / 1048576).toFixed(1);
     })
     .catch(() => {});
 })();
