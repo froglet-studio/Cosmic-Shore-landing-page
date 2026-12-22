@@ -1,10 +1,11 @@
 {%- comment -%}
   The contact form, opened by any [data-contact-topic] button (Support, Report a Player, Report a Bug,
-  Delete My Data). It posts to _data/forms.yml's endpoint (a Google Apps Script web app,
-  tools/site-forms/), which emails the message to the team with Reply going to the sender. Nothing
-  opens the visitor's email app.
+  Delete My Data). It posts to _data/forms.yml's contact_server (Froglet's own server; the team reads
+  the messages on the Froglet Hub's Support page). If that can't be reached it posts to `endpoint` (the
+  Google Apps Script, tools/site-forms/), which emails the team. Nothing opens the visitor's email app.
 {%- endcomment -%}
 <dialog class="tester-dialog" id="contact-dialog" aria-labelledby="contact-title"
+        data-server="{{ site.data.forms.contact_server }}"
         data-endpoint="{{ site.data.forms.endpoint }}" data-support="{{ site.data.legal.support_email }}">
   <form class="tester-form" id="contact-form" method="dialog" novalidate>
     <button type="button" class="tester-close" data-contact-close aria-label="Close">&times;</button>
