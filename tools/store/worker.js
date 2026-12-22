@@ -393,14 +393,17 @@ async function withdraw(body, env, ctx) {
     ]));
   }
   if (order || recent.n < 20) {         // a flood of made-up requests is kept in the table without filling the inbox
-    mails.push(sendEmail(env, `withdraw-team-${id}-${now}`, setting(env, 'SUPPORT_EMAIL'),
-      order ? `Refund needed: ${id}` : `Withdrawal with no matching order: ${id}`, [
-        order ? `A buyer withdrew. Refund this payment in full in Stripe: ${order.payment_intent}` : 'The order number and email do not match an order. Please find the purchase and reply to them.',
-        `Order ${id}, ${name}, ${email}, received ${when}.`,
-        'EU law gives us 14 days to pay it back. Stripe may refund it for us if we take more than 48 hours to answer.',
-      ]));
+    const subject = order ? `Refund needed: ${id}` : `Withdrawal with no matching order: ${id}`;
+    const parts = [
+      order ? `A buyer withdrew. Refund this payment in full in Stripe: ${order.payment_intent}` : 'The order number and email do not match an order. Please find the purchase and reply to them.',
+      `Order ${id}, ${name}, ${email}, received ${when}.`,
+      'EU law gives us 14 days to pay it back. Stripe may refund it for us if we take more than 48 hours to answer.',
+    ];
+    // Two ways to the team, so a refund does not wait on one of them being broken.
+    mails.push(tellSupport(env, email, [subject, ...parts].join('\n\n')),
+      sendEmail(env, `withdraw-team-${id}-${now}`, setting(env, 'SUPPORT_EMAIL'), subject, parts));
   }
-  ctx.waitUntil(Promise.all([...mails.map((m) => m.catch((err) => console.error('withdrawal email', err.message))), flushOutbox(env)]));
+  ctx.waitUntil(Promise.all([...mails.map((m) => m.catch((err) => console.error('withdrawal message', err.message))), flushOutbox(env)]));
   return answer;
 }
 
@@ -469,6 +472,19 @@ async function sendEmail(env, once, to, subject, parts) {
     body: JSON.stringify({ from: setting(env, 'STORE_FROM'), to: [to], reply_to: setting(env, 'SUPPORT_EMAIL'), subject, text, html }),
   });
   if (!r.ok) throw new Error(`email not sent: ${r.status}`);
+}
+
+// The Froglet Hub's Support page, through the same door as the website's contact form (froglet-tools,
+// atlas/web/server/src/support.js). It takes messages only from the website, so this one says it is from there.
+async function tellSupport(env, email, message) {
+  const url = setting(env, 'SUPPORT_URL');
+  if (!url) return;
+  const r = await fetch(url, {
+    method: 'POST',
+    headers: { Origin: setting(env, 'SITE_URL').replace(/\/+$/, ''), 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email, topic: 'support', message, page: '/store/withdraw/' }),
+  });
+  if (!r.ok) throw new Error(`support message not sent: ${r.status}`);
 }
 
 async function sendOrderEmail(id, env) {

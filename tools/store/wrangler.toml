@@ -3,6 +3,7 @@
 name = "cosmic-shore-store"
 main = "worker.js"
 compatibility_date = "2026-12-01"
+compatibility_flags = ["global_fetch_strictly_public"]   # lets it reach SUPPORT_URL, another Worker of ours
 
 [vars]
 SALES_OPEN = "no"           # "yes" lets the Worker open checkouts
@@ -13,6 +14,7 @@ PRICE_TWELVE = ""
 PRICE_LIFETIME = ""
 STORE_FROM = "Cosmic Shore <orders@froglet.games>"
 SUPPORT_EMAIL = "support@froglet.games"
+SUPPORT_URL = "https://froglet-atlas.bitter-dew-611f.workers.dev/api/support/send"   # the Hub's Support page
 BUILD_KEY = ""              # the PC build's name in the bucket, e.g. "CosmicShore-Windows-0.9.1.zip"
 ANALYTICS_URL = "https://analytics.130-210-34-146.sslip.io"
 ANALYTICS_KEY = "fa_in_public_website_LkwWYDJyWi7dg0pNIMJj60nsibBzRxvn"

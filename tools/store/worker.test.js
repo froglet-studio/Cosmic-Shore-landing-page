@@ -10,7 +10,7 @@ import worker from './worker.js';
 const SITE = 'https://www.froglet.games';
 const API = 'https://store.example';
 const SESSION = 'cs_test_a1b2c3d4e5f6g7';
-let env, db, stripeState, mails, sales, down, waiting;
+let env, db, stripeState, mails, sales, helped, down, waiting;
 
 function d1(sqlite) {
   const statement = (sql, args = []) => ({
@@ -46,16 +46,17 @@ const paid = (over = {}) => ({ id: SESSION, created: 1797900000, livemode: true,
 beforeEach(() => {
   db = new DatabaseSync(':memory:');
   db.exec(readFileSync(new URL('./schema.sql', import.meta.url), 'utf8'));
-  mails = []; sales = []; down = {}; waiting = [];
+  mails = []; sales = []; helped = []; down = {}; waiting = [];
   stripeState = { price: { active: true, unit_amount: 250, currency: 'usd' }, session: paid(), created: null };
   env = { DB: d1(db), BUILDS: r2, STRIPE_SECRET_KEY: 'sk_live_x', STRIPE_WEBHOOK_SECRET: 'whsec', PRICE_ONE: 'price_1', PRICE_TWELVE: 'price_12',
     PRICE_LIFETIME: 'price_l', ORDER_SECRET: 'order-secret', ADMIN_KEY: 'a'.repeat(32), SITE_URL: SITE, ALLOWED_ORIGIN: `${SITE},https://*.preview.pages.dev`,
-    RESEND_API_KEY: 're', STORE_FROM: 'orders@froglet.games', SUPPORT_EMAIL: 'support@froglet.games', BUILD_KEY: r2.about.key,
+    RESEND_API_KEY: 're', STORE_FROM: 'orders@froglet.games', SUPPORT_EMAIL: 'support@froglet.games', SUPPORT_URL: 'https://support.example/send', BUILD_KEY: r2.about.key,
     ANALYTICS_URL: 'https://analytics.example', ANALYTICS_KEY: 'pub', ANALYTICS_SIGNING_SECRET: 'sign', SALES_OPEN: 'yes' };
   globalThis.fetch = async (url, init = {}) => {
     const u = new URL(url);
     if (down[u.hostname]) return new Response('{}', { status: 503 });
     if (u.hostname === 'api.resend.com') { mails.push(JSON.parse(init.body)); return Response.json({}); }
+    if (u.hostname === 'support.example') { helped.push({ origin: init.headers.Origin, ...JSON.parse(init.body) }); return Response.json({ ok: true }); }
     if (u.hostname === 'analytics.example') { sales.push(...JSON.parse(init.body).batch); return Response.json({}); }
     if (u.pathname.startsWith('/v1/prices/')) return Response.json(stripeState.price);
     if (u.pathname === '/v1/checkout/sessions') {
@@ -296,4 +297,26 @@ test('codes cannot be made without the key', async () => {
   env.ADMIN_KEY = '';
   assert.equal((await admin({ do: 'make' }, '')).status, 403);
   assert.equal(db.prepare('SELECT COUNT(*) n FROM codes').get().n, 0);
+});
+
+test('a refund request reaches the team by either way when the other is down', async () => {
+  const k = await key();
+  const { id } = orders()[0];
+  await post('/withdraw', { name: 'A', order: 'CS-0000000000', email: 'x@example.com' });
+  assert.equal(helped.length, 1);
+  down['api.resend.com'] = true;
+  await post('/withdraw', { name: 'A', order: id, email: 'buyer@example.com' });
+  assert.equal(helped.length, 2);
+  assert.equal(helped[1].origin, SITE);
+  assert.equal(helped[1].email, 'buyer@example.com');
+  assert.match(helped[1].message, /Refund needed[\s\S]*pi_1/);
+  assert.ok((await order(k)).withdrawn_ms);
+});
+
+test('a refund request is still emailed when the support page is down', async () => {
+  await key();
+  down['support.example'] = true;
+  const r = await post('/withdraw', { name: 'A', order: orders()[0].id, email: 'buyer@example.com' });
+  assert.equal(r.status, 200);
+  assert.ok(mails.some((m) => /Refund needed/.test(m.subject)));
 });

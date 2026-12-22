@@ -49,7 +49,8 @@ with live keys.
   grants free tokens. Zip it, upload it to the bucket under a new name, set `BUILD_KEY` to that name and deploy. Buyers'
   order pages offer it at once. Files over about 300 MB are too big for Wrangler and the dashboard: use `rclone` with an
   R2 API token. A `version` metadata entry on the file is shown to buyers; without one they see the file name.
-- **A refund or withdrawal.** support@froglet.games gets an email with the Stripe payment. Refund it **in full** in the
+- **A refund or withdrawal.** It shows on the Froglet Hub's Support page, and
+  support@froglet.games gets an email, both with the Stripe payment. Refund it **in full** in the
   Stripe dashboard; the code and download turn off by themselves. Stripe may refund a buyer without asking us if we take
   more than 48 hours to answer.
 - **Finding an order** for someone who lost their email:
