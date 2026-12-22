@@ -1,0 +1,37 @@
+---
+title: Game codes — Froglet team
+description: Private page for the Froglet team.
+image: /assets/hypersea/galaxy.webp
+permalink: /store/codes/
+nav: store
+robots: noindex, nofollow
+sitemap: false
+no_google: true
+no_traffic: true
+scripts: [/js/store-codes.js]
+---
+{%- comment -%} The team's private page: codes for people who did not buy. Nothing works without the ADMIN_KEY (tools/store/README.md). {%- endcomment -%}
+{%- assign url = site.data.store.codes_url -%}
+{% include page-hero.html cls="short" image=page.image label="Froglet team" title='Game <span class="gradient-text">codes</span>' lede="Make a code for a new player, or replace the team password. Buyers get theirs from the store." %}
+
+<section class="hs-sec first" id="codes" data-worker="{{ url }}">
+  {%- if url == "" %}
+  <p>The code service is not set up yet. The steps are in <code>tools/store/README.md</code>.</p>
+  {%- else %}
+  <form class="tester-form st-withdraw" data-key-form novalidate>
+    <label class="tester-field"><span>Team key</span><input type="password" name="key" autocomplete="current-password" required></label>
+    <button type="submit" class="hs-cta"><span>Open</span></button>
+  </form>
+  <p class="tester-error" role="alert" data-codes-error hidden></p>
+  <div data-codes-main hidden>
+    <form class="tester-form st-make" data-make-form novalidate>
+      <label class="tester-field"><span>Who is it for?</span><input name="note" maxlength="120" placeholder="Discord testers, December"></label>
+      <label class="tester-field"><span>How many</span><input name="count" type="number" min="1" max="50" value="1"></label>
+      <button type="submit" class="hs-cta" value="guest"><span>Make player codes</span></button>
+      <button type="submit" class="hs-gh" value="team"><span>Make a team password</span></button>
+    </form>
+    <div class="st-order" data-made hidden><h2>New codes</h2><pre data-made-list></pre><button type="button" class="hs-gh" data-copy=""><span>Copy</span></button></div>
+    <div class="table-wrap st-list"><table class="data-table"><thead><tr><th>Code</th><th>For</th><th>Kind</th><th>Players</th><th>Made</th><th></th></tr></thead><tbody data-codes-rows></tbody></table></div>
+  </div>
+  {%- endif %}
+</section>

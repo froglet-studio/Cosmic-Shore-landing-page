@@ -21,6 +21,7 @@ image: /assets/images/Image%20Sequence_029_0001.jpg
     <a href="#who">Who we are</a>
     <a href="#collect">What we collect</a>
     <a href="#consent">Analytics and your consent</a>
+    <a href="#store">Store purchases</a>
     <a href="#children">Children</a>
     <a href="#use">How we use it</a>
     <a href="#share">Who handles it</a>
@@ -71,7 +72,7 @@ image: /assets/images/Image%20Sequence_029_0001.jpg
         </table>
       </div>
       <p>The game also keeps some data <strong>on your device</strong>: your settings, your consent and age answers, a copy of your saved progress, and any analytics waiting to be sent.</p>
-      <p>We do <strong>not</strong> collect your precise location, contacts, photos, camera or microphone, and the game has no voice or text chat, no ads and no in-app purchases.</p>
+      <p>We do <strong>not</strong> collect your precise location, contacts, photos, camera or microphone, and the game has no voice or text chat, no ads and no in-app purchases. Purchases happen only on this website (see <a href="#store">Store purchases</a>).</p>
     </section>
 
     <section id="consent">
@@ -95,6 +96,13 @@ image: /assets/images/Image%20Sequence_029_0001.jpg
       <p>When you send a message with the contact form on the <a href="/support">Support</a> or <a href="/delete-my-data">Delete My Data</a> page, we receive your email address, the topic you picked and your message. We use them only to answer you and to act on what you asked. They are stored the same way, and kept as long as other support messages.</p>
     </section>
 
+    <section id="store">
+      <h2>Store purchases</h2>
+      <p>When you buy from our <a href="/store/">store</a>, you pay on Stripe&rsquo;s page. {{ site.data.store.seller }}, is the seller and handles your payment details, billing address and tax under its own privacy policy. We never see your card.</p>
+      <p>Stripe tells us, and we keep with your order: your email address, your country, what you bought, the amount, and the date. We add your code, which version of the store terms you agreed to, whether you downloaded the PC game, the player IDs that opened the game with your code, and any withdrawal you send us with the name you give. We use them to deliver what you bought, answer you, refund you and keep our accounts.</p>
+      <p>If you let us count your visit, we mark it with what was bought and the price, so we know which links lead to sales. That record holds a scrambled reference instead of your name, email or order number.</p>
+    </section>
+
     <section id="children">
       <h2>Children</h2>
       <p>Cosmic Shore is not directed at children under 13. Players who tell us they&rsquo;re under 13 never send gameplay analytics or crash reports.</p>
@@ -111,6 +119,8 @@ image: /assets/images/Image%20Sequence_029_0001.jpg
             <tr><td>Multiplayer, friends, parties, leaderboards</td><td>Display name, avatar, friends, connection data, leaderboard times</td><td>Contract</td></tr>
             <tr><td>Improve the game</td><td>Gameplay analytics</td><td>Consent</td></tr>
             <tr><td>Fix crashes and bugs</td><td>Crash reports</td><td>Consent</td></tr>
+            <tr><td>Deliver, support and refund store purchases</td><td>Order email, country, purchase, code, downloads</td><td>Contract</td></tr>
+            <tr><td>Keep accounts and tax records</td><td>Order records</td><td>Legal obligation</td></tr>
             <tr><td>Answer support requests and moderate abuse</td><td>Support messages, display names, reports</td><td>Legitimate interests</td></tr>
           </tbody>
         </table>
@@ -127,6 +137,9 @@ image: /assets/images/Image%20Sequence_029_0001.jpg
         <li>{% include ph.html value=legal.support_desk label="SUPPORT DESK PROVIDER" %}: support emails.</li>
         <li><strong>Google (Google Workspace)</strong>: test access requests and contact-form messages sent from this website (see <a href="#testers">Test access requests and messages</a>).</li>
         <li><strong>Google</strong>: analytics and ad measurement on this website only (see <a href="#website">This website</a>).</li>
+        <li><strong>Stripe</strong> sells and charges for <a href="#store">store purchases</a>, under its own privacy policy.</li>
+        <li><strong>Cloudflare</strong> runs our store&rsquo;s backend, keeps its order records and serves the PC download.</li>
+        <li><strong>Resend</strong> sends our order and withdrawal emails.</li>
         <li><strong>Apple, Google and Valve</strong> deliver the game through their stores and handle anything you do in their store under their own privacy policies.</li>
       </ul>
       <p>We may also disclose data if the law requires it, or to protect players and the game from fraud or abuse.</p>
@@ -139,6 +152,7 @@ image: /assets/images/Image%20Sequence_029_0001.jpg
         <li><strong>Gameplay analytics:</strong> {% include ph.html value=legal.analytics_retention label="RETENTION PERIOD" %}, or until you ask us to delete it.</li>
         <li><strong>Crash reports:</strong> {% include ph.html value=legal.crash_retention label="RETENTION PERIOD" %}.</li>
         <li><strong>Support messages:</strong> {% include ph.html value=legal.support_retention label="RETENTION PERIOD" %}.</li>
+        <li><strong>Store orders:</strong> {% include ph.html value=site.data.store.order_retention label="RETENTION PERIOD" %}, because tax and consumer law require it.</li>
         <li><strong>Test access requests:</strong> {% include ph.html value=legal.tester_retention label="RETENTION PERIOD" %}, or until you ask us to delete them.</li>
       </ul>
     </section>

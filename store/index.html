@@ -1,0 +1,118 @@
+---
+title: Store — Cosmic Shore
+description: "Episode Tokens and lifetime access for Cosmic Shore, half the launch price during the beta. Every purchase includes the current PC beta."
+image: /assets/hypersea/galaxy.webp
+permalink: /store/
+nav: store
+sales_page: true
+scripts: [/js/store.js]
+---
+{%- assign st = site.data.store -%}
+{%- assign open = false -%}{%- if st.worker_url and st.worker_url != "" -%}{%- assign open = true -%}{%- endif -%}
+{%- capture when -%}{% include ph.html value=st.expected_release label="EXPECTED RELEASE" %}{%- endcapture -%}
+{%- capture extra -%}<span class="hs-tagb"><span>{% if st.beta %}Beta prices{% else %}Out now on PC{% endif %}</span></span>{%- endcapture -%}
+{% include page-hero.html cls="gal" image=page.image label="Store" title='Fly the beta today, <span class="gradient-text">sail the episodes first</span>' lede="Every purchase includes the current PC beta of Cosmic Shore. Your tokens open episodes as they launch." extra=extra %}
+
+<section class="hs-sec first" id="tiers">
+  <div class="st-tiers" id="store" data-worker="{{ st.worker_url }}" data-terms="{{ st.terms_version }}">
+    {%- for t in st.tiers %}
+    {%- if st.beta %}{% assign cents = t.beta_cents %}{% else %}{% assign cents = t.launch_cents %}{% endif %}
+    {%- capture price %}{% include money.html cents=cents %}{% endcapture %}
+    {%- capture later %}{% include money.html cents=t.launch_cents %}{% endcapture %}
+    <article class="st-tier t{{ forloop.index }} rv">
+      <img src="{{ t.image }}" alt="" loading="lazy" decoding="async" width="640" height="360">
+      <div class="in">
+        <h2>{{ t.name }}</h2>
+        <p class="price"><b>{{ price | strip }}</b> <span>{{ st.currency }}, {% if st.tax_included %}tax included{% else %}plus any tax{% endif %}</span></p>
+        {%- if st.beta %}
+        <p class="off"><b>Beta discount: half the launch price.</b> {{ later | strip }} when the beta ends.</p>
+        {%- endif %}
+        <p>{{ t.line }}</p>
+        {%- if open %}
+        <button type="button" class="hs-cta" data-tier="{{ t.id }}" data-cents="{{ cents }}" data-name="{{ t.name | escape }}" data-price="{{ price | strip }}"><span>{{ t.button }}</span></button>
+        {%- else %}
+        <span class="hs-cta st-off" aria-disabled="true"><span>Sales open soon</span></span>
+        {%- endif %}
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+  {%- if open %}
+  <p class="hs-note">One payment, nothing renews. Sold by {{ st.seller }}, our payment provider. Read the <a href="/store/terms/">store terms</a>.</p>
+  {%- else %}
+  <p class="hs-note">Not on sale yet. Hear first on <a href="{{ site.data.stores.discord }}" target="_blank" rel="noopener noreferrer">our Discord</a>, and read the <a href="/store/terms/">draft terms</a> meanwhile.</p>
+  {%- endif %}
+</section>
+
+<section class="hs-sec" id="included">
+  <div class="hs-k rv"><i></i>With every purchase</div>
+  <h2 class="hs-h2 rv">Even <em>one token</em> gets you flying</h2>
+  <div class="st-gets rv">
+    <div><h3>The PC beta</h3><p>The newest Windows build we play ourselves, ready to download as soon as you pay. Your order page always has the latest one.</p></div>
+    <div><h3>Your token code</h3><p>One code opens the PC beta right away, and your episodes as they launch. It never expires.</p></div>
+    <div><h3>Discord</h3><p>Talk to the people making the game and find others to fly with. Our Discord is open to everyone.</p></div>
+    <div><h3>Froglet Hub</h3><p>Our Windows app with the Froglet Atlas, a map of everything we are building. Free for everyone too.</p></div>
+  </div>
+</section>
+
+<section class="hs-sec" id="before-you-buy">
+  <div class="hs-k rv"><i></i>Before you buy</div>
+  <h2 class="hs-h2 rv">Episodes are <em>still being made</em></h2>
+  <div class="st-warn rv" role="note">
+    <p><b>You can play the PC beta today. A token has to wait</b> until the first episode opens, expected {{ when }}. That date can move, so here is our promise:</p>
+    <ul>
+      <li><b>Changed your mind?</b> Full refund any time before the first episode opens. No reason needed.</li>
+      <li><b>If the date slips,</b> we email you, and you can still take a full refund.</li>
+      <li><b>If no episode ever ships,</b> everyone gets a full refund.</li>
+      <li><b>After the first episode opens,</b> you can still get a refund for {{ st.refund_after_release_days }} days if you have not opened one.</li>
+    </ul>
+    <p class="last"><a href="/store/withdraw/">Withdraw from contract here</a></p>
+  </div>
+</section>
+
+<section class="hs-sec" id="faq">
+  <div class="hs-k rv"><i></i>Questions</div>
+  <h2 class="hs-h2 rv">Good to <em>know</em></h2>
+  <div class="faq st-faq">
+    <details>
+      <summary>What is in an episode?</summary>
+      <p>A chapter of Cosmic Shore: voyages to sail, characters to meet, pilots, themes and more. One token opens one whole episode, and it stays on your account.</p>
+    </details>
+    <details>
+      <summary>What does lifetime access cover?</summary>
+      <p>Every episode we release for Cosmic Shore, for as long as the game runs, on one account. It does not cover merchandise or our other games.</p>
+    </details>
+    <details>
+      <summary>What do I need to play the PC beta?</summary>
+      <p>A Windows PC. It is a beta, so expect rough edges and frequent new builds.{% unless st.pc_signed %} Windows may warn you the first time you open it, because the build is not signed yet.{% endunless %}</p>
+    </details>
+    <details>
+      <summary>Can I give a code to a friend?</summary>
+      <p>Yes, if you have not used it yourself. Everything on it goes with it, so a 12-token code is one gift, not twelve.</p>
+    </details>
+    <details>
+      <summary>I paid and got no email.</summary>
+      <p>Check your spam folder first. Still nothing? Write to us with the email address you paid with, and we will find your order.</p>
+      {% include support-email.html topic="support" label="Contact support" only_button=true %}
+    </details>
+    <details>
+      <summary>Who am I paying?</summary>
+      <p>{{ st.seller }}, sells to you on behalf of {{ site.data.legal.entity }}. They take the payment, handle sales tax and send the receipt. We never see your card.</p>
+    </details>
+  </div>
+</section>
+
+{%- if open %}
+<dialog class="tester-dialog st-dialog" id="store-dialog" aria-labelledby="store-dialog-title">
+  <form class="tester-form" id="store-form" method="dialog" novalidate>
+    <button type="button" class="tester-close" data-store-close aria-label="Close">&times;</button>
+    <h2 id="store-dialog-title"><span data-store-name></span></h2>
+    <p class="st-sum"><b data-store-price></b> {{ st.currency }}{% if st.tax_included %}, tax included{% else %}, plus any tax shown at payment{% endif %}</p>
+    <label class="st-tick"><input type="checkbox" name="licence" required><span><b>This is a licence, not ownership.</b> I get the right to use it in Cosmic Shore, under the <a href="/store/terms/#licence" target="_blank">licence terms</a>. Episodes are still being made.</span></label>
+    <label class="st-tick"><input type="checkbox" name="terms" required><span>I am {% include ph.html value=st.minimum_age label="MINIMUM AGE" %}, and I agree to the <a href="/store/terms/" target="_blank">store terms</a> and <a href="/store/terms/#refunds" target="_blank">refund policy</a>.</span></label>
+    <p class="tester-error" role="alert" data-store-error hidden></p>
+    <button type="submit" class="hs-cta" data-store-go><span>Continue to payment</span></button>
+    <p class="tester-note">Payment opens on Stripe&rsquo;s secure page.</p>
+  </form>
+</dialog>
+{%- endif %}

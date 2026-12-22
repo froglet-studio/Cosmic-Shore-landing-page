@@ -1,0 +1,35 @@
+---
+title: Withdraw from a purchase — Cosmic Shore
+description: Cancel a Cosmic Shore purchase made on froglet.games and get your money back.
+image: /assets/hypersea/galaxy.webp
+permalink: /store/withdraw/
+nav: store
+sales_page: true
+no_google: true
+no_traffic: true
+scripts: [/js/store.js]
+---
+{%- assign st = site.data.store -%}
+{%- assign open = false -%}{%- if st.worker_url and st.worker_url != "" -%}{%- assign open = true -%}{%- endif -%}
+{% include page-hero.html cls="short" image=page.image label="Refunds" title='Withdraw from your <span class="gradient-text">purchase</span>' lede="Full refund any time before the first episode opens. You do not need to give a reason." %}
+
+<section class="hs-sec first" id="withdraw" data-worker="{{ st.worker_url }}">
+  <form class="tester-form st-withdraw" novalidate>
+    <label class="tester-field"><span>Your name</span><input name="name" autocomplete="name" required maxlength="120"></label>
+    <label class="tester-field"><span>Order number (in your order email)</span><input name="order" required maxlength="20" autocomplete="off" placeholder="CS-XXXXXXXXXX"></label>
+    <label class="tester-field"><span>Email you paid with</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+    <p>Pressing the button tells us you withdraw from this contract. The PC download and the code stop working, and the money goes back the way you paid.</p>
+    <p class="tester-error" role="alert" data-withdraw-error hidden></p>
+    <button type="submit" class="hs-cta"{% unless open %} disabled{% endunless %}><span>Confirm withdrawal</span></button>
+    {%- unless open %}
+    <p class="hs-note">Sales are not open yet, so there is nothing to withdraw from.</p>
+    {%- endunless %}
+  </form>
+  <div class="st-order" data-withdraw-done hidden role="status">
+    <h2>We received your withdrawal</h2>
+    <p>Received <b data-withdraw-time></b>. If the order number and email match, a confirmation is on its way to that address. Keep it as your record.</p>
+    <p>Nothing within an hour? Write to us and we will sort it out.</p>
+    {% include support-email.html %}
+    {% include support-email.html topic="support" label="Contact support" only_button=true %}
+  </div>
+</section>

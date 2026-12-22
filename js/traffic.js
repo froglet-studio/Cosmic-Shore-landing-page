@@ -158,6 +158,11 @@
       .then(() => { sending = false; });
   }
 
+  // For the store page (js/store.js): count one of its events, and name this visit to the store Worker so a sale can be
+  // matched to where the visitor came from. Both give nothing when this browser may not be counted.
+  window.FG_TRACK = (event, props) => { track(event, props); flush(true); };
+  window.FG_VISIT = () => (allowed() ? state.v.id : '');
+
   // ── The page view, sent once the page is really shown (never for a prerender nobody opened) ──
   let started = false;
   function start() {

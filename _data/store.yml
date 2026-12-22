@@ -1,0 +1,53 @@
+# The web store: /store/, /store/order/, /store/withdraw/ and /store/terms/.
+#
+# Nothing here takes money until worker_url is filled. While it is empty every Buy button is off, the pages ask search
+# engines not to index them, and the menu, footer and sitemap leave them out. The checkout itself is a Cloudflare
+# Worker (tools/store/README.md), which has a second switch of its own (SALES_OPEN).
+# Before filling worker_url run `python3 tools/check_store.py`: it fails while anything a buyer must be told is blank.
+# A blank value shows on the page as a pink placeholder, so nothing is ever invented (as in legal.yml).
+
+worker_url: ""              # the store Worker's address, no trailing slash; filling it opens sales
+
+codes_url: ""               # the same Worker, for the private page /store/codes/; works before sales open and opens nothing to buyers
+
+# Prices are in cents. beta: true sells at beta_cents and says what the launch price will be. When the beta ends, set it
+# to false AND point the Worker at the launch prices: the Worker refuses a sale whose page price is not Stripe's.
+# Say "half the launch price", never "was $5" or a crossed-out price: these have never been sold at the launch price.
+# Shombith, 2026-12-22: launch prices $5, $30 and $99, all half price until the beta ends.
+beta: true
+currency: "USD"
+tax_included: false         # true once the Stripe prices are set to include tax; changes the wording under each price
+
+tiers:
+  - id: one                 # the Worker knows these three ids (TIERS in tools/store/worker.js)
+    name: "1 Episode Token"
+    button: "Get 1 token"
+    beta_cents: 250
+    launch_cents: 500
+    line: "Opens one whole episode when episodes launch: its voyages, characters, pilots and themes."
+    image: /assets/hypersea/scenes/021_0012.webp
+  - id: twelve
+    name: "12 Episode Tokens"
+    button: "Get 12 tokens"
+    beta_cents: 1500
+    launch_cents: 3000
+    line: "Twelve episodes, yours to pick, at half the single-token price each."
+    image: /assets/hypersea/scenes/023_0000.webp
+  - id: lifetime
+    name: "Lifetime access"
+    button: "Get lifetime access"
+    beta_cents: 4950
+    launch_cents: 9900
+    line: "Every episode we release, for as long as Cosmic Shore runs."
+    image: /assets/hypersea/galaxy.webp
+
+seller: "Link, a Stripe company"   # the seller of record named at checkout and in the terms (Stripe Managed Payments)
+expected_release: ""        # when the first episode is expected, e.g. "spring 2027"
+refund_after_release_days: 14   # after the first episode opens: refund window while no episode has been opened, in days
+retire_notice: ""           # notice before an episode is ever retired, e.g. "six months"
+minimum_age: ""             # e.g. "18 or older, or 13 or older with a parent's or guardian's permission"; counsel decides
+governing_law: ""           # e.g. "the laws of the State of Michigan, USA"; counsel decides
+terms_version: "2026-12-draft"  # kept with every order, so we know which terms a buyer agreed to; change with the terms
+terms_updated: ""           # shown on the terms, e.g. "January 5, 2027"
+order_retention: ""         # how long order records are kept, e.g. "7 years"; an accountant decides
+pc_signed: false            # true once the Windows build is code-signed; hides the Windows warning note
