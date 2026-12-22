@@ -1,11 +1,13 @@
 # The website's forms: test sign-ups and the contact form
 
-GitHub Pages only serves files; it cannot send email. Both forms on www.froglet.games post to this Google
-Apps Script, which runs on Froglet's Google Workspace, keeps each submission on a Google Sheet and sends the
+GitHub Pages only serves files; it cannot send email. The **contact form** posts to Froglet's own server
+(`contact_server` in `_data/forms.yml`), and the team reads those messages on the Froglet Hub's Support page.
+Test sign-ups post to this Google Apps Script, and so does a contact message when the server can't be
+reached. The script runs on Froglet's Google Workspace, keeps each submission on a Google Sheet and sends the
 emails. No form ever opens the visitor's email app.
 
 **Contact form** (Support page: Send a Message, Report a Player, Report a Bug; Delete My Data: Request
-Deletion): the message is emailed to `CONTACT_TO` (default: Caleb and Shombith) with **Reply** going to the
+Deletion), only when Froglet's own server can't be reached: the message is emailed to `CONTACT_TO` (default: Caleb and Shombith) with **Reply** going to the
 sender, so you answer from your inbox. Each message is also a row on the **Contact** sheet.
 
 **Test sign-ups** (the Windows, iPhone & iPad and Android cards: email, platform, how they heard about us):
@@ -15,8 +17,7 @@ sender, so you answer from your inbox. Each message is also a row on the **Conta
    emails the tester their confirmation with that platform's instructions, and marks the row **Approved**.
 3. Or select rows on the sheet and use the **Testers** menu.
 
-Until it is set up, both forms show a "not open yet / didn't send" message: the site has nothing else that
-can send email.
+Until it is set up, test sign-ups show a "not open yet" message, and the contact form has no second way.
 
 ## Setup (about 10 minutes, once)
 
@@ -37,10 +38,11 @@ can send email.
 4. **Deploy > New deployment > Web app**: *Execute as* **Me**, *Who has access* **Anyone**. Authorise it
    (it asks for Sheets, sending email as you, and the script service). If the Workspace admin blocks
    "Anyone", allow it for this script in the Admin console, or the site's form can't reach it.
-5. Copy the web app URL (ends in `/exec`) into `_data/forms.yml` as `endpoint`, and push. Both forms use it.
+5. Copy the web app URL (ends in `/exec`) into `_data/forms.yml` as `endpoint`, and push. Test sign-ups use it, and the
+   contact form when the server can't be reached.
 6. Reload the sheet once: the **Testers** menu appears.
 
-Try it: send yourself a message from /support (check the email arrives and Reply goes to the sender), then
+Try it: send a message from /support (it appears on the Hub's Support page), then
 request test access with your own email, approve it from the email, and check the confirmation.
 
 After editing `Code.gs`, use **Deploy > Manage deployments > Edit > Version: New version** so the

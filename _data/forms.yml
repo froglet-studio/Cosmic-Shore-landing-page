@@ -1,4 +1,9 @@
-# The site's two forms (test sign-ups and the Support contact form) post to one Google Apps Script
-# web app, which writes them to a Google Sheet and sends the emails (tools/site-forms/README.md).
-# GitHub Pages cannot send email itself; until this is set, both forms say they are not open yet.
+# Where the site's two forms send what people write.
+
+# The Support contact form: Froglet's own server. The team reads the messages on the Froglet Hub's
+# Support page. Left empty, or if the server can't be reached, messages go to `endpoint` below.
+contact_server: "https://froglet-atlas.bitter-dew-611f.workers.dev/api/support/send"
+
+# Test sign-ups, and the contact form's second way: a Google Apps Script web app, which writes to a
+# Google Sheet and sends the emails (tools/site-forms/README.md).
 endpoint: "https://script.google.com/macros/s/AKfycbwoUTWd8a7aARd6GfmreD7hHDBwCUSFUoNDfTBPyVM8U_oF-cQ_4Tejirk_VdSZrEjv/exec"

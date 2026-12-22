@@ -337,15 +337,17 @@
 })();
 
 /* Contact form (_includes/contact-form.html). Any [data-contact-topic] button opens it on that topic.
-   Posts to the same Apps Script endpoint as the test sign-up, which emails the team; the visitor's
-   email app is never involved. */
+   Posts to Froglet's own server, where the team reads it on the Froglet Hub's Support page. If that
+   server can't be reached, the message goes to the test sign-up's Apps Script instead, which emails the
+   team, so nobody's message is lost. The visitor's email app is never involved. */
 (function () {
   var dialog = document.getElementById('contact-dialog');
   if (!dialog || typeof dialog.showModal !== 'function') return;
   var form = document.getElementById('contact-form');
   var errorEl = form.querySelector('.tester-error');
   var submit = form.querySelector('button[type="submit"]');
-  var endpoint = dialog.getAttribute('data-endpoint') || '';
+  var endpoints = [dialog.getAttribute('data-server'), dialog.getAttribute('data-endpoint')].filter(Boolean);
+  var refusals = ['email', 'topic', 'message', 'message_long', 'busy'];   // an answer, not an outage: never sent elsewhere
   var support = dialog.getAttribute('data-support') || '';
 
   function step(name) {
@@ -359,6 +361,21 @@
     try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: event }, extra || {})); } catch (e) {}
   }
   var failed = 'That didn’t send. Please try again in a moment' + (support ? ', or write to ' + support + '.' : '.');
+
+  function post(url, data) {
+    var stop = new AbortController();
+    var timer = setTimeout(function () { stop.abort(); }, 15000);
+    return fetch(url, { method: 'POST', body: JSON.stringify(data), signal: stop.signal })
+      .then(function (r) { return r.json(); })
+      .then(function (res) { if (!res || !res.ok) throw new Error(res && res.error || 'failed'); })
+      .finally(function () { clearTimeout(timer); });
+  }
+  function send(data, i) {
+    return post(endpoints[i], data).catch(function (err) {
+      if (refusals.indexOf(err.message) >= 0 || i + 1 >= endpoints.length) throw err;
+      return send(data, i + 1);
+    });
+  }
 
   document.addEventListener('click', function (e) {
     var opener = e.target.closest('[data-contact-topic]');
@@ -388,13 +405,11 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) { showError('Please enter a valid email address.'); form.email.focus(); return; }
     if (data.message.length < 10) { showError('Please write a little more, so we can help.'); form.message.focus(); return; }
     showError('');
-    if (!endpoint) { showError(failed); return; }
+    if (!endpoints.length) { showError(failed); return; }
 
     submit.disabled = true;
-    fetch(endpoint, { method: 'POST', body: JSON.stringify(data) })
-      .then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
-      .then(function (res) {
-        if (!res || !res.ok) throw new Error(res && res.error || 'failed');
+    send(data, 0)
+      .then(function () {
         form.querySelector('[data-contact-email]').textContent = data.email;
         step('done');
         track('contact_submit', { contact_topic: data.topic });
