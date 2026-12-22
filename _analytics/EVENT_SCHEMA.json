@@ -1,8 +1,8 @@
 {
-  "$comment": "froglet.games's own visit counter: every event js/traffic.js sends to Froglet Analytics, and every field. The server (Cosmic Shore repository, Tools/Analytics/server, game `website`) accepts only the events named here, reading this file from this repository's main branch each night; Tools/Analytics/server/analytics_traffic.py turns them into channels and sources. Change this file together with js/traffic.js and bump schema_version (also in js/traffic.js) when a field's meaning changes. tools/check_analytics.py checks the two agree.",
+  "$comment": "froglet.games's own visit counter: every event js/traffic.js, js/store.js and the store Worker (tools/store/worker.js) send to Froglet Analytics, and every field. The server (Cosmic Shore repository, Tools/Analytics/server, game `website`) accepts only the events named here, reading this file from this repository's main branch each night; Tools/Analytics/server/analytics_traffic.py turns them into channels and sources. Change this file together with js/traffic.js and bump schema_version (also in js/traffic.js) when a field's meaning changes. tools/check_analytics.py checks the two agree.",
   "schema_version": 1,
   "game": "website",
-  "privacy": "Anonymous. Before the visitor accepts cookies the id lasts one visit (sessionStorage); after Accept it is a random id kept in localStorage (fg_anon). Nothing is sent with Global Privacy Control, Do Not Track, after Reject, or from automated browsers. No IP address is stored (the server keeps only a two-letter country), the referrer is reduced to its host, an ad click id to which one was present, and nothing a visitor types is sent.",
+  "privacy": "Anonymous. Before the visitor accepts cookies the id lasts one visit (sessionStorage); after Accept it is a random id kept in localStorage (fg_anon). Nothing is sent with Global Privacy Control, Do Not Track, after Reject, or from automated browsers. No IP address is stored (the server keeps only a two-letter country), the referrer is reduced to its host, an ad click id to which one was present, and nothing a visitor types is sent. A sale carries a scrambled order reference, the tier, the price and the buyer's country, never a name, an email or the order number.",
   "common_envelope": {
     "distinct_id": {"type": "string", "description": "w_ and 24 hex digits (kept after Accept), else v_ and 24 hex digits made for this visit only."},
     "session_id": {"type": "string", "description": "The visit: one tab's stay, ended by 30 minutes away or a new tagged link."},
@@ -53,6 +53,63 @@
         "kind": {"type": "string", "description": "store_ios | store_android | store_steam | play_toybox | tumult_play | discord | youtube | social | email | signup | hub_download | outbound, or a link's data-track value."},
         "target_host": {"type": "string", "description": "The host the link goes to."},
         "page_id": {"type": "string", "description": "The page view it was clicked on."}
+      }
+    },
+    "tier_selected": {
+      "description": "A visitor pressed a Buy button on /store/ and saw the two ticks. Sent by js/store.js.",
+      "properties": {
+        "tier": {"type": "string", "description": "one | twelve | lifetime."},
+        "cents": {"type": "int", "description": "The price shown, in US cents."}
+      }
+    },
+    "checkout_started": {
+      "description": "Stripe's payment page was opened for a visitor. Sent by js/store.js.",
+      "properties": {
+        "tier": {"type": "string", "description": "one | twelve | lifetime."},
+        "cents": {"type": "int", "description": "The price shown, in US cents."}
+      }
+    },
+    "purchase_completed": {
+      "description": "Stripe confirmed a payment. Sent by the store Worker, never by a browser. session_id is the visit that led to it, '' when that visit was not counted.",
+      "properties": {
+        "cents": {"type": "int", "description": "The price before tax, in cents of currency."},
+        "currency": {"type": "string", "description": "usd."},
+        "buyer_country": {"type": "string", "description": "The billing country Stripe reports (two letters)."},
+        "order_ref": {"type": "string", "description": "A scrambled reference to the order (not the order number), so its events pair up."},
+        "tier": {"type": "string", "description": "one | twelve | lifetime."},
+        "livemode": {"type": "bool", "description": "false for a Stripe test payment (build_kind is then development)."},
+        "sig": {"type": "string", "description": "The Worker's signature. The server counts only signed sales, because the ingest key is public."}
+      }
+    },
+    "purchase_refunded": {
+      "description": "A payment was refunded in full, or lost to a dispute. Sent by the store Worker.",
+      "properties": {
+        "cents": {"type": "int", "description": "The price before tax, in cents of currency."},
+        "currency": {"type": "string", "description": "usd."},
+        "reason": {"type": "string", "description": "refund | dispute."},
+        "order_ref": {"type": "string", "description": "A scrambled reference to the order (not the order number), so its events pair up."},
+        "tier": {"type": "string", "description": "one | twelve | lifetime."},
+        "livemode": {"type": "bool", "description": "false for a Stripe test payment (build_kind is then development)."},
+        "sig": {"type": "string", "description": "The Worker's signature. The server counts only signed sales, because the ingest key is public."}
+      }
+    },
+    "game_downloaded": {
+      "description": "A buyer started the PC download for the first time. Once per order. Sent by the store Worker.",
+      "properties": {
+        "build_version": {"type": "string", "description": "The build's version."},
+        "order_ref": {"type": "string", "description": "A scrambled reference to the order (not the order number), so its events pair up."},
+        "tier": {"type": "string", "description": "one | twelve | lifetime."},
+        "livemode": {"type": "bool", "description": "false for a Stripe test payment (build_kind is then development)."},
+        "sig": {"type": "string", "description": "The Worker's signature. The server counts only signed sales, because the ingest key is public."}
+      }
+    },
+    "withdrawal_requested": {
+      "description": "A buyer withdrew from the contract on /store/withdraw/. Sent by the store Worker.",
+      "properties": {
+        "order_ref": {"type": "string", "description": "A scrambled reference to the order (not the order number), so its events pair up."},
+        "tier": {"type": "string", "description": "one | twelve | lifetime."},
+        "livemode": {"type": "bool", "description": "false for a Stripe test payment (build_kind is then development)."},
+        "sig": {"type": "string", "description": "The Worker's signature. The server counts only signed sales, because the ingest key is public."}
       }
     }
   }

@@ -1,0 +1,3 @@
+{%- comment -%} Cents as dollars: 250 is $2.50, 1500 is $15. Usage: {% include money.html cents=t.beta_cents %} {%- endcomment -%}
+{%- assign m_d = include.cents | divided_by: 100 -%}{%- assign m_c = include.cents | modulo: 100 -%}
+${{ m_d }}{% if m_c > 0 %}.{% if m_c < 10 %}0{% endif %}{{ m_c }}{% endif %}

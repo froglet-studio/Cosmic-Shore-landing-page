@@ -1,0 +1,67 @@
+---
+title: Your order — Cosmic Shore
+description: Your Cosmic Shore purchase, with your code and the PC download.
+image: /assets/hypersea/galaxy.webp
+permalink: /store/order/
+nav: store
+robots: noindex
+sitemap: false
+no_google: true
+no_traffic: true
+scripts: [/js/store.js]
+---
+{%- comment -%}
+  The buyer's page. Its address carries the order key after the # (never sent to a server by the browser), so no Google
+  tag and no visit counter run here. js/store.js reads the key and asks the store Worker for the order.
+{%- endcomment -%}
+{%- assign st = site.data.store -%}
+{% include page-hero.html cls="short" image=page.image label="Your order" title='Welcome <span class="gradient-text">aboard</span>' lede="Keep this page: it has your code and always the newest PC build. The link is in your email too." %}
+
+<section class="hs-sec first" id="order" data-worker="{{ st.worker_url }}">
+  <div class="st-order" data-state="loading" aria-live="polite"><p>Fetching your order&hellip;</p></div>
+  <div class="st-order" data-state="none" hidden>
+    <h2>We need your order link</h2>
+    <p>Open this page from the link in your order email. If you cannot find it, write to us with the email address you paid with.</p>
+    {% include support-email.html topic="support" label="Contact support" only_button=true %}
+  </div>
+  <div class="st-order" data-state="pending" hidden>
+    <h2>Your payment is still going through</h2>
+    <p>Some payment methods take a while. We email your code and download link as soon as it clears, so you can close this page.</p>
+  </div>
+  <div class="st-order" data-state="error" hidden>
+    <h2>We could not reach the store</h2>
+    <p>Your order is safe. Try again in a minute.</p>
+    <button type="button" class="hs-cta" data-order-retry><span>Try again</span></button>
+  </div>
+  <div data-state="ready" hidden>
+    <div class="st-closed" data-order-closed hidden role="status"></div>
+    <div class="st-gets st-have">
+      <div class="st-pc">
+        <h2>Play the PC beta</h2>
+        <p data-build-line></p>
+        <a class="hs-cta" data-build-link href="#"><span>Download for Windows</span></a>
+        {%- unless st.pc_signed %}
+        <p class="hs-note">If Windows shows a blue warning, choose <b>More info</b>, then <b>Run anyway</b>. The build is not signed yet.</p>
+        {%- endunless %}
+      </div>
+      <div>
+        <h2>Your code</h2>
+        <p data-code-line></p>
+        <div class="copy-field"><code data-code></code><button type="button" data-copy="">Copy</button></div>
+        <p class="hs-note">You will redeem it in the game when the first episode opens. Anyone with the code can use it, so keep it private.</p>
+      </div>
+      <div>
+        <h2>Discord</h2>
+        <p>Say hello, report bugs and find people to fly with.</p>
+        <a class="hs-gh" href="{{ site.data.stores.discord }}" target="_blank" rel="noopener noreferrer"><span>Join our Discord</span></a>
+      </div>
+      <div>
+        <h2>Froglet Hub</h2>
+        <p>Our Windows app with the Froglet Atlas.</p>
+        <a class="hs-gh" href="/hub/"><span>Get Froglet Hub</span></a>
+      </div>
+    </div>
+    <dl class="st-facts"><div><dt>Order</dt><dd data-order-id></dd></div><div><dt>Bought</dt><dd data-order-item></dd></div><div><dt>Paid</dt><dd data-order-paid></dd></div><div><dt>Date</dt><dd data-order-date></dd></div></dl>
+    <p class="hs-note"><a href="/store/withdraw/" data-withdraw-link>Withdraw from contract here</a> for a full refund before the first episode opens. See the <a href="/store/terms/">store terms</a>.</p>
+  </div>
+</section>

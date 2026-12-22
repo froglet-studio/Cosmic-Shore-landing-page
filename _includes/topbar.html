@@ -25,6 +25,9 @@
     {%- for p in pages %}{%- assign x = p | split: "|" %}
     <a href="{{ x[1] }}"{% if cur == x[0] %} aria-current="page"{% endif %}{% if x[0] == "voyages" %} class="soon" title="In development"{% endif %}>{{ x[2] }}</a>
     {%- endfor %}
+    {%- if site.data.store.worker_url != "" %}
+    <a href="/store/"{% if cur == "store" %} aria-current="page"{% endif %}>Store</a>
+    {%- endif %}
     {%- endif %}
   </nav>
   <div class="hs-tools">
@@ -34,7 +37,7 @@
     {%- if tu %}
     <a class="hs-cta hs-cta-s" href="{{ site.data.tumult.play_url | relative_url }}" data-play="topbar"><span>Play free</span></a>
     {%- else %}
-    <a class="hs-cta hs-cta-s" href="/#platforms"><span>Get the game</span></a>
+    <a class="hs-cta hs-cta-s" href="{% if site.data.store.worker_url != "" %}/store/{% else %}/#platforms{% endif %}"><span>Get the game</span></a>
     {%- endif %}
     <button class="hs-menu" type="button" aria-expanded="false" aria-controls="hs-nav">Menu</button>
   </div>

@@ -1,0 +1,135 @@
+---
+title: Store Terms — Cosmic Shore
+description: The terms for buying Episode Tokens and lifetime access for Cosmic Shore on froglet.games, including refunds.
+image: /assets/hypersea/galaxy.webp
+permalink: /store/terms/
+nav: store
+sales_page: true
+---
+{%- comment -%}
+  Draft for counsel, from Cosmic-Shore Docs/Legal/TERMS_OF_SALE_TEMPLATE.md, adapted to the website store.
+  Every empty value in _data/store.yml or _data/legal.yml shows as a pink placeholder. When the terms change, change
+  terms_version in _data/store.yml too: it is kept with every order.
+{%- endcomment -%}
+{%- assign st = site.data.store -%}
+{%- assign legal = site.data.legal -%}
+{%- capture entity -%}{% include ph.html value=legal.entity label="LEGAL ENTITY NAME" %}{%- endcapture -%}
+{%- capture when -%}{% include ph.html value=st.expected_release label="EXPECTED RELEASE" %}{%- endcapture -%}
+{%- capture meta -%}
+<span>Last updated {% include ph.html value=st.terms_updated label="DATE" %}</span>
+<span>Purchases on froglet.games</span>
+{%- endcapture -%}
+{% include page-hero.html image=page.image label="Legal" title='Store <span class="gradient-text">Terms</span>' lede="What you get when you buy from our store, what we promise while episodes are being made, and how refunds work." meta=meta %}
+
+<div class="doc">
+  <nav class="doc-toc" aria-label="On this page">
+    <span class="doc-toc-title">On this page</span>
+    <a href="#who">Who sells it</a>
+    <a href="#what">What you get</a>
+    <a href="#licence">Your licence</a>
+    <a href="#price">Prices</a>
+    <a href="#presale">Before episodes open</a>
+    <a href="#refunds">Refunds</a>
+    <a href="#beta">The PC beta</a>
+    <a href="#account">Your account</a>
+    <a href="#age">Age</a>
+    <a href="#changes">Changes</a>
+    <a href="#law">Governing law</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="doc-body">
+    <section id="who">
+      <h2>Who sells it</h2>
+      <p>Cosmic Shore is made by {{ entity }} (&ldquo;Froglet&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), {% include ph.html value=legal.address label="POSTAL ADDRESS" %}. Purchases on this website are sold by {% include ph.html value=st.seller label="PAYMENT PROVIDER" %}, the seller of record, who takes the payment, collects any sales tax or VAT and sends your receipt. Their checkout terms also apply to the payment. These terms cover what you bought and what it unlocks.</p>
+    </section>
+
+    <section id="what">
+      <h2>What you get</h2>
+      <ul>
+        <li><b>An Episode Token</b> unlocks one episode of Cosmic Shore of your choice, once episodes are released. An episode is a chapter of the game and can include voyages, characters, pilots, themes and other content.</li>
+        <li><b>Twelve Episode Tokens</b> are twelve of those tokens on one code.</li>
+        <li><b>Lifetime access</b> unlocks every episode we release for Cosmic Shore, for as long as we operate Cosmic Shore, on one account. &ldquo;Lifetime&rdquo; means the lifetime of the game, not yours. It does not cover merchandise, other games or things we do not call an episode.</li>
+        <li><b>Every purchase</b> also includes the current Windows beta of Cosmic Shore, as a download from your order page. Our Discord and Froglet Hub are linked there too; both are free for everyone.</li>
+      </ul>
+      <p>You receive a code by email and on your order page as soon as the payment clears. An unused code can be given to someone else. Once redeemed, everything on it belongs to that account.</p>
+    </section>
+
+    <section id="licence">
+      <h2>Your licence</h2>
+      <p><b>You are buying a licence, not ownership.</b> It is a personal, limited licence to use this content in Cosmic Shore. No ownership of the game, its content or any intellectual property passes to you.</p>
+      <ul>
+        <li>Tokens are <b>not money</b>, a gift card or stored value, and have <b>no cash value</b>.</li>
+        <li>They are used <b>only inside Cosmic Shore</b>. They cannot be sold, or exchanged for money or anything else of value.</li>
+        <li>They <b>do not expire</b>. An unused token stays valid for as long as we operate Cosmic Shore.</li>
+        <li>Crystals and other in-game currencies can never be turned into tokens.</li>
+      </ul>
+      <p>We keep improving episodes after release, which can change what is in them. If we ever retire an episode you unlocked, we will give at least {% include ph.html value=st.retire_notice label="NOTICE PERIOD" %} notice and offer a replacement episode or a token.</p>
+    </section>
+
+    <section id="price">
+      <h2>Prices</h2>
+      {%- if st.beta %}
+      <p>Until the beta ends, everything in the store costs half its launch price:</p>
+      {%- endif %}
+      <ul>
+        {%- for t in st.tiers %}
+        <li><b>{{ t.name }}:</b> {% if st.beta %}{% include money.html cents=t.beta_cents %} now, {% include money.html cents=t.launch_cents %} once the beta ends{% else %}{% include money.html cents=t.launch_cents %}{% endif %}</li>
+        {%- endfor %}
+      </ul>
+      <p>Prices are in {{ st.currency }}, {% if st.tax_included %}with tax included{% else %}and any tax is added at checkout{% endif %}. The price at checkout is the price that applies. Every purchase is a single payment; nothing renews.</p>
+    </section>
+
+    <section id="presale">
+      <h2>Before episodes open</h2>
+      <p>Episodes are in development. A code bought now can be redeemed only once the first episode opens, expected {{ when }}. We may change that date. While you wait:</p>
+      <ul>
+        <li>You can ask for a <b>full refund at any time before the first episode opens</b>, for any reason.</li>
+        <li>If the expected date moves, we will email you, and you may keep your purchase or take a full refund.</li>
+        <li>If we stop making episodes before one opens, we will refund every purchase in full.</li>
+      </ul>
+    </section>
+
+    <section id="refunds">
+      <h2>Refunds</h2>
+      <ul>
+        <li><b>Before the first episode opens:</b> a full refund, on request, even if you have downloaded and played the PC beta.</li>
+        <li><b>After it opens:</b> a full refund for an unused code, within {{ st.refund_after_release_days }} days of that opening or of your purchase, whichever is later.</li>
+        <li><b>A code that has been redeemed</b> after the first episode opens is not refundable, except where the law where you live gives you that right. <span class="ph">COUNSEL: EU/UK withdrawal-right wording once codes can be redeemed</span></li>
+      </ul>
+      <p>To ask for one, use <a href="/store/withdraw/">Withdraw from contract here</a>, or contact us (below) with your order number. We confirm by email, and the refund goes back to the payment method you used. A refunded code and its PC download stop working.</p>
+    </section>
+
+    <section id="beta">
+      <h2>The PC beta</h2>
+      <p>The Windows build is unfinished software. It can have bugs, change often, and lose progress between versions. It is for you personally: please do not re-upload it. <span class="ph">COUNSEL: BETA WARRANTY AND LIABILITY WORDING</span></p>
+    </section>
+
+    <section id="account">
+      <h2>Your account</h2>
+      <p>Redeemed tokens, lifetime access and unlocked episodes belong to the Cosmic Shore account you redeem them on. If that account is deleted at your request, or closed for a serious breach of the game&rsquo;s rules, they are lost and are not refunded.</p>
+    </section>
+
+    <section id="age">
+      <h2>Age</h2>
+      <p>To buy from the store you must be {% include ph.html value=st.minimum_age label="MINIMUM AGE" %}.</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes</h2>
+      <p>We may change prices or stop selling at any time; that never affects what you already bought. We may update these terms; material changes will be posted here with a new date, and never apply to a purchase already made.</p>
+    </section>
+
+    <section id="law">
+      <h2>Governing law</h2>
+      <p>These terms are governed by {% include ph.html value=st.governing_law label="GOVERNING LAW" %}. Nothing in them takes away rights you have under the consumer law where you live.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Questions about a purchase, a missing code or a refund:</p>
+      {% include support-email.html %}
+      {% include support-email.html topic="support" label="Contact support" only_button=true %}
+    </section>
+  </div>
+</div>

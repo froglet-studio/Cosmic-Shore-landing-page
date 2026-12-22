@@ -2,7 +2,8 @@
 """Check that the site's visit counter and what the analytics server reads agree (exit 1 when not).
 
 - _data/froglet_analytics.yml's key equals _analytics/ingest_key.public (the page sends one, the server accepts the other);
-- every event js/traffic.js sends is in _analytics/EVENT_SCHEMA.json, and every schema event is sent;
+- every event js/traffic.js, js/store.js and the store Worker (tools/store/worker.js) send is in
+  _analytics/EVENT_SCHEMA.json, and every schema event is sent;
 - js/traffic.js's SCHEMA_VERSION equals the schema's schema_version.
 
     python3 tools/check_analytics.py
@@ -26,7 +27,9 @@ def main():
         errors.append("the ingest key should start fa_in_public_website_")
     schema = json.loads((ROOT / "_analytics" / "EVENT_SCHEMA.json").read_text(encoding="utf-8"))
     js = (ROOT / "js" / "traffic.js").read_text(encoding="utf-8")
-    sent = set(re.findall(r"track\('([a-z_]+)'", js))
+    store = (ROOT / "js" / "store.js").read_text(encoding="utf-8")
+    worker = (ROOT / "tools" / "store" / "worker.js").read_text(encoding="utf-8")
+    sent = set(re.findall(r"track\('([a-z_]+)'", js + store)) | set(re.findall(r"sale\('([a-z_]+)'", worker))
     named = set(schema["events"])
     if sent - named:
         errors.append(f"sent but not in the schema: {sorted(sent - named)}")

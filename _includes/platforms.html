@@ -13,6 +13,13 @@
     <span class="chip chip-lime">Wishlist now</span>
     <p>Windows PC. Fly with friends online.</p>
   </a>
+  {%- elsif site.data.store.worker_url != "" %}
+  <a class="glass-card platform-card reveal" href="/store/">
+    <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5"/><path d="M8 20.5h8M12 16.5v4"/></svg>
+    <span class="platform-name">Windows</span>
+    <span class="chip chip-lime">In our store</span>
+    <p>Windows PC. The beta comes with any purchase.</p>
+  </a>
   {%- else %}
   <div class="glass-card platform-card reveal">
     <svg class="platform-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5"/><path d="M8 20.5h8M12 16.5v4"/></svg>

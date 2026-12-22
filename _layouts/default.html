@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#00041F">
 {%- if page.robots %}
 <meta name="robots" content="{{ page.robots }}">
-{%- elsif page.sales_page and site.data.episode_tokens.checkout_url == "" %}
+{%- elsif page.sales_page and site.data.store.worker_url == "" %}
 <meta name="robots" content="noindex">
 {%- elsif page.needs_toybox and site.data.toybox.build_root == "" %}
 <meta name="robots" content="noindex">
@@ -54,9 +54,13 @@
 <!-- Preconnect hints -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{%- unless page.no_google %}
 <link rel="preconnect" href="https://www.googletagmanager.com">
+{%- endunless %}
 
+{%- unless page.no_google %}
 {% include analytics-head.html %}
+{%- endunless %}
 
 <link rel="stylesheet" href="/css/design-3-hyperdrive.css?v={{ site.time | date: "%s" }}">
 <link rel="stylesheet" href="/css/pages.css?v={{ site.time | date: "%s" }}">
@@ -65,7 +69,9 @@
 </head>
 <body class="{% if page.game == 'tumult' %}g-tu{% else %}g-cs{% endif %}{% if page.body_class %} {{ page.body_class }}{% endif %}">
 
+{%- unless page.no_google %}
 {% include analytics-body.html %}
+{%- endunless %}
 
 {% include hs-backdrop.html %}
 
