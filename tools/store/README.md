@@ -32,6 +32,7 @@ with live keys.
    | `STRIPE_SECRET_KEY` | A restricted key: Checkout Sessions write, Prices read |
    | `STRIPE_WEBHOOK_SECRET` | From step 4 |
    | `ORDER_SECRET` | `openssl rand -hex 32`. **Never change it**: codes and order links are made from it |
+   | `ADMIN_KEY` | `openssl rand -hex 32`. Opens the private page that makes codes. Give it only to people who may do that |
    | `RESEND_API_KEY` | From resend.com, after adding froglet.games there and its DNS records |
    | `ANALYTICS_SIGNING_SECRET` | `openssl rand -hex 32`, and the same value as `sales_secret` in the analytics server's `config.json` |
 
@@ -58,10 +59,21 @@ with live keys.
   as promised: a "half the launch price" that never ends is a false discount.
 - **When the first episode opens**, change the refund wording in `store/terms.html` with counsel.
 
-## Not built yet
+## Codes that open the game
 
-Redeeming a code in the game. Orders, codes and refunds are kept from the first sale, so the game's redeem step can be
-added with the episodes without touching anything already sold.
+Release builds ask for a code at the start and check it with `POST /redeem`. There are three kinds:
+
+- **Buyer:** made with each order. A full refund turns it off.
+- **Guest:** made by the team for new testers. Buyer and guest codes work for 3 player accounts each, because reinstalling
+  the game can make a new account.
+- **Team:** the team's shared password, with no limit. Make a new one and switch the old one off when it leaks.
+
+Guest and team codes are made at **www.froglet.games/store/codes/**, with the `ADMIN_KEY`. This part needs only steps 2
+and 3 (`ORDER_SECRET`, `ADMIN_KEY`) and `worker_url`'s twin `codes_url` in `_data/store.yml`: no Stripe, and no sales.
+`/check` shows `codes_ready`.
+
+Player accounts are taken at the game's word. That is enough to open the game, but spending tokens on episodes must check
+the player's Unity sign-in on the server. Spending tokens is not built yet.
 
 ## Tests
 

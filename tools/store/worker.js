@@ -9,6 +9,8 @@
  *   POST /order           the order page: the order for a key
  *   GET  /download        the PC build, for a signed link that expires
  *   POST /withdraw        "Withdraw from contract here"; the team then refunds in Stripe
+ *   POST /redeem          the game, at start: does this code open the game, and what is on it
+ *   POST /codes           the team's private page (/store/codes/): make, list and switch off codes that were not sold
  *   GET  /check           whether each setting is present (never a value), for fixing a setup
  *
  * Kept safe by:
@@ -29,10 +31,11 @@ const TIERS = {
 const STRIPE_VERSION = '2025-03-31.basil';      // the first version with Managed Payments
 const WEBHOOK_TOLERANCE_S = 300;
 const DOWNLOAD_LINK_MS = 12 * 3600 * 1000;      // long enough to resume a slow download
+const PLAYERS_PER_CODE = 3;                     // a reinstall can give the same person a new player id
 const VISIT_KEPT_MS = 14 * 86400 * 1000;        // a slow bank payment can take days to clear
 const OUTBOX_TRIES = 50;
 const REQUIRED = ['STRIPE_SECRET_KEY', 'STRIPE_WEBHOOK_SECRET', 'PRICE_ONE', 'PRICE_TWELVE', 'PRICE_LIFETIME',
-  'ORDER_SECRET', 'SITE_URL', 'ALLOWED_ORIGIN', 'RESEND_API_KEY', 'STORE_FROM', 'SUPPORT_EMAIL', 'BUILD_KEY',
+  'ORDER_SECRET', 'SITE_URL', 'ALLOWED_ORIGIN', 'ADMIN_KEY', 'RESEND_API_KEY', 'STORE_FROM', 'SUPPORT_EMAIL', 'BUILD_KEY',
   'ANALYTICS_URL', 'ANALYTICS_KEY', 'ANALYTICS_SIGNING_SECRET'];
 
 const setting = (env, name) => String(env[name] || '').trim();
@@ -52,11 +55,12 @@ export default {
       if (route === 'GET /return') return await returned(url, env, ctx);
       if (route === 'GET /download' || route === 'HEAD /download') return await download(request, url, env, ctx);
       if (route === 'GET /check') return json(check(env));
-      if (['POST /checkout', 'POST /order', 'POST /withdraw'].includes(route)) {
+      if (route === 'POST /redeem') return await redeem(await readJson(request), env);     // the game sends no Origin
+      if (['POST /checkout', 'POST /codes', 'POST /order', 'POST /withdraw'].includes(route)) {
         if (!cors) return json({ message: 'This page is not one of ours.' }, 403);
         const body = await readJson(request);
-        const act = { '/checkout': checkout, '/order': showOrder, '/withdraw': withdraw }[url.pathname];
-        return json(await act(body, env, ctx, url), 200, cors);
+        const act = { '/checkout': checkout, '/order': showOrder, '/withdraw': withdraw, '/codes': codes }[url.pathname];
+        return json(await act(body, env, ctx, url, request), 200, cors);
       }
       return json({ message: 'Not found.' }, 404, cors || {});
     } catch (err) {
@@ -89,7 +93,7 @@ function corsHeaders(request, env) {
   try { host = new URL(origin); } catch (e) { return null; }
   const ok = setting(env, 'ALLOWED_ORIGIN').split(',').map((s) => s.trim()).filter(Boolean).some((a) => (
     a.startsWith('https://*.') ? host.protocol === 'https:' && host.hostname.endsWith(a.slice('https://*'.length)) : origin === a));
-  return ok ? { 'Access-Control-Allow-Origin': origin, Vary: 'Origin', 'Access-Control-Allow-Headers': 'Content-Type',
+  return ok ? { 'Access-Control-Allow-Origin': origin, Vary: 'Origin', 'Access-Control-Allow-Headers': 'Content-Type, Authorization',
     'Access-Control-Allow-Methods': 'POST', 'Access-Control-Max-Age': '86400' } : null;
 }
 
@@ -118,7 +122,10 @@ const orderId = async (env, sessionId) => `CS-${letters(await hmac(secret(env), 
 const orderKey = async (env, id) => `${id}.${hex(await hmac(secret(env), `key:${id}`))}`;
 const orderRef = async (env, id) => `r_${hex(await hmac(secret(env), `ref:${id}`)).slice(0, 24)}`;
 async function orderCode(env, sessionId) {
-  const c = letters(await hmac(secret(env), `code:${sessionId}`), 16);
+  return codeFrom(await hmac(secret(env), `code:${sessionId}`));
+}
+function codeFrom(b) {
+  const c = letters(b, 16);
   return `FROG-${c.slice(0, 4)}-${c.slice(4, 8)}-${c.slice(8, 12)}-${c.slice(12)}`;
 }
 
@@ -142,6 +149,7 @@ function check(env) {
   report.DB = !!env.DB;
   report.BUILDS = !!env.BUILDS;
   report.stripe_mode = /^(sk|rk)_live_/.test(setting(env, 'STRIPE_SECRET_KEY')) ? 'live' : 'test';
+  report.codes_ready = report.DB && ['ORDER_SECRET', 'ADMIN_KEY', 'ALLOWED_ORIGIN'].every((name) => report[name]);
   report.ready = REQUIRED.every((name) => report[name]) && report.DB && report.BUILDS;
   return report;
 }
@@ -396,6 +404,56 @@ async function withdraw(body, env, ctx) {
   return answer;
 }
 
+// ── Codes: opening the game ───────────────────────────────────
+
+// As typed by a person: any case, spaces or dashes, and the letters that look like digits.
+function readCode(value) {
+  const c = (typeof value === 'string' ? value : '').toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^FR[O0]G/, '')
+    .replace(/O/g, '0').replace(/[IL]/g, '1');
+  return /^[0-9A-Z]{16}$/.test(c) ? `FROG-${c.slice(0, 4)}-${c.slice(4, 8)}-${c.slice(8, 12)}-${c.slice(12)}` : '';
+}
+
+async function redeem(body, env) {
+  const no = (reason, message) => json({ ok: false, reason, message }, 403);
+  const player = line(body.player, 100);
+  if (!player) throw new Refuse(400, 'The game did not say who is playing.');
+  const code = readCode(body.code);
+  const order = code ? await env.DB.prepare('SELECT tier, status FROM orders WHERE code = ?').bind(code).first() : null;
+  const given = code && !order ? await env.DB.prepare('SELECT kind, off_ms FROM codes WHERE code = ?').bind(code).first() : null;
+  if (!order && !given) return no('unknown', 'That code is not right. Check it and try again.');
+  if (order ? order.status !== 'paid' : given.off_ms) return no('off', 'This code is no longer active.');
+  const kind = order ? 'buyer' : given.kind;
+  if (kind !== 'team') {
+    // One statement, so two players at the same moment cannot both take the last place.
+    await env.DB.prepare('INSERT OR IGNORE INTO players(code, player, first_ms) SELECT ?, ?, ? WHERE (SELECT COUNT(*) FROM players WHERE code = ?) < ?')
+      .bind(code, player, Date.now(), code, PLAYERS_PER_CODE).run();
+    const mine = await env.DB.prepare('SELECT 1 AS yes FROM players WHERE code = ? AND player = ?').bind(code, player).first();
+    if (!mine) return no('used', 'This code has already been used by other players. Write to support if it is yours.');
+  }
+  const tier = order ? TIERS[order.tier] : { item: 'Game access', tokens: 0, lifetime: false };
+  return json({ ok: true, kind, item: tier.item, tokens: tier.tokens, lifetime: tier.lifetime });
+}
+
+// The team's page. Everything needs ADMIN_KEY.
+async function codes(body, env, ctx, url, request) {
+  const key = (request.headers.get('Authorization') || '').replace(/^Bearer /, '');
+  const right = setting(env, 'ADMIN_KEY');
+  if (right.length < 24 || !same(hex(await hmac(secret(env), key)), hex(await hmac(secret(env), right)))) throw new Refuse(403, 'That key is not right.');
+  let made = [];
+  if (body.do === 'make') {
+    const kind = body.kind === 'team' ? 'team' : 'guest';
+    const count = kind === 'team' ? 1 : Math.min(50, Math.max(1, Math.floor(Number(body.count)) || 1));
+    made = Array.from({ length: count }, () => codeFrom(crypto.getRandomValues(new Uint8Array(16))));
+    const now = Date.now();
+    await env.DB.batch(made.map((code) => env.DB.prepare('INSERT INTO codes(code, kind, note, created_ms) VALUES(?,?,?,?)').bind(code, kind, line(body.note, 120), now)));
+  } else if (body.do === 'switch') {
+    await env.DB.prepare('UPDATE codes SET off_ms = ? WHERE code = ?').bind(body.on === true ? null : Date.now(), readCode(body.code)).run();
+  }
+  const { results } = await env.DB.prepare('SELECT code, kind, note, created_ms, off_ms, (SELECT COUNT(*) FROM players p WHERE p.code = codes.code) AS players'
+    + ' FROM codes ORDER BY created_ms DESC, code LIMIT 500').all();
+  return { made, codes: results, players_per_code: PLAYERS_PER_CODE };
+}
+
 // ── Emails (Resend) ───────────────────────────────────────────
 
 const escape = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -425,7 +483,7 @@ async function sendOrderEmail(id, env) {
       `Thank you! You bought: ${TIERS[order.tier].item}.`,
       ['Open your order page to download the PC beta', `${site}/store/order/#k=${await orderKey(env, id)}`],
       `Your code: ${order.code}`,
-      'Keep the code private. You will redeem it in the game when the first episode opens.',
+      'Enter the code when you start the game: it opens the PC beta now, and your episodes as they launch. Keep it private, because it stops working after a few people use it.',
       'You bought a licence to use this content in Cosmic Shore, not ownership of it. Until the first episode opens you can have a full refund, no reason needed.',
       ['Store terms', `${site}/store/terms/`],
       ['Withdraw from contract here', `${site}/store/withdraw/`],

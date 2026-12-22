@@ -1049,3 +1049,12 @@ button.hs-cta { border: 0; cursor: pointer; }
 #order [hidden], #withdraw [hidden], .st-dialog [hidden] { display: none; }
 @media (max-width: 900px) { .st-tiers { grid-template-columns: 1fr; } .st-tier img { height: 150px; } }
 @media (max-width: 700px) { .st-gets { grid-template-columns: 1fr; } }
+.st-make { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: flex-end; padding: 0; }
+.st-make .tester-field { margin: 0; }
+.st-make .tester-field:first-child { flex: 1 1 260px; }
+.st-order pre { margin: 0; font: 500 17px/1.7 'JetBrains Mono', monospace; color: var(--tx); overflow-x: auto; }
+.st-order[data-made], .st-list { margin-top: 34px; }
+.st-list td:first-child { white-space: nowrap; color: var(--tx); }
+.st-switch { padding: 6px 2px; border: 0; background: none; color: var(--a1); font: inherit; text-decoration: underline; cursor: pointer; white-space: nowrap; }
+.st-dead td:not(:last-child) { opacity: .5; text-decoration: line-through; }
+#codes [hidden] { display: none; }

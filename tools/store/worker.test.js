@@ -49,7 +49,7 @@ beforeEach(() => {
   mails = []; sales = []; down = {}; waiting = [];
   stripeState = { price: { active: true, unit_amount: 250, currency: 'usd' }, session: paid(), created: null };
   env = { DB: d1(db), BUILDS: r2, STRIPE_SECRET_KEY: 'sk_live_x', STRIPE_WEBHOOK_SECRET: 'whsec', PRICE_ONE: 'price_1', PRICE_TWELVE: 'price_12',
-    PRICE_LIFETIME: 'price_l', ORDER_SECRET: 'order-secret', SITE_URL: SITE, ALLOWED_ORIGIN: `${SITE},https://*.preview.pages.dev`,
+    PRICE_LIFETIME: 'price_l', ORDER_SECRET: 'order-secret', ADMIN_KEY: 'a'.repeat(32), SITE_URL: SITE, ALLOWED_ORIGIN: `${SITE},https://*.preview.pages.dev`,
     RESEND_API_KEY: 're', STORE_FROM: 'orders@froglet.games', SUPPORT_EMAIL: 'support@froglet.games', BUILD_KEY: r2.about.key,
     ANALYTICS_URL: 'https://analytics.example', ANALYTICS_KEY: 'pub', ANALYTICS_SIGNING_SECRET: 'sign', SALES_OPEN: 'yes' };
   globalThis.fetch = async (url, init = {}) => {
@@ -255,4 +255,45 @@ test('check names what is missing and shows no value', async () => {
   assert.ok(!text.includes('whsec') && !text.includes('sk_live'));
   env.BUILD_KEY = '';
   assert.equal((await (await send('/check')).json()).ready, false);
+});
+
+const redeem = async (code, player = 'p1') => (await send('/redeem', { method: 'POST', body: JSON.stringify({ code, player }) })).json();
+const admin = (body, k = 'a'.repeat(32)) => send('/codes', { method: 'POST', headers: { Origin: SITE, Authorization: `Bearer ${k}` }, body: JSON.stringify(body) });
+
+test('a bought code opens the game as typed, for three players, until it is refunded', async () => {
+  await key();
+  const { code } = orders()[0];
+  assert.deepEqual(await redeem(code), { ok: true, kind: 'buyer', item: '1 Episode Token', tokens: 1, lifetime: false });
+  const typed = code.toLowerCase().replace(/-/g, ' ').replace('frog', 'fr0g').replace(/1/g, 'l').replace(/0(?!g)/g, 'o');
+  assert.equal((await redeem(typed)).ok, true);
+  assert.equal((await redeem(code, 'p2')).ok, true);
+  assert.equal((await redeem(code, 'p3')).ok, true);
+  assert.equal((await redeem(code, 'p4')).reason, 'used');
+  assert.equal((await redeem(code, 'p1')).ok, true);
+  await hook('charge.refunded', { payment_intent: 'pi_1', refunded: true });
+  assert.equal((await redeem(code)).reason, 'off');
+  assert.equal((await redeem('FROG-0000-0000-0000-0000')).reason, 'unknown');
+  assert.equal((await redeem('')).reason, 'unknown');
+});
+
+test('the team makes guest and team codes and switches them off', async () => {
+  const { made } = await (await admin({ do: 'make', kind: 'guest', count: 3, note: 'Testers' })).json();
+  assert.equal(new Set(made).size, 3);
+  assert.equal((await redeem(made[0])).kind, 'guest');
+  const team = (await (await admin({ do: 'make', kind: 'team' })).json()).made[0];
+  for (const p of ['a', 'b', 'c', 'd', 'e']) assert.equal((await redeem(team, p)).kind, 'team');
+  await admin({ do: 'switch', code: team, on: false });
+  assert.equal((await redeem(team)).reason, 'off');
+  const list = (await (await admin({ do: 'switch', code: team, on: true })).json()).codes;
+  assert.equal(list.length, 4);
+  assert.equal(list.find((c) => c.code === made[0]).players, 1);
+  assert.equal((await redeem(team)).ok, true);
+});
+
+test('codes cannot be made without the key', async () => {
+  assert.equal((await admin({ do: 'make' }, 'wrong')).status, 403);
+  assert.equal((await admin({ do: 'make' }, '')).status, 403);
+  env.ADMIN_KEY = '';
+  assert.equal((await admin({ do: 'make' }, '')).status, 403);
+  assert.equal(db.prepare('SELECT COUNT(*) n FROM codes').get().n, 0);
 });

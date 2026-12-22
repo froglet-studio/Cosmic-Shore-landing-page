@@ -8,6 +8,8 @@
 
 worker_url: ""              # the store Worker's address, no trailing slash; filling it opens sales
 
+codes_url: ""               # the same Worker, for the private page /store/codes/; works before sales open and opens nothing to buyers
+
 # Prices are in cents. beta: true sells at beta_cents and says what the launch price will be. When the beta ends, set it
 # to false AND point the Worker at the launch prices: the Worker refuses a sale whose page price is not Stripe's.
 # Say "half the launch price", never "was $5" or a crossed-out price: these have never been sold at the launch price.
@@ -41,7 +43,7 @@ tiers:
 
 seller: "Link, a Stripe company"   # the seller of record named at checkout and in the terms (Stripe Managed Payments)
 expected_release: ""        # when the first episode is expected, e.g. "spring 2027"
-refund_after_release_days: 14   # after the first episode opens: refund window for an unused code, in days
+refund_after_release_days: 14   # after the first episode opens: refund window while no episode has been opened, in days
 retire_notice: ""           # notice before an episode is ever retired, e.g. "six months"
 minimum_age: ""             # e.g. "18 or older, or 13 or older with a parent's or guardian's permission"; counsel decides
 governing_law: ""           # e.g. "the laws of the State of Michigan, USA"; counsel decides

@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS orders(
   currency TEXT NOT NULL,
   country TEXT NOT NULL,
   email TEXT NOT NULL,
-  code TEXT NOT NULL UNIQUE,              -- FROG-XXXX-XXXX-XXXX-XXXX, to be redeemed in the game
+  code TEXT NOT NULL UNIQUE,              -- FROG-XXXX-XXXX-XXXX-XXXX, typed into the game to open it
   terms TEXT NOT NULL,                    -- which version of the store terms the buyer agreed to
   livemode INTEGER NOT NULL,              -- 0 for a Stripe test payment
   status TEXT NOT NULL,                   -- paid | disputed | refunded
@@ -22,6 +22,13 @@ CREATE TABLE IF NOT EXISTS orders(
 );
 CREATE INDEX IF NOT EXISTS orders_payment ON orders(payment_intent);
 CREATE INDEX IF NOT EXISTS orders_email ON orders(email);
+CREATE TABLE IF NOT EXISTS codes(         -- codes the team gave out (sold ones are in orders)
+  code TEXT PRIMARY KEY, kind TEXT NOT NULL,        -- guest: a few players | team: the team's password, no limit
+  note TEXT NOT NULL, created_ms INTEGER NOT NULL, off_ms INTEGER
+);
+CREATE TABLE IF NOT EXISTS players(       -- which game accounts opened the game with a code (team codes are not tracked)
+  code TEXT NOT NULL, player TEXT NOT NULL, first_ms INTEGER NOT NULL, PRIMARY KEY(code, player)
+);
 CREATE TABLE IF NOT EXISTS withdrawals(   -- every withdrawal received, matched to an order or not
   order_id TEXT NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, matched INTEGER NOT NULL, created_ms INTEGER NOT NULL
 );
